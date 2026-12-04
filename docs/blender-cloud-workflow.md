@@ -28,7 +28,7 @@
 1. DEV 在同一 Cloud 任務內完成製作與匯出，留下執行紀錄、預覽和待驗收的分支及 SHA。
 2. QA3 在 Cloud 核對 `.blend` 能重開、`.glb` 能回讀、必要貼圖可解析，以及比例、原點、面數和檔案大小符合 metadata。目標引擎已可用時，再驗證引擎匯入結果。QA4 核對預覽中兩個版本的輪廓、材質與細節，將問題附在同一 SHA 的驗收紀錄。
 3. 大檔上傳前先查 Git LFS 的儲存、流量與單檔配額。若需要 LFS，由 PM 確認範圍及授權，並在大檔首次加入 Git 暫存區前設定追蹤規則。本計畫先記錄評估方式。參閱 [GitHub Git LFS 官方說明](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage) 與 [Git LFS 配額與計費](https://docs.github.com/en/billing/concepts/product-billing/git-lfs)。
-4. PM 核對同一 SHA 的驗收結果與公開授權後，依團隊授權安排 push、開 PR 及合併。PR 附預覽、面數、檔案大小和已驗證事項。從 GitHub 重新取回分支，確認 `.blend`、`.glb` 及必要貼圖完整；若用 LFS，再確認能取得實際檔案。
+4. 核對同一版本的驗收、來源及可公開範圍後，按[主分支入庫規則](asset-organization.md#主分支入庫規則)交付：只新增的完整套件可直接寫入 `main`；刪除、覆寫、改授權或變更整庫分類須先審。從 GitHub 回讀 `.blend`、`.glb`、預覽、驗收紀錄及必要貼圖；若用 LFS，也要確認能取回實際檔案。回報路徑、固定 SHA、面數、檔案大小與未驗部分。
 
 ## 尚待實測
 
