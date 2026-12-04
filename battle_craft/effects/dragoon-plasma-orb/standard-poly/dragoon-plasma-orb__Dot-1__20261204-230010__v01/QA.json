@@ -1,0 +1,99 @@
+{
+  "blend_reopen": {
+    "tris": 220,
+    "bounds": [
+      [
+        -0.35438,
+        -0.34206,
+        -0.34
+      ],
+      [
+        0.32998,
+        0.34189,
+        0.34
+      ]
+    ],
+    "origins": {
+      "CORE_CENTER": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "TRANSLUCENT_SHEATH": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ORBIT_00": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ORBIT_01": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ORBIT_02": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "materials": [
+      "01 \u00b7 Amethyst plasma",
+      "02 \u00b7 Azure translucent sheath",
+      "03 \u00b7 Pearlescent contour"
+    ],
+    "alpha": 0.28
+  },
+  "glb_reimport": {
+    "tris": 220,
+    "bounds": [
+      [
+        -0.35438,
+        -0.34206,
+        -0.34
+      ],
+      [
+        0.32998,
+        0.34189,
+        0.34
+      ]
+    ],
+    "origins": {
+      "CORE_CENTER": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "TRANSLUCENT_SHEATH": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ORBIT_00": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ORBIT_01": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ORBIT_02": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "materials": [
+      "01 \u00b7 Amethyst plasma",
+      "02 \u00b7 Azure translucent sheath",
+      "03 \u00b7 Pearlescent contour"
+    ],
+    "alpha": 0.28
+  },
+  "engine_tested": false
+}
