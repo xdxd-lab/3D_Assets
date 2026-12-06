@@ -1,0 +1,116 @@
+{
+  "blend": {
+    "objects": 5,
+    "dims_m": [
+      0.67364,
+      0.264,
+      0.39171
+    ],
+    "bounds_min": [
+      -0.26673802733421326,
+      -0.13199999928474426,
+      0.0
+    ],
+    "bounds_max": [
+      0.4069018065929413,
+      0.13199999928474426,
+      0.39171135425567627
+    ],
+    "triangles": 760,
+    "materials": [
+      "Deep forest enamel",
+      "Glazed eucalyptus enamel",
+      "Ivory enamel inlay",
+      "Recess | warm charcoal",
+      "Satin apricot brass"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 5,
+    "dims_m": [
+      0.67364,
+      0.264,
+      0.39171
+    ],
+    "bounds_min": [
+      -0.26673802733421326,
+      -0.13199999928474426,
+      0.0
+    ],
+    "bounds_max": [
+      0.4069018065929413,
+      0.13199999928474426,
+      0.39171135425567627
+    ],
+    "triangles": 760,
+    "materials": [
+      "Deep forest enamel",
+      "Glazed eucalyptus enamel",
+      "Ivory enamel inlay",
+      "Recess | warm charcoal",
+      "Satin apricot brass"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
