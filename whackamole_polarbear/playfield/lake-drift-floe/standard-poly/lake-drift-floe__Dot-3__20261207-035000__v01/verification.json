@@ -1,0 +1,82 @@
+{
+  "waterline_at_z0_m": true,
+  "non_centrosymmetric_waterline": true,
+  "blend": {
+    "objects": 1,
+    "dims_m": [
+      3.2,
+      2.4,
+      0.48
+    ],
+    "bounds_min": [
+      -1.600000023841858,
+      -1.2000000476837158,
+      -0.16315767168998718
+    ],
+    "bounds_max": [
+      1.600000023841858,
+      1.2000000476837158,
+      0.31684231758117676
+    ],
+    "triangles": 236,
+    "materials": [
+      "Blue ice facets",
+      "Blue snow fissure",
+      "Clear turquoise ice",
+      "Faint aquamarine waterline",
+      "Fresh powder",
+      "Submerged blue edge",
+      "Wind-packed powder"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 1,
+    "dims_m": [
+      3.2,
+      2.4,
+      0.48
+    ],
+    "bounds_min": [
+      -1.600000023841858,
+      -1.2000000476837158,
+      -0.16315767168998718
+    ],
+    "bounds_max": [
+      1.600000023841858,
+      1.2000000476837158,
+      0.31684231758117676
+    ],
+    "triangles": 236,
+    "materials": [
+      "Blue ice facets",
+      "Blue snow fissure",
+      "Clear turquoise ice",
+      "Faint aquamarine waterline",
+      "Fresh powder",
+      "Submerged blue edge",
+      "Wind-packed powder"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
