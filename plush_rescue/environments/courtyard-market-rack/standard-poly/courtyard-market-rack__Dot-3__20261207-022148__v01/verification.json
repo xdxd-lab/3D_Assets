@@ -1,0 +1,368 @@
+{
+  "blend": {
+    "objects": 27,
+    "dims_m": [
+      2.6,
+      1.1025,
+      2.9
+    ],
+    "bounds_min": [
+      -1.3000000715255737,
+      -0.550000011920929,
+      0.0
+    ],
+    "bounds_max": [
+      1.3000000715255737,
+      0.5525000691413879,
+      2.9000000953674316
+    ],
+    "triangles": 516,
+    "materials": [
+      "Dark bronze plugs",
+      "Forest-painted edge",
+      "Golden pine outer planks",
+      "Honey pine center planks",
+      "Sage-enamel uprights",
+      "Toasted end grain"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.9802322387695312e-08,
+        1.1920928955078125e-07
+      ],
+      [
+        0.0,
+        0.0,
+        1.1920928955078125e-07
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 27,
+    "dims_m": [
+      2.6,
+      1.1025,
+      2.9
+    ],
+    "bounds_min": [
+      -1.3000000715255737,
+      -0.550000011920929,
+      0.0
+    ],
+    "bounds_max": [
+      1.3000000715255737,
+      0.5525001883506775,
+      2.9000000953674316
+    ],
+    "triangles": 516,
+    "materials": [
+      "Dark bronze plugs",
+      "Forest-painted edge",
+      "Golden pine outer planks",
+      "Honey pine center planks",
+      "Sage-enamel uprights",
+      "Toasted end grain"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "shelf_blend": {
+    "four_level_feet": [
+      "L Front | upright",
+      "L Rear | upright",
+      "R Front | upright",
+      "R Rear | upright"
+    ],
+    "shelf_top_levels_m": [
+      0.412,
+      1.412,
+      2.422
+    ],
+    "front_access_rays_per_gap": 3,
+    "gaps_tested": 2
+  },
+  "shelf_glb": {
+    "four_level_feet": [
+      "L Front | upright",
+      "L Rear | upright",
+      "R Front | upright",
+      "R Rear | upright"
+    ],
+    "shelf_top_levels_m": [
+      0.412,
+      1.412,
+      2.422
+    ],
+    "front_access_rays_per_gap": 3,
+    "gaps_tested": 2
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
