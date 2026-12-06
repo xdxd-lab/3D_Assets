@@ -1,0 +1,246 @@
+{
+  "blend": {
+    "objects": 16,
+    "dims_m": [
+      2.4,
+      1.15,
+      1.05
+    ],
+    "bounds_min": [
+      -1.2000000476837158,
+      -0.574999988079071,
+      0.0
+    ],
+    "bounds_max": [
+      1.2000000476837158,
+      0.574999988079071,
+      1.0500000715255737
+    ],
+    "triangles": 448,
+    "materials": [
+      "Deep spruce bracing",
+      "Painted blue spruce",
+      "Raw amber edge",
+      "Recessed brass pins",
+      "Warm maple worktop"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 16,
+    "dims_m": [
+      2.4,
+      1.15,
+      1.05
+    ],
+    "bounds_min": [
+      -1.2000000476837158,
+      -0.574999988079071,
+      0.0
+    ],
+    "bounds_max": [
+      1.2000000476837158,
+      0.574999988079071,
+      1.0500000715255737
+    ],
+    "triangles": 448,
+    "materials": [
+      "Deep spruce bracing",
+      "Painted blue spruce",
+      "Raw amber edge",
+      "Recessed brass pins",
+      "Warm maple worktop"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "functional_geometry_blend": {
+    "four_feet_at_z0": [
+      "Spruce | tapered leg",
+      "Spruce | tapered leg.001",
+      "Spruce | tapered leg.002",
+      "Spruce | tapered leg.003"
+    ],
+    "level_worktop_m": 1.05,
+    "worktop_ray_samples": 15
+  },
+  "functional_geometry_glb": {
+    "four_feet_at_z0": [
+      "Spruce | tapered leg",
+      "Spruce | tapered leg.001",
+      "Spruce | tapered leg.002",
+      "Spruce | tapered leg.003"
+    ],
+    "level_worktop_m": 1.05,
+    "worktop_ray_samples": 15
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
