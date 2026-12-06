@@ -1,0 +1,259 @@
+{
+  "blend": {
+    "objects": 18,
+    "dims_m": [
+      0.27,
+      0.074,
+      0.269
+    ],
+    "bounds_min": [
+      -0.13500000536441803,
+      -0.039000000804662704,
+      -0.1340000033378601
+    ],
+    "bounds_max": [
+      0.13500000536441803,
+      0.03500000014901161,
+      0.13500000536441803
+    ],
+    "triangles": 600,
+    "materials": [
+      "Cotton | deep forest teal",
+      "Cotton | dyed binding",
+      "Emboss | warm umber",
+      "Emboss | warm white",
+      "Enamel | cream bright pole",
+      "Enamel | mulberry dark pole",
+      "Thread | sage linen"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 18,
+    "dims_m": [
+      0.27,
+      0.074,
+      0.269
+    ],
+    "bounds_min": [
+      -0.13500000536441803,
+      -0.039000000804662704,
+      -0.1340000033378601
+    ],
+    "bounds_max": [
+      0.13500000536441803,
+      0.03500000014901161,
+      0.13500000536441803
+    ],
+    "triangles": 600,
+    "materials": [
+      "Cotton | deep forest teal",
+      "Cotton | dyed binding",
+      "Emboss | warm umber",
+      "Emboss | warm white",
+      "Enamel | cream bright pole",
+      "Enamel | mulberry dark pole",
+      "Thread | sage linen"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "front_open_gap_ray_samples": 9,
+  "front_pole_marks_ray_hits": [
+    "plus",
+    "minus"
+  ],
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested",
+  "preview_8bit_luma_unmarked_pole_patches": [
+    153.99,
+    230.46
+  ]
+}
