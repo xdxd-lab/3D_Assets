@@ -1,0 +1,96 @@
+{
+  "spiral_raised_above_disc_m_min": 0.004,
+  "spiral_embedded_in_disc_m_min": 0.004,
+  "blend": {
+    "objects": 3,
+    "dims_m": [
+      0.3,
+      0.0711,
+      0.58
+    ],
+    "bounds_min": [
+      -0.15000000596046448,
+      -0.035099998116493225,
+      0.0
+    ],
+    "bounds_max": [
+      0.15000000596046448,
+      0.035999998450279236,
+      0.5799999833106995
+    ],
+    "triangles": 616,
+    "materials": [
+      "Blueberry | glossy indigo candy",
+      "Lemon | candy spiral",
+      "Vanilla | matte paper grip",
+      "Violet | warm bevel"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 3,
+    "dims_m": [
+      0.3,
+      0.0711,
+      0.58
+    ],
+    "bounds_min": [
+      -0.15000000596046448,
+      -0.035099998116493225,
+      0.0
+    ],
+    "bounds_max": [
+      0.15000000596046448,
+      0.035999998450279236,
+      0.5799999833106995
+    ],
+    "triangles": 616,
+    "materials": [
+      "Blueberry | glossy indigo candy",
+      "Lemon | candy spiral",
+      "Vanilla | matte paper grip",
+      "Violet | warm bevel"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
