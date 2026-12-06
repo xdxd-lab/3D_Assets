@@ -1,0 +1,298 @@
+{
+  "blend": {
+    "objects": 22,
+    "dims_m": [
+      1.23931,
+      0.183,
+      1.23931
+    ],
+    "bounds_min": [
+      -0.619653046131134,
+      -0.18299999833106995,
+      -0.619653046131134
+    ],
+    "bounds_max": [
+      0.619653046131134,
+      0.0,
+      0.619653046131134
+    ],
+    "triangles": 752,
+    "materials": [
+      "Incoming tide | jade",
+      "Midnight harbor enamel",
+      "Outgoing tide | ice",
+      "Patinated marine bronze",
+      "Pointer | vermilion",
+      "Rubberized rear seat",
+      "Warm brass lip",
+      "Waterline | pale seafoam"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 22,
+    "dims_m": [
+      1.23931,
+      0.183,
+      1.23931
+    ],
+    "bounds_min": [
+      -0.619653046131134,
+      -0.18299999833106995,
+      -0.619653046131134
+    ],
+    "bounds_max": [
+      0.619653046131134,
+      0.0,
+      0.619653046131134
+    ],
+    "triangles": 752,
+    "materials": [
+      "Incoming tide | jade",
+      "Midnight harbor enamel",
+      "Outgoing tide | ice",
+      "Patinated marine bronze",
+      "Pointer | vermilion",
+      "Rubberized rear seat",
+      "Warm brass lip",
+      "Waterline | pale seafoam"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "pointer_clearance_from_face_m": 0.053,
+  "pointer_deg_above_right": 45.0,
+  "tide_end_icons": {
+    "low_waves": 1,
+    "high_waves": 2
+  },
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
