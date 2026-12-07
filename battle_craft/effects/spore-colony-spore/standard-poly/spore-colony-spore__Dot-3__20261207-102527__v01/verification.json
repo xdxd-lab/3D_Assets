@@ -1,0 +1,154 @@
+{
+  "blend": {
+    "objects": 8,
+    "dims_m": [
+      0.58969,
+      0.58457,
+      0.553
+    ],
+    "bounds_min": [
+      -0.2977738678455353,
+      -0.2745537757873535,
+      -0.25099998712539673
+    ],
+    "bounds_max": [
+      0.2919119596481323,
+      0.3100161850452423,
+      0.3019999861717224
+    ],
+    "triangles": 262,
+    "materials": [
+      "Apricot faceted ridges",
+      "Ember core | russet",
+      "Fictional shell | translucent honey",
+      "Ochre seams",
+      "Sepals | matte sage green",
+      "Sepals | muted fresh edge"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 8,
+    "dims_m": [
+      0.58969,
+      0.58457,
+      0.553
+    ],
+    "bounds_min": [
+      -0.2977738678455353,
+      -0.2745537757873535,
+      -0.25099998712539673
+    ],
+    "bounds_max": [
+      0.2919119596481323,
+      0.3100161850452423,
+      0.3019999861717224
+    ],
+    "triangles": 262,
+    "materials": [
+      "Apricot faceted ridges",
+      "Ember core | russet",
+      "Fictional shell | translucent honey",
+      "Ochre seams",
+      "Sepals | matte sage green",
+      "Sepals | muted fresh edge"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "comparison_reference_kind": "dimension-matched lavender sphere proxy, not original GLB",
+  "comparison_ref_dimensions_m": [
+    0.684,
+    0.684,
+    0.68
+  ],
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
