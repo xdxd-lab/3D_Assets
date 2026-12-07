@@ -1,0 +1,47 @@
+{
+  "blend": {
+    "dimensions_m": [
+      14.0,
+      12.0,
+      2.5
+    ],
+    "bottom_z_m": 0.0,
+    "triangles": 948,
+    "triangles_per_band": [
+      352,
+      320,
+      120,
+      96,
+      60
+    ],
+    "objects": 5,
+    "materials": 3,
+    "cloud_eye_center_ray_clear": true,
+    "closed_outward_meshes": 5,
+    "origins_at_eye_projection": true
+  },
+  "glb_round_trip": {
+    "dimensions_m": [
+      14.0,
+      12.0,
+      2.5
+    ],
+    "bottom_z_m": 0.0,
+    "triangles": 948,
+    "triangles_per_band": [
+      352,
+      320,
+      120,
+      96,
+      60
+    ],
+    "objects": 5,
+    "materials": 3,
+    "cloud_eye_center_ray_clear": true,
+    "closed_outward_meshes": 5,
+    "origins_at_eye_projection": true
+  },
+  "external_dependencies": false,
+  "blender": "4.3.2",
+  "target_engine": "not tested"
+}
