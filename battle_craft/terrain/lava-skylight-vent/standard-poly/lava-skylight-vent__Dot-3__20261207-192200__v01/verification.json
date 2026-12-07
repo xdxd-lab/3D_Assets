@@ -1,0 +1,66 @@
+{
+  "blend": {
+    "dimensions_m": [
+      6.0,
+      5.0,
+      2.5
+    ],
+    "triangles": 718,
+    "mesh_objects": 10,
+    "materials": [
+      "Charcoal basalt",
+      "Cooled slate",
+      "Glassy basalt",
+      "Lava core",
+      "Lava gold",
+      "Lava vermilion",
+      "Terracotta fracture"
+    ],
+    "roof_total_z_thickness_m": 1.24121,
+    "roof_lowest_surface_m": 1.25879,
+    "molten_lens_peak_m": 0.37568,
+    "minimum_vertical_separation_m": 0.8831,
+    "front_center_clear_to_rear_y_m_at_z_0p7": [
+      1.3091,
+      1.2634,
+      1.4006
+    ],
+    "front_axis": "look toward +Y from -Y",
+    "lens_has_solid_overhang": true,
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "glb_readback": {
+    "dimensions_m": [
+      6.0,
+      5.0,
+      2.5
+    ],
+    "triangles": 718,
+    "mesh_objects": 10,
+    "materials": [
+      "Charcoal basalt",
+      "Cooled slate",
+      "Glassy basalt",
+      "Lava core",
+      "Lava gold",
+      "Lava vermilion",
+      "Terracotta fracture"
+    ],
+    "roof_total_z_thickness_m": 1.24121,
+    "roof_lowest_surface_m": 1.25879,
+    "molten_lens_peak_m": 0.37568,
+    "minimum_vertical_separation_m": 0.8831,
+    "front_center_clear_to_rear_y_m_at_z_0p7": [
+      1.3091,
+      1.2634,
+      1.4006
+    ],
+    "front_axis": "look toward +Y from -Y",
+    "lens_has_solid_overhang": true,
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
