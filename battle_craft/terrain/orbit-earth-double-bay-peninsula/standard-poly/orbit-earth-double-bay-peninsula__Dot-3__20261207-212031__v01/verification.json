@@ -1,0 +1,114 @@
+{
+  "blend": {
+    "dimensions_m": [
+      15.0,
+      11.0,
+      1.2
+    ],
+    "triangles": 896,
+    "inlet_heads_xy_m": [
+      [
+        -3.125,
+        -0.4875
+      ],
+      [
+        3.125,
+        -0.1973
+      ]
+    ],
+    "cape_tips_xy_m": [
+      [
+        -5.625,
+        -3.2489
+      ],
+      [
+        0.0,
+        -5.5
+      ],
+      [
+        5.625,
+        -3.539
+      ]
+    ],
+    "inlet_setback_from_shallower_adjacent_tip_m": [
+      2.7614,
+      3.3417
+    ],
+    "alternating_cape_inlet_ray_test_at_y_m": -2.5,
+    "all_25_sections_rise_continuously_inland": true,
+    "shore_bands": [
+      "Wet green slate",
+      "Pale marine sediment",
+      "Weathered sandstone"
+    ],
+    "materials": [
+      "Charcoal coastal section",
+      "High coastal grass",
+      "Low meadow",
+      "Moss coastal grass",
+      "Muted high grass",
+      "Pale marine sediment",
+      "Weathered sandstone",
+      "Wet green slate"
+    ],
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "glb_readback": {
+    "dimensions_m": [
+      15.0,
+      11.0,
+      1.2
+    ],
+    "triangles": 896,
+    "inlet_heads_xy_m": [
+      [
+        -3.125,
+        -0.4875
+      ],
+      [
+        3.125,
+        -0.1973
+      ]
+    ],
+    "cape_tips_xy_m": [
+      [
+        -5.625,
+        -3.2489
+      ],
+      [
+        0.0,
+        -5.5
+      ],
+      [
+        5.625,
+        -3.539
+      ]
+    ],
+    "inlet_setback_from_shallower_adjacent_tip_m": [
+      2.7614,
+      3.3417
+    ],
+    "alternating_cape_inlet_ray_test_at_y_m": -2.5,
+    "all_25_sections_rise_continuously_inland": true,
+    "shore_bands": [
+      "Wet green slate",
+      "Pale marine sediment",
+      "Weathered sandstone"
+    ],
+    "materials": [
+      "Charcoal coastal section",
+      "High coastal grass",
+      "Low meadow",
+      "Moss coastal grass",
+      "Muted high grass",
+      "Pale marine sediment",
+      "Weathered sandstone",
+      "Wet green slate"
+    ],
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
