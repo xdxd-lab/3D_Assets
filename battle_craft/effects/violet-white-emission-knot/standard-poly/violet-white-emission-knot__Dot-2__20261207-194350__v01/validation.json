@@ -1,0 +1,43 @@
+{
+  "blend": {
+    "dimensions_m": [
+      1.5,
+      1.149999976158142,
+      1.399999976158142
+    ],
+    "triangles": 430,
+    "individual_lobes": 5,
+    "centered_bounds_pivot": true,
+    "core_bounds_center_m": [
+      0.11975893378257751,
+      -0.04971938207745552,
+      -0.03641628473997116
+    ],
+    "core_offset_m": 0.1346861710463476,
+    "closed_outward_meshes": 6,
+    "materials": 6,
+    "uses_texture_files": false
+  },
+  "glb_round_trip": {
+    "dimensions_m": [
+      1.5,
+      1.149999976158142,
+      1.399999976158142
+    ],
+    "triangles": 430,
+    "individual_lobes": 5,
+    "centered_bounds_pivot": true,
+    "core_bounds_center_m": [
+      0.11975893378257751,
+      -0.04971938207745552,
+      -0.03641628473997116
+    ],
+    "core_offset_m": 0.1346861710463476,
+    "closed_outward_meshes": 6,
+    "materials": 6,
+    "uses_texture_files": false
+  },
+  "external_dependencies": false,
+  "preview_bloom": false,
+  "target_engine": "not tested"
+}
