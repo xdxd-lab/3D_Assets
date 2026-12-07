@@ -1,0 +1,41 @@
+{
+  "blend": {
+    "dimensions_m": [
+      5.4,
+      1.5,
+      1.8
+    ],
+    "origin": "center of bounding box",
+    "triangles": 504,
+    "outward_closed_meshes": 1,
+    "volume_m3": 4.3034,
+    "silhouette_left_saddle_right_m": [
+      0.46166,
+      0.05644,
+      0.9
+    ],
+    "pale_cyan_crest_triangles": 15,
+    "embedded_materials": 7
+  },
+  "glb_round_trip": {
+    "dimensions_m": [
+      5.4,
+      1.5,
+      1.8
+    ],
+    "origin": "center of bounding box",
+    "triangles": 504,
+    "outward_closed_meshes": 1,
+    "volume_m3": 4.3034,
+    "silhouette_left_saddle_right_m": [
+      0.46166,
+      0.05644,
+      0.9
+    ],
+    "pale_cyan_crest_triangles": 15,
+    "embedded_materials": 7
+  },
+  "external_dependencies": false,
+  "blender": "4.3.2",
+  "target_engine": "not tested"
+}
