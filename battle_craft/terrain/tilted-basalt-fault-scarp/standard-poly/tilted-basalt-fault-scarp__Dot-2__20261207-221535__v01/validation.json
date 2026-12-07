@@ -1,0 +1,81 @@
+{
+  "blend": {
+    "dimensions_m": [
+      8.0,
+      3.5,
+      3.0
+    ],
+    "base_origin": "horizontal center on bottom",
+    "triangles": 802,
+    "outward_closed_meshes": 1,
+    "steep_front_and_talus_y_runs_between_z_0p45_and_2p30_m": [
+      [
+        -3,
+        0.481,
+        1.427
+      ],
+      [
+        -1.5,
+        0.476,
+        1.374
+      ],
+      [
+        0,
+        0.305,
+        1.312
+      ],
+      [
+        1.5,
+        0.242,
+        1.42
+      ],
+      [
+        3,
+        0.387,
+        1.356
+      ]
+    ],
+    "embedded_materials": 8
+  },
+  "glb_round_trip": {
+    "dimensions_m": [
+      8.0,
+      3.5,
+      3.0
+    ],
+    "base_origin": "horizontal center on bottom",
+    "triangles": 802,
+    "outward_closed_meshes": 1,
+    "steep_front_and_talus_y_runs_between_z_0p45_and_2p30_m": [
+      [
+        -3,
+        0.481,
+        1.427
+      ],
+      [
+        -1.5,
+        0.476,
+        1.374
+      ],
+      [
+        0,
+        0.305,
+        1.312
+      ],
+      [
+        1.5,
+        0.242,
+        1.42
+      ],
+      [
+        3,
+        0.387,
+        1.356
+      ]
+    ],
+    "embedded_materials": 8
+  },
+  "external_dependencies": false,
+  "blender": "4.3.2",
+  "target_engine": "not tested"
+}
