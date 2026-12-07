@@ -1,0 +1,54 @@
+{
+  "blend": {
+    "dimensions_m": [
+      8.0,
+      12.0,
+      1.19635009765625
+    ],
+    "triangles": 1042,
+    "objects": {
+      "01 Basalt banks and continuous gutter": {
+        "unique_interface_vertices": 13,
+        "opening_width_m": 1.2000000476837158,
+        "max_weld_gap_m": 0.0,
+        "triangles": 646
+      },
+      "02 Lava current \u00b7 removable insert": {
+        "unique_interface_vertices": 8,
+        "opening_width_m": 1.2000000476837158,
+        "max_weld_gap_m": 0.0,
+        "triangles": 396
+      }
+    },
+    "materials": 8,
+    "minimum_sampled_lip_height_above_glow_m": 0.2852669358253479,
+    "repeat_spacing_m": 12
+  },
+  "glb_round_trip": {
+    "dimensions_m": [
+      8.0,
+      12.0,
+      1.19635009765625
+    ],
+    "triangles": 1042,
+    "objects": {
+      "01 Basalt banks and continuous gutter": {
+        "unique_interface_vertices": 13,
+        "opening_width_m": 1.2000000476837158,
+        "max_weld_gap_m": 0.0,
+        "triangles": 646
+      },
+      "02 Lava current \u00b7 removable insert": {
+        "unique_interface_vertices": 8,
+        "opening_width_m": 1.2000000476837158,
+        "max_weld_gap_m": 0.0,
+        "triangles": 396
+      }
+    },
+    "materials": 8,
+    "minimum_sampled_lip_height_above_glow_m": 0.2852669358253479,
+    "repeat_spacing_m": 12
+  },
+  "external_dependencies": false,
+  "target_engine": "not tested"
+}
