@@ -1,0 +1,230 @@
+{
+  "blend": {
+    "objects": 16,
+    "dims_m": [
+      9.0,
+      6.0,
+      2.5
+    ],
+    "bounds_min": [
+      -4.5,
+      -3.0,
+      0.0
+    ],
+    "bounds_max": [
+      4.5,
+      3.0,
+      2.5
+    ],
+    "triangles": 304,
+    "materials": [
+      "Contact bar | teal powdercoat",
+      "Edge | cold satin metal",
+      "Fins | blue-gray anodized alloy",
+      "Graphite cast foundation",
+      "Service cap | bronze"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 16,
+    "dims_m": [
+      9.0,
+      6.0,
+      2.5
+    ],
+    "bounds_min": [
+      -4.5,
+      -3.0,
+      0.0
+    ],
+    "bounds_max": [
+      4.5,
+      3.0,
+      2.5
+    ],
+    "triangles": 304,
+    "materials": [
+      "Contact bar | teal powdercoat",
+      "Edge | cold satin metal",
+      "Fins | blue-gray anodized alloy",
+      "Graphite cast foundation",
+      "Service cap | bronze"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "fin_count": 6,
+  "fin_centers_pitch_m": 1.32,
+  "fin_clear_gap_m": 0.956,
+  "fin_rail_contact_overlap_m": 0.056,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
