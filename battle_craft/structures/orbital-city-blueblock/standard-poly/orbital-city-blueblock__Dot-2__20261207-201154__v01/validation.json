@@ -1,0 +1,47 @@
+{
+  "blend": {
+    "bounds_m": [
+      44.0,
+      38.0,
+      24.0
+    ],
+    "base_center_origin": true,
+    "triangles": 708,
+    "objects": 18,
+    "solid_meshes": 17,
+    "roof_heights_m": [
+      10.8,
+      12.4,
+      14.5,
+      16.7,
+      19.4,
+      24.0
+    ],
+    "road_meshes": 0,
+    "materials": 7
+  },
+  "glb_round_trip": {
+    "bounds_m": [
+      44.0,
+      38.0,
+      24.0
+    ],
+    "base_center_origin": true,
+    "triangles": 708,
+    "objects": 18,
+    "solid_meshes": 17,
+    "roof_heights_m": [
+      10.8,
+      12.4,
+      14.5,
+      16.7,
+      19.4,
+      24.0
+    ],
+    "road_meshes": 0,
+    "materials": 7
+  },
+  "external_dependencies": false,
+  "blender": "4.3.2",
+  "target_engine": "not tested"
+}
