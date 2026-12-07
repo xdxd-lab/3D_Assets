@@ -1,0 +1,39 @@
+{
+  "blend": {
+    "bounds_m": [
+      4.0,
+      4.0,
+      0.22
+    ],
+    "triangles": 428,
+    "mesh_triangles": {
+      "Cold basalt shell with actual fissure": 296,
+      "Removable molten Y ribbon": 132
+    },
+    "origin": "base center XY",
+    "shell_outer_normals": true,
+    "magma_z_m": 0.068,
+    "cold_lip_minimum_z_m": 0.125,
+    "inspected_branch_points": 4
+  },
+  "glb_round_trip": {
+    "bounds_m": [
+      4.0,
+      4.0,
+      0.22
+    ],
+    "triangles": 428,
+    "mesh_triangles": {
+      "Cold basalt shell with actual fissure": 296,
+      "Removable molten Y ribbon": 132
+    },
+    "origin": "base center XY",
+    "shell_outer_normals": true,
+    "magma_z_m": 0.068,
+    "cold_lip_minimum_z_m": 0.125,
+    "inspected_branch_points": 4
+  },
+  "external_dependencies": false,
+  "blender": "4.3.2",
+  "target_engine": "not tested"
+}
