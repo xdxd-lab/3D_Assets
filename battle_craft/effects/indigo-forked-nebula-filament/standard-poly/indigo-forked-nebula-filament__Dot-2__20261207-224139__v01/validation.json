@@ -1,0 +1,35 @@
+{
+  "blend": {
+    "dimensions_m": [
+      4.0,
+      1.2,
+      2.4
+    ],
+    "triangles": 258,
+    "embedded_materials": 6,
+    "closed_outward_meshes": 1,
+    "nonadjacent_intersections": 0,
+    "volume_m3": 0.5142,
+    "fork_clearance_front_m": 1.3706,
+    "fork_clearance_oblique_m": 1.5267,
+    "origin": "center of bounds"
+  },
+  "glb_round_trip": {
+    "dimensions_m": [
+      4.0,
+      1.2,
+      2.4
+    ],
+    "triangles": 258,
+    "embedded_materials": 6,
+    "closed_outward_meshes": 1,
+    "nonadjacent_intersections": 0,
+    "volume_m3": 0.5142,
+    "fork_clearance_front_m": 1.3706,
+    "fork_clearance_oblique_m": 1.5267,
+    "origin": "center of bounds"
+  },
+  "external_dependencies": false,
+  "blender": "4.3.2",
+  "target_engine": "not tested"
+}
