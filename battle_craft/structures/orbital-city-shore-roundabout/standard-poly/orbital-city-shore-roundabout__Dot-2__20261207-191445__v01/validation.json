@@ -1,0 +1,79 @@
+{
+  "blend": {
+    "dimensions_m": [
+      54.0,
+      54.0,
+      1.4049999713897705
+    ],
+    "triangles": 432,
+    "ports": [
+      {
+        "axis": "X",
+        "plane_m": -27,
+        "width_m": 12,
+        "deck_z_m": 0.89
+      },
+      {
+        "axis": "X",
+        "plane_m": 27,
+        "width_m": 12,
+        "deck_z_m": 0.89
+      },
+      {
+        "axis": "Y",
+        "plane_m": -27,
+        "width_m": 12,
+        "deck_z_m": 0.89
+      },
+      {
+        "axis": "Y",
+        "plane_m": 27,
+        "width_m": 12,
+        "deck_z_m": 0.89
+      }
+    ],
+    "materials": 6,
+    "objects": 6,
+    "ground_center_pivot": true
+  },
+  "glb_round_trip": {
+    "dimensions_m": [
+      54.0,
+      54.0,
+      1.4049999713897705
+    ],
+    "triangles": 432,
+    "ports": [
+      {
+        "axis": "X",
+        "plane_m": -27,
+        "width_m": 12,
+        "deck_z_m": 0.89
+      },
+      {
+        "axis": "X",
+        "plane_m": 27,
+        "width_m": 12,
+        "deck_z_m": 0.89
+      },
+      {
+        "axis": "Y",
+        "plane_m": -27,
+        "width_m": 12,
+        "deck_z_m": 0.89
+      },
+      {
+        "axis": "Y",
+        "plane_m": 27,
+        "width_m": 12,
+        "deck_z_m": 0.89
+      }
+    ],
+    "materials": 6,
+    "objects": 6,
+    "ground_center_pivot": true
+  },
+  "external_dependencies": false,
+  "blender": "4.3.2",
+  "target_engine": "not tested"
+}
