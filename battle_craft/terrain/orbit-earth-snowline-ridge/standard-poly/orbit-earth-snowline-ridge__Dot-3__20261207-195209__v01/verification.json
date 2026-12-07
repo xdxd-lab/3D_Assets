@@ -1,0 +1,112 @@
+{
+  "blend": {
+    "dimensions_m": [
+      15.0,
+      9.0,
+      4.0
+    ],
+    "triangles": 932,
+    "summits_xz_m": [
+      [
+        -4.0909,
+        3.2484
+      ],
+      [
+        0.0,
+        4.0
+      ],
+      [
+        4.7727,
+        2.91
+      ]
+    ],
+    "snow_triangles_by_surface_orientation": {
+      "front": 46,
+      "rear": 52,
+      "side": 100
+    },
+    "side_ridge_cross_profiles_at_y_m": {
+      "-2.0": {
+        "left_ridge_peak_xz_m": [
+          -3.4091,
+          2.266
+        ],
+        "right_ridge_peak_xz_m": [
+          4.7727,
+          2.3021
+        ],
+        "intermediate_pass_at_x0_z_m": 1.8054
+      },
+      "2.0": {
+        "left_ridge_peak_xz_m": [
+          -4.7727,
+          2.5739
+        ],
+        "right_ridge_peak_xz_m": [
+          3.4091,
+          2.4139
+        ],
+        "intermediate_pass_at_x0_z_m": 1.4216
+      }
+    },
+    "material_count": 7,
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "glb_readback": {
+    "dimensions_m": [
+      15.0,
+      9.0,
+      4.0
+    ],
+    "triangles": 932,
+    "summits_xz_m": [
+      [
+        -4.0909,
+        3.2484
+      ],
+      [
+        0.0,
+        4.0
+      ],
+      [
+        4.7727,
+        2.91
+      ]
+    ],
+    "snow_triangles_by_surface_orientation": {
+      "front": 46,
+      "rear": 52,
+      "side": 100
+    },
+    "side_ridge_cross_profiles_at_y_m": {
+      "-2.0": {
+        "left_ridge_peak_xz_m": [
+          -3.4091,
+          2.266
+        ],
+        "right_ridge_peak_xz_m": [
+          4.7727,
+          2.3021
+        ],
+        "intermediate_pass_at_x0_z_m": 1.8054
+      },
+      "2.0": {
+        "left_ridge_peak_xz_m": [
+          -4.7727,
+          2.5739
+        ],
+        "right_ridge_peak_xz_m": [
+          3.4091,
+          2.4139
+        ],
+        "intermediate_pass_at_x0_z_m": 1.4216
+      }
+    },
+    "material_count": 7,
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
