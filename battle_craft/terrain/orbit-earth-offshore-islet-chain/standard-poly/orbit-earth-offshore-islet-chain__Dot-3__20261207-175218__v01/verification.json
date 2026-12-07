@@ -1,0 +1,131 @@
+{
+  "blend": {
+    "triangles": 624,
+    "dimensions_m": [
+      12.0,
+      7.0,
+      0.8
+    ],
+    "parts": [
+      {
+        "name": "01 Long Reef",
+        "height_m": 0.8,
+        "pivot_m": [
+          -3.10478,
+          1.10616,
+          0.0
+        ],
+        "triangles": 192
+      },
+      {
+        "name": "02 Twin Shoulder",
+        "height_m": 0.56,
+        "pivot_m": [
+          0.66673,
+          -1.83591,
+          0.0
+        ],
+        "triangles": 144
+      },
+      {
+        "name": "03 Splitbank",
+        "height_m": 0.65,
+        "pivot_m": [
+          4.01435,
+          1.91993,
+          0.0
+        ],
+        "triangles": 168
+      },
+      {
+        "name": "04 Skerry",
+        "height_m": 0.4,
+        "pivot_m": [
+          4.26434,
+          -2.61212,
+          0.0
+        ],
+        "triangles": 120
+      }
+    ],
+    "materials": [
+      "Blue slate",
+      "Deep basalt",
+      "Dry grey basalt",
+      "Muted lichen",
+      "Weathered basalt",
+      "Wet tide shelf"
+    ],
+    "minimum_pairwise_separation_lower_bound_m": 1.31795,
+    "normals_finite_and_unit": true,
+    "no_degenerate_triangles": true,
+    "tiered_coasts_all_parts": true
+  },
+  "glb_readback": {
+    "triangles": 624,
+    "dimensions_m": [
+      12.0,
+      7.0,
+      0.8
+    ],
+    "parts": [
+      {
+        "name": "01 Long Reef",
+        "height_m": 0.8,
+        "pivot_m": [
+          -3.10478,
+          1.10616,
+          0.0
+        ],
+        "triangles": 192
+      },
+      {
+        "name": "02 Twin Shoulder",
+        "height_m": 0.56,
+        "pivot_m": [
+          0.66673,
+          -1.83591,
+          0.0
+        ],
+        "triangles": 144
+      },
+      {
+        "name": "03 Splitbank",
+        "height_m": 0.65,
+        "pivot_m": [
+          4.01435,
+          1.91993,
+          0.0
+        ],
+        "triangles": 168
+      },
+      {
+        "name": "04 Skerry",
+        "height_m": 0.4,
+        "pivot_m": [
+          4.26434,
+          -2.61212,
+          0.0
+        ],
+        "triangles": 120
+      }
+    ],
+    "materials": [
+      "Blue slate",
+      "Deep basalt",
+      "Dry grey basalt",
+      "Muted lichen",
+      "Weathered basalt",
+      "Wet tide shelf"
+    ],
+    "minimum_pairwise_separation_lower_bound_m": 1.31795,
+    "normals_finite_and_unit": true,
+    "no_degenerate_triangles": true,
+    "tiered_coasts_all_parts": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "shared_base_mesh": false,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
