@@ -1,0 +1,78 @@
+{
+  "blend": {
+    "meshes": 11,
+    "triangles": 1176,
+    "dimensions_m": [
+      0.3224,
+      0.07437,
+      0.129466
+    ],
+    "minimum_m": [
+      -0.1464,
+      -0.03537,
+      0.0
+    ],
+    "maximum_m": [
+      0.176,
+      0.039,
+      0.129466
+    ],
+    "paw_z_m": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dark_tail_triangles": 56,
+    "materials": [
+      "Cool fur shadow",
+      "Dark glass eye",
+      "Muted ear blush",
+      "Slate pink nose",
+      "Soft throat cream",
+      "Soot-brown tail tip",
+      "Winter ivory"
+    ]
+  },
+  "glb_readback": {
+    "meshes": 11,
+    "triangles": 1176,
+    "dimensions_m": [
+      0.3224,
+      0.07437,
+      0.129466
+    ],
+    "minimum_m": [
+      -0.1464,
+      -0.03537,
+      0.0
+    ],
+    "maximum_m": [
+      0.176,
+      0.039,
+      0.129466
+    ],
+    "paw_z_m": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dark_tail_triangles": 56,
+    "materials": [
+      "Cool fur shadow",
+      "Dark glass eye",
+      "Muted ear blush",
+      "Slate pink nose",
+      "Soft throat cream",
+      "Soot-brown tail tip",
+      "Winter ivory"
+    ]
+  },
+  "source_closed_oriented_meshes": true,
+  "no_degenerate_triangles_and_unit_face_normals": true,
+  "no_external_uris": true,
+  "glb_file_bytes": 40860,
+  "axes": "Z up in Blender, Y up in glTF",
+  "target_engine": "not tested"
+}
