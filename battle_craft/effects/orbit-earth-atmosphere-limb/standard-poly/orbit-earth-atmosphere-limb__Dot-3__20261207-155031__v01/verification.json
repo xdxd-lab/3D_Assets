@@ -1,0 +1,78 @@
+{
+  "blend": {
+    "objects": 1,
+    "dims_m": [
+      24.0,
+      3.2,
+      1.406
+    ],
+    "bounds_min": [
+      -12.0,
+      -1.600000023841858,
+      -0.014000000432133675
+    ],
+    "bounds_max": [
+      12.0,
+      1.600000023841858,
+      1.3919999599456787
+    ],
+    "triangles": 364,
+    "materials": [
+      "01 self-lit ice blue inner edge",
+      "02 blue intermediate band",
+      "03 indigo soft edge",
+      "04 deep falloff",
+      "05 underlying midnight edge"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 1,
+    "dims_m": [
+      24.0,
+      3.2,
+      1.406
+    ],
+    "bounds_min": [
+      -12.0,
+      -1.600000023841858,
+      -0.014000000432133675
+    ],
+    "bounds_max": [
+      12.0,
+      1.600000023841858,
+      1.3919999599456787
+    ],
+    "triangles": 364,
+    "materials": [
+      "01 self-lit ice blue inner edge",
+      "02 blue intermediate band",
+      "03 indigo soft edge",
+      "04 deep falloff",
+      "05 underlying midnight edge"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "emissive_bands": 4,
+  "cross_section": "closed wedge with two distinct end caps; not a ring or planet",
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
