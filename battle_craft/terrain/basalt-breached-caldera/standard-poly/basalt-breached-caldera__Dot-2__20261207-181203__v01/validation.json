@@ -1,0 +1,43 @@
+{
+  "blend": {
+    "dimensions_m": [
+      24.0,
+      20.0,
+      7.0
+    ],
+    "base_z_m": 0.0,
+    "triangles": 1664,
+    "triangles_shell_basin": [
+      1280,
+      384
+    ],
+    "closed_outward_meshes": 2,
+    "center_surface_z_m": 0.4057474136352539,
+    "maximum_z_along_breach_centerline_m": 1.6874809265136719,
+    "flank_crest_probe_min_z_m": 6.640471458435059,
+    "removable_basin": "Lava Basin \u00b7 removable emissive insert",
+    "materials": 9
+  },
+  "glb_round_trip": {
+    "dimensions_m": [
+      24.0,
+      20.0,
+      7.0
+    ],
+    "base_z_m": 0.0,
+    "triangles": 1664,
+    "triangles_shell_basin": [
+      1280,
+      384
+    ],
+    "closed_outward_meshes": 2,
+    "center_surface_z_m": 0.4057474136352539,
+    "maximum_z_along_breach_centerline_m": 1.6874809265136719,
+    "flank_crest_probe_min_z_m": 6.640471458435059,
+    "removable_basin": "Lava Basin \u00b7 removable emissive insert",
+    "materials": 9
+  },
+  "external_dependencies": false,
+  "blender": "4.3.2",
+  "target_engine": "not tested"
+}
