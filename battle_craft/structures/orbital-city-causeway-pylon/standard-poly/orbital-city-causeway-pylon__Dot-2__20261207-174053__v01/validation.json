@@ -1,0 +1,43 @@
+{
+  "blend": {
+    "dimensions_m": [
+      24.0,
+      14.0,
+      42.0
+    ],
+    "origins_at_foundation_bottom_center": true,
+    "triangles": 648,
+    "objects": 34,
+    "materials": 5,
+    "stays_per_quadrant": {
+      "west port": 3,
+      "west starboard": 3,
+      "east port": 3,
+      "east starboard": 3
+    },
+    "closed_outward_meshes": 34,
+    "no_deck_or_platform": true
+  },
+  "glb_round_trip": {
+    "dimensions_m": [
+      24.0,
+      14.0,
+      42.0
+    ],
+    "origins_at_foundation_bottom_center": true,
+    "triangles": 648,
+    "objects": 34,
+    "materials": 5,
+    "stays_per_quadrant": {
+      "west port": 3,
+      "west starboard": 3,
+      "east port": 3,
+      "east starboard": 3
+    },
+    "closed_outward_meshes": 34,
+    "no_deck_or_platform": true
+  },
+  "external_dependencies": false,
+  "blender": "4.3.2",
+  "target_engine": "not tested"
+}
