@@ -1,0 +1,36 @@
+{
+  "blend": {
+    "dimensions_m": [
+      26.0,
+      26.0,
+      110.0
+    ],
+    "triangles": 496,
+    "objects": 16,
+    "materials": [
+      "Antenna pearl",
+      "Chamfer bands | matte graphite",
+      "Independent emission | Ice blue ribs",
+      "Midnight glazing",
+      "Titanium ceramic | pearl"
+    ]
+  },
+  "glb_round_trip": {
+    "dimensions_m": [
+      26.0,
+      26.0,
+      110.0
+    ],
+    "triangles": 496,
+    "objects": 16,
+    "materials": [
+      "Antenna pearl",
+      "Chamfer bands | matte graphite",
+      "Independent emission | Ice blue ribs",
+      "Midnight glazing",
+      "Titanium ceramic | pearl"
+    ]
+  },
+  "external_dependencies": false,
+  "target_engine": "not tested"
+}
