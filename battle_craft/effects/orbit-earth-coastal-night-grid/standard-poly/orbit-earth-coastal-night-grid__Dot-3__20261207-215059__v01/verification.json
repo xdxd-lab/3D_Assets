@@ -1,0 +1,78 @@
+{
+  "blend": {
+    "dimensions_m": [
+      10.0,
+      7.0,
+      0.16
+    ],
+    "triangles": 428,
+    "objects_by_tier": {
+      "L0": 1,
+      "L1": 2,
+      "L2": 4,
+      "L3": 8,
+      "Node": 1
+    },
+    "material_count": 5,
+    "emissive_materials_all": true,
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "glb_readback": {
+    "dimensions_m": [
+      10.0,
+      7.0,
+      0.16
+    ],
+    "triangles": 428,
+    "objects_by_tier": {
+      "L0": 1,
+      "L1": 2,
+      "L2": 4,
+      "L3": 8,
+      "Node": 1
+    },
+    "material_count": 5,
+    "emissive_materials_all": true,
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested",
+  "preview_96px": {
+    "antialias": "Lanczos from 768 px rendered views",
+    "sample_measure": "max lit minus unlit RGB sum in 3\u00d73 pixel region at each branch interior and each node ring quadrant",
+    "branch_groups_tier_0_1_2_3_differences": {
+      "0": [
+        528
+      ],
+      "1": [
+        491,
+        504
+      ],
+      "2": [
+        489,
+        477,
+        464,
+        514
+      ],
+      "3": [
+        411,
+        393,
+        390,
+        413,
+        400,
+        411,
+        408,
+        441
+      ]
+    },
+    "node_ring_quadrants_differences": [
+      508,
+      505,
+      515,
+      521
+    ],
+    "visually_checked_at_native_96_px": true
+  }
+}
