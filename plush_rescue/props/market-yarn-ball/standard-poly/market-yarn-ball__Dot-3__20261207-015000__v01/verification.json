@@ -1,0 +1,114 @@
+{
+  "blend": {
+    "objects": 5,
+    "dims_m": [
+      0.44,
+      0.44,
+      0.38
+    ],
+    "bounds_min": [
+      -0.2199999988079071,
+      -0.2199999988079071,
+      0.0
+    ],
+    "bounds_max": [
+      0.2199999988079071,
+      0.2199999988079071,
+      0.3799999952316284
+    ],
+    "triangles": 692,
+    "materials": [
+      "Yarn | blush",
+      "Yarn | guava",
+      "Yarn | raspberry shadow",
+      "Yarn | rose"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 5,
+    "dims_m": [
+      0.44,
+      0.44,
+      0.38
+    ],
+    "bounds_min": [
+      -0.2199999988079071,
+      -0.2199999988079071,
+      0.0
+    ],
+    "bounds_max": [
+      0.2199999988079071,
+      0.2199999988079071,
+      0.3799999952316284
+    ],
+    "triangles": 692,
+    "materials": [
+      "Yarn | blush",
+      "Yarn | guava",
+      "Yarn | raspberry shadow",
+      "Yarn | rose"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
