@@ -1,0 +1,55 @@
+{
+  "blend": {
+    "three_independent_sheets": true,
+    "dimensions_m": [
+      16.0,
+      6.0,
+      3.0
+    ],
+    "triangles": 144,
+    "peak_vertex_alphas": [
+      0.5371,
+      0.5281,
+      0.4791
+    ],
+    "zero_alpha_rim_vertices_per_sheet": [
+      22,
+      22,
+      22
+    ],
+    "materials": [
+      "Ash gray | vertex alpha",
+      "Ash gray | vertex alpha",
+      "Ash gray | vertex alpha"
+    ]
+  },
+  "glb_readback": {
+    "three_independent_sheets": true,
+    "dimensions_m": [
+      16.0,
+      6.0,
+      3.0
+    ],
+    "triangles": 144,
+    "peak_vertex_alphas": [
+      0.5373,
+      0.5294,
+      0.4784
+    ],
+    "zero_alpha_rim_vertices_per_sheet": [
+      22,
+      22,
+      22
+    ],
+    "materials": [
+      "Ash gray | vertex alpha",
+      "Ash gray | vertex alpha",
+      "Ash gray | vertex alpha"
+    ]
+  },
+  "glb_alpha": "BLEND; COLOR_0 alpha, double-sided",
+  "nondegenerate_and_normals_toward_minus_y": true,
+  "no_external_uris": true,
+  "axes": "BLEND Z-up; GLB Y-up",
+  "target_engine": "not tested"
+}
