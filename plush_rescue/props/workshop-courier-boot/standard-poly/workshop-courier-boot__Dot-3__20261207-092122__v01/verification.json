@@ -1,0 +1,256 @@
+{
+  "blend": {
+    "objects": 18,
+    "dims_m": [
+      0.14,
+      0.29,
+      0.229
+    ],
+    "bounds_min": [
+      -0.07000000029802322,
+      -0.14499999582767487,
+      0.0
+    ],
+    "bounds_max": [
+      0.07000000029802322,
+      0.14499999582767487,
+      0.2290000021457672
+    ],
+    "triangles": 544,
+    "materials": [
+      "Almond cushion midsole",
+      "Burnt saffron leather",
+      "Cloud-jade speed tabs",
+      "Dark woven lining",
+      "Juniper rubber",
+      "Pale flax shoe lace",
+      "Ribbed bottle-green cuff",
+      "Soft terra cotta toe cap"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 18,
+    "dims_m": [
+      0.14,
+      0.29,
+      0.229
+    ],
+    "bounds_min": [
+      -0.07000000029802322,
+      -0.14499999582767487,
+      0.0
+    ],
+    "bounds_max": [
+      0.07000000029802322,
+      0.14499999582767487,
+      0.2290000021457672
+    ],
+    "triangles": 544,
+    "materials": [
+      "Almond cushion midsole",
+      "Burnt saffron leather",
+      "Cloud-jade speed tabs",
+      "Dark woven lining",
+      "Juniper rubber",
+      "Pale flax shoe lace",
+      "Ribbed bottle-green cuff",
+      "Soft terra cotta toe cap"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "opening_depth_m": 0.084,
+  "opening_floor_probe_samples": 5,
+  "lace_crossing_ray_hits": 3,
+  "side_tapes": 4,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
