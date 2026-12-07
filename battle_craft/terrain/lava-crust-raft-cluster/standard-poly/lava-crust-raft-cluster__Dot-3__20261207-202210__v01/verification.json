@@ -1,0 +1,169 @@
+{
+  "blend": {
+    "dimensions_m": [
+      5.0,
+      4.0,
+      0.55
+    ],
+    "triangles": 588,
+    "rafts": [
+      {
+        "name": "Raft 01",
+        "base_pivot_m": [
+          -1.38802,
+          0.54101,
+          0.0
+        ],
+        "height_m": 0.55,
+        "triangles": 132,
+        "emissive_rim_triangles": 37,
+        "rim_max_height_fraction": 0.455
+      },
+      {
+        "name": "Raft 02",
+        "base_pivot_m": [
+          0.5208,
+          1.25599,
+          0.0
+        ],
+        "height_m": 0.39,
+        "triangles": 120,
+        "emissive_rim_triangles": 34,
+        "rim_max_height_fraction": 0.46031
+      },
+      {
+        "name": "Raft 03",
+        "base_pivot_m": [
+          1.7578,
+          -0.36387,
+          0.0
+        ],
+        "height_m": 0.48,
+        "triangles": 120,
+        "emissive_rim_triangles": 34,
+        "rim_max_height_fraction": 0.45918
+      },
+      {
+        "name": "Raft 04",
+        "base_pivot_m": [
+          -0.17234,
+          -0.87776,
+          0.0
+        ],
+        "height_m": 0.34,
+        "triangles": 108,
+        "emissive_rim_triangles": 30,
+        "rim_max_height_fraction": 0.45968
+      },
+      {
+        "name": "Raft 05",
+        "base_pivot_m": [
+          -1.65461,
+          -1.50336,
+          0.0
+        ],
+        "height_m": 0.31,
+        "triangles": 108,
+        "emissive_rim_triangles": 30,
+        "rim_max_height_fraction": 0.45611
+      }
+    ],
+    "materials": [
+      "Cold basalt",
+      "Dusty mineral facet",
+      "Obsidian matte",
+      "Oxide transition",
+      "Rim / embers",
+      "Rim / honey fissure",
+      "Slate violet"
+    ],
+    "separation_lower_bound_m": 0.17975,
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "glb_readback": {
+    "dimensions_m": [
+      5.0,
+      4.0,
+      0.55
+    ],
+    "triangles": 588,
+    "rafts": [
+      {
+        "name": "Raft 01",
+        "base_pivot_m": [
+          -1.38802,
+          0.54101,
+          0.0
+        ],
+        "height_m": 0.55,
+        "triangles": 132,
+        "emissive_rim_triangles": 37,
+        "rim_max_height_fraction": 0.455
+      },
+      {
+        "name": "Raft 02",
+        "base_pivot_m": [
+          0.5208,
+          1.25599,
+          0.0
+        ],
+        "height_m": 0.39,
+        "triangles": 120,
+        "emissive_rim_triangles": 34,
+        "rim_max_height_fraction": 0.46031
+      },
+      {
+        "name": "Raft 03",
+        "base_pivot_m": [
+          1.7578,
+          -0.36387,
+          0.0
+        ],
+        "height_m": 0.48,
+        "triangles": 120,
+        "emissive_rim_triangles": 34,
+        "rim_max_height_fraction": 0.45918
+      },
+      {
+        "name": "Raft 04",
+        "base_pivot_m": [
+          -0.17234,
+          -0.87776,
+          0.0
+        ],
+        "height_m": 0.34,
+        "triangles": 108,
+        "emissive_rim_triangles": 30,
+        "rim_max_height_fraction": 0.45968
+      },
+      {
+        "name": "Raft 05",
+        "base_pivot_m": [
+          -1.65461,
+          -1.50336,
+          0.0
+        ],
+        "height_m": 0.31,
+        "triangles": 108,
+        "emissive_rim_triangles": 30,
+        "rim_max_height_fraction": 0.45611
+      }
+    ],
+    "materials": [
+      "Cold basalt",
+      "Dusty mineral facet",
+      "Obsidian matte",
+      "Oxide transition",
+      "Rim / embers",
+      "Rim / honey fissure",
+      "Slate violet"
+    ],
+    "separation_lower_bound_m": 0.17975,
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "shared_base_mesh": false,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
