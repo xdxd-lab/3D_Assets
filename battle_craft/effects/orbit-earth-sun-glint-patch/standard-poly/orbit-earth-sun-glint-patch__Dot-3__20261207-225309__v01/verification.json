@@ -1,0 +1,69 @@
+{
+  "blend": {
+    "parts": 3,
+    "triangles": 300,
+    "dimensions_m": [
+      16.0,
+      8.0,
+      0.3
+    ],
+    "clear_water_gaps_y_m": [
+      0.6746,
+      1.46607
+    ],
+    "materials_per_part": [
+      [
+        "Copper edge",
+        "Dark amber base",
+        "Honey crest"
+      ],
+      [
+        "Copper edge",
+        "Dark amber base",
+        "Pale gold crest"
+      ],
+      [
+        "Copper edge",
+        "Dark amber base",
+        "Ochre crest"
+      ]
+    ]
+  },
+  "glb_readback": {
+    "parts": 3,
+    "triangles": 300,
+    "dimensions_m": [
+      16.0,
+      8.0,
+      0.3
+    ],
+    "clear_water_gaps_y_m": [
+      0.6746,
+      1.46607
+    ],
+    "materials_per_part": [
+      [
+        "Copper edge",
+        "Dark amber base",
+        "Honey crest"
+      ],
+      [
+        "Copper edge",
+        "Dark amber base",
+        "Pale gold crest"
+      ],
+      [
+        "Copper edge",
+        "Dark amber base",
+        "Ochre crest"
+      ]
+    ]
+  },
+  "closed_oriented_source_meshes": true,
+  "no_degenerate_faces": true,
+  "unit_face_normals": true,
+  "no_external_uris": true,
+  "units": "meters",
+  "output_axes": "Blender Z up; GLB Y up",
+  "target_engine": "not tested"
+}
