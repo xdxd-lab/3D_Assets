@@ -1,0 +1,82 @@
+{
+  "blend": {
+    "objects": 1,
+    "dims_m": [
+      4.5,
+      1.7,
+      1.5
+    ],
+    "bounds_min": [
+      -2.25,
+      -0.800000011920929,
+      -0.75
+    ],
+    "bounds_max": [
+      2.25,
+      0.8999999761581421,
+      0.75
+    ],
+    "triangles": 416,
+    "materials": [
+      "Indigo dust body",
+      "Muted blue scattering edge",
+      "Outer shadow skin",
+      "Velvet graphite interior"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 1,
+    "dims_m": [
+      4.5,
+      1.7,
+      1.5
+    ],
+    "bounds_min": [
+      -2.25,
+      -0.800000011920929,
+      -0.75
+    ],
+    "bounds_max": [
+      2.25,
+      0.8999999761581421,
+      0.75
+    ],
+    "triangles": 416,
+    "materials": [
+      "Indigo dust body",
+      "Muted blue scattering edge",
+      "Outer shadow skin",
+      "Velvet graphite interior"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "emissive_materials": 0,
+  "tip_silhouette_rays_at_x_1_6_m": [
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
