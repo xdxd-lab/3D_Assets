@@ -1,0 +1,87 @@
+{
+  "blend": {
+    "dimensions_m": [
+      8.0,
+      2.4,
+      6.0
+    ],
+    "triangles": 176,
+    "star_count": 22,
+    "stars_per_depth_band": {
+      "far": 11,
+      "near": 11
+    },
+    "depth_band_y_m": {
+      "far": 1.1,
+      "near": -1.1
+    },
+    "diameter_bands_x_m": {
+      "1": [
+        0.07248,
+        0.07699
+      ],
+      "2": [
+        0.13057,
+        0.13483
+      ],
+      "3": [
+        0.22174,
+        0.22682
+      ]
+    },
+    "yaw_views_deg": [
+      -15,
+      0,
+      15
+    ],
+    "relative_shift_between_extreme_views_m": 1.1388,
+    "relative_shift_between_extreme_views_px_at_720": 85.41,
+    "material_count": 6,
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "glb_readback": {
+    "dimensions_m": [
+      8.0,
+      2.4,
+      6.0
+    ],
+    "triangles": 176,
+    "star_count": 22,
+    "stars_per_depth_band": {
+      "far": 11,
+      "near": 11
+    },
+    "depth_band_y_m": {
+      "far": 1.1,
+      "near": -1.1
+    },
+    "diameter_bands_x_m": {
+      "1": [
+        0.07248,
+        0.07699
+      ],
+      "2": [
+        0.13057,
+        0.13483
+      ],
+      "3": [
+        0.22174,
+        0.22682
+      ]
+    },
+    "yaw_views_deg": [
+      -15,
+      0,
+      15
+    ],
+    "relative_shift_between_extreme_views_m": 1.1388,
+    "relative_shift_between_extreme_views_px_at_720": 85.41,
+    "material_count": 6,
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "glb_emission_extension": "KHR_materials_emissive_strength",
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
