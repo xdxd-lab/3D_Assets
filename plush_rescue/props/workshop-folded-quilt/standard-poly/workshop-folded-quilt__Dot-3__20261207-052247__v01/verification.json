@@ -1,0 +1,282 @@
+{
+  "fold_details_blend": {
+    "folds": 3,
+    "patches": 6,
+    "free_fringe_tips": 11,
+    "lowest_tip_y_m": -0.17122383415699005
+  },
+  "fold_details_glb": {
+    "folds": 3,
+    "patches": 6,
+    "free_fringe_tips": 11,
+    "lowest_tip_y_m": -0.17122383415699005
+  },
+  "blend": {
+    "objects": 20,
+    "dims_m": [
+      0.42,
+      0.30222,
+      0.14
+    ],
+    "bounds_min": [
+      -0.20999999344348907,
+      -0.17122383415699005,
+      0.0
+    ],
+    "bounds_max": [
+      0.20999999344348907,
+      0.13099999725818634,
+      0.14000000059604645
+    ],
+    "triangles": 760,
+    "materials": [
+      "Apricot cotton",
+      "Dusty mauve cotton",
+      "Midnight navy binding",
+      "Natural flax tassels",
+      "Oat cream cotton",
+      "Rain-blue cotton",
+      "Willow sage cotton"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "glb_readback": {
+    "objects": 20,
+    "dims_m": [
+      0.42,
+      0.30222,
+      0.14
+    ],
+    "bounds_min": [
+      -0.20999999344348907,
+      -0.17122383415699005,
+      0.0
+    ],
+    "bounds_max": [
+      0.20999999344348907,
+      0.13099999725818634,
+      0.14000000059604645
+    ],
+    "triangles": 760,
+    "materials": [
+      "Apricot cotton",
+      "Dusty mauve cotton",
+      "Midnight navy binding",
+      "Natural flax tassels",
+      "Oat cream cotton",
+      "Rain-blue cotton",
+      "Willow sage cotton"
+    ],
+    "degenerate_triangles": 0,
+    "origins_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "all_face_normals_finite": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
