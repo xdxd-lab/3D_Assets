@@ -1,0 +1,40 @@
+{
+  "blend": {
+    "dimensions_m": [
+      1.5,
+      0.28,
+      1.15
+    ],
+    "triangles": 698,
+    "rock_triangles": 392,
+    "gold_triangles": 306,
+    "bottom_ground_area_m2": 0.24314,
+    "rock_mats": 6,
+    "engraving_mats": 3,
+    "main_star_points": 8,
+    "engraving_triangle_centers_above_face": 306,
+    "min_center_clearance_m": 0.00034,
+    "origin": "center at rock base, Z=0"
+  },
+  "glb_round_trip": {
+    "dimensions_m": [
+      1.5,
+      0.28,
+      1.15
+    ],
+    "triangles": 698,
+    "rock_triangles": 392,
+    "gold_triangles": 306,
+    "bottom_ground_area_m2": 0.24314,
+    "rock_mats": 6,
+    "engraving_mats": 3,
+    "main_star_points": 8,
+    "engraving_triangle_centers_above_face": 306,
+    "min_center_clearance_m": 0.00034,
+    "origin": "center at rock base, Z=0"
+  },
+  "external_dependencies": false,
+  "glb_bytes": 57276,
+  "blender": "4.3.2",
+  "target_engine": "not tested"
+}
