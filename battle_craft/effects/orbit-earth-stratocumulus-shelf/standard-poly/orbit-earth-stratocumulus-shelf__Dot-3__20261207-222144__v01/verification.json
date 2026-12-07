@@ -1,0 +1,76 @@
+{
+  "blend": {
+    "dimensions_m": [
+      18.0,
+      6.0,
+      2.0
+    ],
+    "triangles": 600,
+    "three_crest_peak_xz_m": [
+      [
+        -5.25,
+        2.0
+      ],
+      [
+        0.0,
+        1.9991
+      ],
+      [
+        5.25,
+        1.9092
+      ]
+    ],
+    "sun_side_to_tail_height_drop_m_at_each_crest": [
+      0.75004,
+      0.59413,
+      0.53701
+    ],
+    "materials": [
+      "Cool back edge",
+      "Morning cream",
+      "Pale warm cloud",
+      "Shaded underside",
+      "Violet grey shoulder"
+    ],
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "glb_readback": {
+    "dimensions_m": [
+      18.0,
+      6.0,
+      2.0
+    ],
+    "triangles": 600,
+    "three_crest_peak_xz_m": [
+      [
+        -5.25,
+        2.0
+      ],
+      [
+        0.0,
+        1.9991
+      ],
+      [
+        5.25,
+        1.9092
+      ]
+    ],
+    "sun_side_to_tail_height_drop_m_at_each_crest": [
+      0.75004,
+      0.59413,
+      0.53701
+    ],
+    "materials": [
+      "Cool back edge",
+      "Morning cream",
+      "Pale warm cloud",
+      "Shaded underside",
+      "Violet grey shoulder"
+    ],
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
