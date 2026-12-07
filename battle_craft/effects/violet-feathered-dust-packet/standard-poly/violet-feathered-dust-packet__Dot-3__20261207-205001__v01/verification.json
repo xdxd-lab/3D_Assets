@@ -1,0 +1,86 @@
+{
+  "blend": {
+    "dimensions_m": [
+      3.4,
+      1.4,
+      1.8
+    ],
+    "triangles": 384,
+    "layers": [
+      {
+        "name": "A | near dark violet",
+        "triangles": 128,
+        "y_bounds_m": [
+          -0.7,
+          -0.42346
+        ],
+        "linear_base_luminance_mean": 0.07217
+      },
+      {
+        "name": "B | middle dusky lilac",
+        "triangles": 128,
+        "y_bounds_m": [
+          -0.15002,
+          0.14687
+        ],
+        "linear_base_luminance_mean": 0.0986
+      },
+      {
+        "name": "C | far lifted violet",
+        "triangles": 128,
+        "y_bounds_m": [
+          0.47233,
+          0.7
+        ],
+        "linear_base_luminance_mean": 0.1242
+      }
+    ],
+    "minimum_y_gap_m": 0.27344,
+    "all_materials_nonemissive": true,
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "glb_readback": {
+    "dimensions_m": [
+      3.4,
+      1.4,
+      1.8
+    ],
+    "triangles": 384,
+    "layers": [
+      {
+        "name": "A | near dark violet",
+        "triangles": 128,
+        "y_bounds_m": [
+          -0.7,
+          -0.42346
+        ],
+        "linear_base_luminance_mean": 0.07217
+      },
+      {
+        "name": "B | middle dusky lilac",
+        "triangles": 128,
+        "y_bounds_m": [
+          -0.15002,
+          0.14687
+        ],
+        "linear_base_luminance_mean": 0.0986
+      },
+      {
+        "name": "C | far lifted violet",
+        "triangles": 128,
+        "y_bounds_m": [
+          0.47233,
+          0.7
+        ],
+        "linear_base_luminance_mean": 0.1242
+      }
+    ],
+    "minimum_y_gap_m": 0.27344,
+    "all_materials_nonemissive": true,
+    "unit_normals_and_no_degenerate_triangles": true
+  },
+  "closed_oriented_source_meshes": true,
+  "no_external_uris": true,
+  "native_glb_axis": "Y up per glTF exporter; Blender readback Z up",
+  "target_engine": "not tested"
+}
