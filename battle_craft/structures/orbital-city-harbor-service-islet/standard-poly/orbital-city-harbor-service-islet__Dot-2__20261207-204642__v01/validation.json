@@ -1,0 +1,33 @@
+{
+  "blend": {
+    "bounds_m": [
+      88.0,
+      42.0,
+      6.0
+    ],
+    "origin": "bounding rectangle center at lowest face",
+    "triangles": 584,
+    "meshes": 35,
+    "closed_outward": true,
+    "flat_deck_z_m": 5.95,
+    "berth_test_points_clear": 4,
+    "materials_used": 8
+  },
+  "glb_round_trip": {
+    "bounds_m": [
+      88.0,
+      42.0,
+      6.0
+    ],
+    "origin": "bounding rectangle center at lowest face",
+    "triangles": 584,
+    "meshes": 35,
+    "closed_outward": true,
+    "flat_deck_z_m": 5.95,
+    "berth_test_points_clear": 4,
+    "materials_used": 8
+  },
+  "external_dependencies": false,
+  "blender": "4.3.2",
+  "target_engine": "not tested"
+}
