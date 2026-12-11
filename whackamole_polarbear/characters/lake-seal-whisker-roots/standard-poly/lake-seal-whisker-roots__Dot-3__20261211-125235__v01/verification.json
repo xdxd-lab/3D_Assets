@@ -1,0 +1,37 @@
+{
+  "triangles": 748,
+  "bounds_m": [
+    [
+      -0.07199999690055847,
+      -0.032099999487400055,
+      -0.028598837554454803
+    ],
+    [
+      0.07199999690055847,
+      0.0,
+      0.028598837554454803
+    ]
+  ],
+  "glb_bounds_m": [
+    [
+      -0.07199999690055847,
+      -0.032099999487400055,
+      -0.028598837554454803
+    ],
+    [
+      0.07199999690055847,
+      0.0,
+      0.028598837554454803
+    ]
+  ],
+  "closed_pad_meshes": 2,
+  "graphic_mark_meshes": 2,
+  "pad_gap_m": 0.012000001966953278,
+  "anchor_count": 10,
+  "anchor_surface_max_residual_m": 1.862645149230957e-09,
+  "glb_anchor_position_max_residual_m": 0.0,
+  "glb_anchor_axis_max_residual": 1.884864366154897e-07,
+  "glb_geometry_error_m": 0.0,
+  "glb_external_uris": false,
+  "engine_tested": false
+}
