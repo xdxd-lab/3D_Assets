@@ -1,0 +1,42 @@
+{
+  "triangles": 848,
+  "editable_closed_components": 8,
+  "bounds_m": [
+    [
+      -0.052967119961977005,
+      -0.08198244869709015,
+      0.0
+    ],
+    [
+      0.05302697420120239,
+      0.06199999898672104,
+      0.0729999989271164
+    ]
+  ],
+  "glb_bounds_m": [
+    [
+      -0.052967119961977005,
+      -0.08198244869709015,
+      0.0
+    ],
+    [
+      0.05302697420120239,
+      0.06199999898672104,
+      0.0729999989271164
+    ]
+  ],
+  "front_toe_ray_hits": [
+    "Toe 01 | independent",
+    "Toe 02 | independent",
+    "Toe 03 | independent",
+    "Toe 04 | independent"
+  ],
+  "underside_tuft_ray_hits": [
+    "Fur tuft 01 | underside",
+    "Fur tuft 02 | underside",
+    "Fur tuft 03 | underside"
+  ],
+  "glb_geometry_error_m": 3.725290298461914e-09,
+  "glb_external_uris": false,
+  "engine_tested": false
+}
