@@ -1,0 +1,38 @@
+{
+  "triangles": 912,
+  "bounds_m": [
+    [
+      -0.017266511917114258,
+      -0.03035060130059719,
+      -0.20331647992134094
+    ],
+    [
+      0.36149951815605164,
+      0.057785481214523315,
+      0.0160077977925539
+    ]
+  ],
+  "glb_bounds_m": [
+    [
+      -0.017266511917114258,
+      -0.03035060130059719,
+      -0.20331647992134094
+    ],
+    [
+      0.36149951815605164,
+      0.057785481214523315,
+      0.0160077977925539
+    ]
+  ],
+  "nominal_tip_rise_from_lowest_center_m": {
+    "LONG": 0.05731986463069916,
+    "SHORT": 0.026260271668434143
+  },
+  "closed_ribbon_meshes": 2,
+  "mesh_overlap": false,
+  "min_sample_vertex_to_other_surface_m": 0.02387828193604946,
+  "glb_mount_error_m": 0.0,
+  "glb_geometry_error_m": 0.0,
+  "glb_external_uris": false,
+  "unity_tested": false
+}
