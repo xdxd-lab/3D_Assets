@@ -1,0 +1,61 @@
+{
+  "blend": {
+    "triangles": 718,
+    "bounds_m": [
+      [
+        0.0,
+        -0.04044210538268089,
+        -0.11880242824554443
+      ],
+      [
+        0.29100000858306885,
+        0.04032173007726669,
+        0.09102358669042587
+      ]
+    ],
+    "volume_m3": 0.0017491863011381778,
+    "world_pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "01 | Slate blue dorsal",
+      "02 | Frost ivory ventral",
+      "03 | Storm blue edge"
+    ]
+  },
+  "glb": {
+    "triangles": 718,
+    "bounds_m": [
+      [
+        0.0,
+        -0.04044210538268089,
+        -0.11880242824554443
+      ],
+      [
+        0.29100000858306885,
+        0.04032173007726669,
+        0.09102358669042587
+      ]
+    ],
+    "volume_m3": null,
+    "world_pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "01 | Slate blue dorsal",
+      "02 | Frost ivory ventral",
+      "03 | Storm blue edge"
+    ]
+  },
+  "glb_bytes": 17752,
+  "mirror_matched_vertices": 337,
+  "mirror_max_error_m": 0.0,
+  "glb_bounds_match": true,
+  "glb_geometry_max_error_m": 0.0,
+  "glb_external_uris": false,
+  "engine_tested": false
+}
