@@ -1,0 +1,35 @@
+{
+  "triangles": 734,
+  "bounds_m": [
+    [
+      -0.02101839892566204,
+      -0.017349999397993088,
+      -0.025599999353289604
+    ],
+    [
+      0.02101839892566204,
+      0.0,
+      0.025599999353289604
+    ]
+  ],
+  "glb_bounds_m": [
+    [
+      -0.02101839892566204,
+      -0.017349999397993088,
+      -0.025599999353289604
+    ],
+    [
+      0.02101839892566204,
+      0.0,
+      0.025599999353289604
+    ]
+  ],
+  "cavity_center_depth_from_outer_rim_peak_m": 0.015349995344877243,
+  "cavity_open_ray_hits": 4,
+  "tongue_visible_at_center": true,
+  "back_mating_plane": "Y=0",
+  "back_mating_samples": 5,
+  "glb_geometry_error_m": 0.0,
+  "glb_external_uris": false,
+  "unity_tested": false
+}
