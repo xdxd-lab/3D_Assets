@@ -1,0 +1,43 @@
+{
+  "triangles": 932,
+  "bounds_m": [
+    [
+      -0.04585999995470047,
+      -0.010449999943375587,
+      -0.02757461741566658
+    ],
+    [
+      0.05000000074505806,
+      0.0,
+      0.02757461741566658
+    ]
+  ],
+  "glb_bounds_m": [
+    [
+      -0.04585999995470047,
+      -0.010449999943375587,
+      -0.02757461741566658
+    ],
+    [
+      0.05000000074505806,
+      0.0,
+      0.02757461741566658
+    ]
+  ],
+  "closed_independent_meshes": 6,
+  "independent_translation_checks": 6,
+  "gaze_example_shift_mm": [
+    3.5,
+    0,
+    2.5
+  ],
+  "iris_coverage_ray_count_per_pose": 10,
+  "center_depth_order": [
+    "pupil",
+    "iris",
+    "sclera"
+  ],
+  "glb_geometry_error_m": 0.0,
+  "glb_external_uris": false,
+  "unity_tested": false
+}
