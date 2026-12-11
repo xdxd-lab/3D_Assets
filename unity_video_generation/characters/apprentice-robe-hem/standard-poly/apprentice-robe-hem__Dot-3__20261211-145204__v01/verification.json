@@ -1,0 +1,36 @@
+{
+  "triangles": 808,
+  "bounds_m": [
+    [
+      -0.20222866535186768,
+      -0.005450000055134296,
+      0.0
+    ],
+    [
+      0.20222866535186768,
+      0.12355834990739822,
+      0.0860000029206276
+    ]
+  ],
+  "glb_bounds_m": [
+    [
+      -0.20222866535186768,
+      -0.005450000055134296,
+      0.0
+    ],
+    [
+      0.20222866535186768,
+      0.12355834990739822,
+      0.0860000029206276
+    ]
+  ],
+  "mate_radius_m": 0.22,
+  "arc_degrees": 128,
+  "inner_mate_ray_count": 41,
+  "max_mate_error_m": 0.00011770546436309925,
+  "independent_star_islands": 7,
+  "visible_star_center_rays": 7,
+  "glb_geometry_error_m": 0.0,
+  "glb_external_uris": false,
+  "unity_tested": false
+}
