@@ -1,0 +1,48 @@
+{
+  "triangles": 960,
+  "bounds_m": [
+    [
+      -0.14900000393390656,
+      -0.13500000536441803,
+      0.0
+    ],
+    [
+      0.14900000393390656,
+      0.13500000536441803,
+      0.26686057448387146
+    ]
+  ],
+  "glb_bounds_m": [
+    [
+      -0.14900000393390656,
+      -0.13500000536441803,
+      0.0
+    ],
+    [
+      0.14900000393390656,
+      0.13500000536441803,
+      0.26686057448387146
+    ]
+  ],
+  "closed_parts_volume_m3": {
+    "CHENG_HAT_SHELL": 0.0019079049126176546,
+    "CHENG_HAT_SOCKET_RING": 5.573430591444919e-05
+  },
+  "ring_inner_diameter_mm": [
+    172,
+    150
+  ],
+  "ring_height_mm": 18,
+  "ring_radial_ray_count": 20,
+  "ring_max_residual_m": 1.5359765386647212e-08,
+  "open_aperture_vertical_rays": 5,
+  "center_cavity_depth_m": 0.21609291434288025,
+  "bent_tip_xyz_m": [
+    -0.12600000202655792,
+    0.010999999940395355,
+    0.23399999737739563
+  ],
+  "glb_geometry_error_m": 0.0,
+  "glb_external_uris": false,
+  "unity_tested": false
+}
