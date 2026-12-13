@@ -1,0 +1,40 @@
+{
+  "issue": 215,
+  "blender": "4.3.2",
+  "triangles": 400,
+  "triangle_limit": 500,
+  "bounds_xyz_mm": [
+    56.0353,
+    5.0887,
+    53.2927
+  ],
+  "chest_proxy_parabolic_radii_mm_XZ": [
+    145,
+    230
+  ],
+  "back_sample_clearance_min_mm": 0.34155,
+  "back_sample_clearance_max_mm": 1.301624,
+  "chest_probe_points": 334,
+  "proxy_triangle_overlap_count": 0,
+  "blend_reopened": true,
+  "glb_readback": true,
+  "proxy_excluded": true,
+  "unity_tested": false,
+  "production_bodice_tested": false,
+  "thumbnail_width_px": 96,
+  "silhouette_5_peak_radii_px": [
+    35.0,
+    35.5,
+    35.5,
+    35.5,
+    35.5
+  ],
+  "silhouette_5_valley_radii_px": [
+    18.5,
+    18.5,
+    19.0,
+    18.5,
+    18.5
+  ],
+  "silhouette_min_peak_minus_max_valley_px": 16.0
+}
