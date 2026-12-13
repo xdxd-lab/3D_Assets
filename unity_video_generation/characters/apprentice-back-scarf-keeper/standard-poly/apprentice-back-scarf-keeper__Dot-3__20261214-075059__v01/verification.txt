@@ -1,0 +1,7 @@
+#231 | Blender 4.3.2 | both reopened BLEND and isolated GLB import PASS.
+Both: 472 triangles <= 600; bounding dimensions 46.200 × 8.920 × 10.600 mm (X/Y/Z); group origin at (0,0,0).
+Four mesh parts: two closed, separated through-slot rings, body-side bridge, and center inlay. Three supplied materials; no ribbon meshes in GLB.
+Slot X centers -11.9 and +11.9 mm; separate rings' exterior X separation 1.400 mm.
+Gauge per slot 15.000(X) × 0.700(Y) × 34.000(Z) mm, translated along Z in 19 positions, offsets -18 to +18 mm with 2 mm increments. BVH intersection count: 0 for all positions in both formats.
+Cross-section radial tests at Z -4..4 mm show minimum 1.300 mm each width-side, 1.200 mm each depth-side. Nine axial rays per slot confirm the channel stays open end-to-end.
+Two 704×704 PNGs. Unity, A07 collar/ribbon mating and cloth deformation not tested.
