@@ -1,0 +1,22 @@
+{
+  "issue": 254,
+  "blender": "4.3.2",
+  "triangles": 900,
+  "triangle_limit": 950,
+  "bounds_xyz_mm": [
+    188.801,
+    75.0,
+    189.407
+  ],
+  "outline_lobes": 5,
+  "centroid_origin_error_mm": 7e-06,
+  "readback_centroid_origin_error_mm": 8e-06,
+  "front_45_center_material": "Face | milk blue",
+  "reverse_45_center_material": "Reverse badge colour | dusk blue",
+  "mesh_volume_cc": 966.97,
+  "source_non_manifold_edges": 0,
+  "blend_reopened": true,
+  "glb_readback": true,
+  "unity_tested": false,
+  "rigged": false
+}
