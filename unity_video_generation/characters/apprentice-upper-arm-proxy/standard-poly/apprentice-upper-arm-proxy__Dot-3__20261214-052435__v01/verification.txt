@@ -1,0 +1,7 @@
+Blender 4.3.2, issue #222. BLEND reopen and standalone GLB read-back: PASS.
+Both: one surface mesh, 500 triangles (limit 650), one Dusty iris | inner proxy material.
+Both: 47.000 × 40.650 × 143.000 mm in Blender X/Y/Z. Mesh welded at up to 1 µm for manifold check: no non-manifold edges.
+Both: parented ATTACH_SHOULDER (0,0,0) m and ATTACH_ELBOW (0,0,-0.128) m are present after Blender read-back; shoulder equals mesh origin, shoulder–elbow separation 128.000 mm.
+GLB nodes are exactly the mesh plus the two locators. No proof, clothing, lights, or camera nodes.
+Two 704×704 PNGs, plain and green locator comparison.
+Unity, real sleeve and cross-asset fit not tested.
