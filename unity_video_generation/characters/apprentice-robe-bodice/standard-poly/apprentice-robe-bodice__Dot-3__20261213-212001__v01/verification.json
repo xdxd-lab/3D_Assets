@@ -1,0 +1,37 @@
+{
+  "issue": 212,
+  "blender": "4.3.2",
+  "triangles": 1136,
+  "limit": 1400,
+  "bounds_xyz_mm": [
+    286.054,
+    188.054,
+    222.0
+  ],
+  "source_non_manifold_edges": 0,
+  "arm_hole_left_yz_mm": [
+    121.269,
+    74.0
+  ],
+  "arm_hole_right_yz_mm": [
+    125.255,
+    74.0
+  ],
+  "arm_pass_through_rays": 18,
+  "fabric_control_rays": 3,
+  "waist_land_outer_xy_mm": [
+    250.0,
+    150.0
+  ],
+  "waist_land_z_mm": [
+    0,
+    10
+  ],
+  "waist_neck_center_open": true,
+  "blend_reopened": true,
+  "glb_imported": true,
+  "glb_scene_mesh_count": 1,
+  "glb_external_dependencies": false,
+  "unity_tested": false,
+  "a07_fit_tested": false
+}
