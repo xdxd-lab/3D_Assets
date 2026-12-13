@@ -1,0 +1,8 @@
+#227 | Blender 4.3.2 | BLEND reopen and standalone GLB read-back: PASS.
+Both: 464 triangles <=650; base plus 9 tread meshes; three material colors.
+Both: X=61.000 mm, Y=125.000 mm, Z=8.000 mm; origin (0,0,0) on top joint plane.
+Both: 24 vertical BVH probes on different segments of the outsole perimeter rail land at Z=-8.000 mm (max abs error <0.001 mm).
+Both: 24 top rim vertices vs exact #226 GLB (commit fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353), imported at matching origin/axes: max nearest corresponding separation <0.001 mm.
+Sole Zmax=0; upper Zmin=0; static seam tangent, no vertical interpenetration.
+Proof fixture excluded from both published asset files. Two 704×704 PNGs.
+Unity, articulation, wear and physical traction are not tested.
