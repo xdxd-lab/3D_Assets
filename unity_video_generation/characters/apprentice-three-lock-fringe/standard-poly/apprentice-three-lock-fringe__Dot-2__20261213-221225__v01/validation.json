@@ -1,0 +1,29 @@
+{
+  "blender": "4.3.2",
+  "triangles": 852,
+  "selectable_parts": [
+    "01 | Broad center sweep",
+    "02 | Short right sweep",
+    "03 | Fine left drape"
+  ],
+  "overall_m": [
+    0.1525000035762787,
+    0.09215751197189093,
+    0.09000000357627869
+  ],
+  "front_projection_sample_gaps_mm": [
+    [
+      0.16,
+      13.999998569488525,
+      38.99999987334013
+    ],
+    [
+      0.17,
+      2.5000013411045074,
+      19.499998539686203
+    ]
+  ],
+  "dimensions_and_origin_verified": true,
+  "preview_px": 720,
+  "unity_checked": false
+}
