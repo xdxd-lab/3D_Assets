@@ -1,0 +1,28 @@
+{
+  "issue": 226,
+  "blender": "4.3.2",
+  "triangles": 864,
+  "triangle_limit": 920,
+  "bounds_xyz_mm": [
+    61.0,
+    125.0,
+    100.0
+  ],
+  "sole_interface_outer_xy_mm": [
+    61.0,
+    125.0
+  ],
+  "sole_interface_z_mm": 0,
+  "sole_interface_csv_vertices": 24,
+  "toe_forward_blender": "+Y",
+  "toe_locator_y_mm": 62.5,
+  "toe_inner_roof_z_mm_at_y42": 26.308,
+  "shaft_through_rays_clear": 3,
+  "source_non_manifold_edges": 0,
+  "sole_included": false,
+  "blend_reopened": true,
+  "glb_imported": true,
+  "glb_meshes": 1,
+  "unity_tested": false,
+  "paired_with_production_sole": false
+}
