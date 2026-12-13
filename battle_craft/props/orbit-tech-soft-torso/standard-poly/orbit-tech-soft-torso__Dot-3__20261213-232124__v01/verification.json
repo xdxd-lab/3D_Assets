@@ -1,0 +1,33 @@
+{
+  "issue": 238,
+  "blender": "4.3.2",
+  "triangles": 1000,
+  "triangle_limit": 1300,
+  "bounds_xyz_mm": [
+    402.0,
+    264.0,
+    506.296
+  ],
+  "shoulder_to_waist_datum_mm": 470.0,
+  "waist_outer_xy_mm": [
+    328.0,
+    200.0
+  ],
+  "waist_datum_z_mm": 0.0,
+  "left_armhole_yz_extents_mm": [
+    158.392,
+    256.0
+  ],
+  "right_armhole_yz_extents_mm": [
+    158.392,
+    256.0
+  ],
+  "open_armhole_sample_rays": 18,
+  "control_hit_rays": 3,
+  "waist_to_neck_centre_open": true,
+  "source_non_manifold_edges": 0,
+  "blend_reopened": true,
+  "glb_readback": true,
+  "engine_tested": false,
+  "paired_parts_fit_tested": false
+}

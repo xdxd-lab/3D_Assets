@@ -1,0 +1,9 @@
+# 民用維修員上身軟服 / Orbital technician soft torso · v01
+
+Workspace #238 · SPACE-100-037 · Dot#3. Original civilian game-art garment for the orbital annex bridge. Only the standalone sleeveless torso shell is included. No chest pockets, sleeves, gloves, neck ring, rigging, or protective functionality. Collar here is a textile edge, not the separate neck-circle asset.
+
+- Blender 4.3.2; one editable mesh, 1,000 exported triangles against 1,300. X/Y/Z outer bounds 402 × 264 × 506.296 mm. In Blender, metres, +Y front and +Z up; waist-centre origin. GLB maps (X,Y,Z) to (X,Z,-Y).
+- Shoulder benchmark Z=470 mm from waist Z=0, independent of the raised textile collar. Waist section 328 × 200 mm X/Y at the rim. Left and right armhole outer rim extent 158.392 × 256.000 mm Y/Z. Not sizing specifications for manufactured gear.
+- Both sleeve cuts are open; 18 ray samples passed with three fabric control hits. The waist-to-neck centre is also open. fit-interfaces.csv gives the outer rim points and shoulder datums for independent parts. Reference empties, stage and lighting stay in BLEND only. Source shell manifold; GLB re-imported with matching dimensions and triangle count. Engine and fit to authored sleeves/waist parts were not tested.
+- Pearl/fog textile, graphite side gussets, teal zipper tape and waist mark, amber shoulder accents. Procedural grain remains in Blender; GLB uses embedded base materials without texture dependencies. Two 704×704 views, including the open side and bottom joint.
+- [Pinned orbital annex scene source](https://github.com/xdxd-lab/battle_craft/blob/5f8ea82e84a1cd805ca7733628d964724ceebdcd/research/BC-V6-37-ORBITAL-STATION.md) is art direction for bridge and colour language only. Garment mesh and materials are newly authored, with no copied geometry or textures. No new licence granted beyond repository terms.
