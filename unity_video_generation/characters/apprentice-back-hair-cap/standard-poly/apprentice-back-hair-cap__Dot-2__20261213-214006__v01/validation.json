@@ -1,0 +1,20 @@
+{
+  "blender": "4.3.2",
+  "triangles": 896,
+  "dimensions_m": [
+    0.22504276037216187,
+    0.15495970845222473,
+    0.21638503670692444
+  ],
+  "origin": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "head_intersection": false,
+  "sampled_gap_min_mm": 3.1853739637881517,
+  "samples": 40320,
+  "ear_zone_rays_clear": 24,
+  "preview_px": 720,
+  "unity_checked": false
+}
