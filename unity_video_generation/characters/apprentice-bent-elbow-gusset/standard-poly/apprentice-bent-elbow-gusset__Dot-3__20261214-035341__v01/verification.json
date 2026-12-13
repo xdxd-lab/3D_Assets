@@ -1,0 +1,29 @@
+{
+  "issue": 217,
+  "blender": "4.3.2",
+  "triangles": 792,
+  "triangle_limit": 850,
+  "bounds_xyz_mm": [
+    65.5397,
+    62.4557,
+    88.8
+  ],
+  "bend_forward_axis_deflection_deg": 60.00001,
+  "open_outward_axes_deg": 119.99999,
+  "proxy_diameter_mm": [
+    50,
+    50
+  ],
+  "face_gap_probe_count_blend": 49,
+  "face_gap_probe_count_glb": 49,
+  "proxy_triangle_intersections": [
+    0,
+    0
+  ],
+  "source_manifold": true,
+  "blend_reopened": true,
+  "glb_readback": true,
+  "fixtures_excluded": true,
+  "engine_tested": false,
+  "rig_or_authored_sleeves_tested": false
+}
