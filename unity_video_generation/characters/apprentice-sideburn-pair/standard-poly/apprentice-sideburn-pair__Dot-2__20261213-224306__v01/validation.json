@@ -1,0 +1,17 @@
+{
+  "blender": "4.3.2",
+  "triangles": 312,
+  "selectable_parts": [
+    "Sideburn.L",
+    "Sideburn.R"
+  ],
+  "overall_m": [
+    0.23372533917427063,
+    0.06999999983236194,
+    0.07600000500679016
+  ],
+  "ear_zone_rays_clear": 24,
+  "dimensions_and_origin_verified": true,
+  "preview_px": 720,
+  "unity_checked": false
+}
