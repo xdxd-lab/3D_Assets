@@ -1,0 +1,11 @@
+Blender 4.3.2 | #220 | reopen BLEND and isolated GLB import
+BLEND / GLB: 1090 loop triangles each (limit 1150).
+BLEND / GLB bounds (mm): X [-25.765,45.779], Y [-10.446,33.511], Z [0.000,97.123].
+BLEND / GLB origin = (0,0,0); one connected manifold mesh, 0 non-manifold edges after 1 µm duplicate weld for seam check.
+BLEND / GLB material slot: Warm porcelain blush; no textures.
+Gap protocol: shoot +Z and -Z rays from (40,29,80) mm in free space.
+BLEND / GLB facing surfaces Z=76.942123 mm and 83.063751 mm, gap = 6.121628 mm (acceptance 5–7 mm).
+Gauge bounds (mm): X [40,62], Y [23.5,34.5], Z [79.4,80.6].
+BLEND / GLB BVH mesh/gauge overlap: 0; 8 plate vertices and 2 interior points ray-parity outside: pass.
+Two 704×704 previews; mint gauge proof only. GLB imports a single mesh and excludes gauge, cameras, lights and studio.
+Engine test: not run. Static pose only; no sleeve/wrist cross-asset fit tested.
