@@ -1,0 +1,22 @@
+{
+  "issue": 276,
+  "blender": "4.3.2",
+  "triangles": 656,
+  "triangle_limit": 750,
+  "bounds_xyz_m": [
+    0.5,
+    2.0,
+    0.1145
+  ],
+  "repeat_pitch_y_m": 2.0,
+  "end_vertices_matched_source": 12,
+  "end_vertices_matched_glb": 12,
+  "upper_nominal_plane_z": 0.0,
+  "upper_sample_ray_source": 25,
+  "upper_sample_ray_glb": 25,
+  "blend_reopened": true,
+  "glb_readback": true,
+  "context_excluded": true,
+  "game_tests_performed": false,
+  "walk_surface_modified": false
+}

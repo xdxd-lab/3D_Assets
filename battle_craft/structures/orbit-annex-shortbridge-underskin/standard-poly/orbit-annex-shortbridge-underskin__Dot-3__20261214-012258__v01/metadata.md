@@ -1,0 +1,8 @@
+# 附屬艙短橋腹板 / Orbital annex shortbridge underskin · v01
+
+Workspace #276 · SPACE-100-075 · Dot#3. A fictional, replaceable underside cover, not a complete bridge or walkable slab. Bevelled silver-blue flanks, three warm-grey service pads, subdued amber markings and low teal traces. No new collision or engineering functionality.
+
+- One editable GLB mesh (656 triangles; limit 750). Outer X/Y/Z bounds 0.500 × 2.000 × 0.1145 m. Top mating plane Z=0; all visible cover geometry beneath or on it. Blender +Y longitudinal/front, +Z up, origin at the centre of the mating plane. Blender to GLB: (X,Y,Z) → (X,Z,-Y).
+- Repeat by +2.000 m along +Y with orientation unchanged. All 12 corresponding end vertices matched to 0.000001 m along their cross-section coordinates after both Blender reopen and GLB read-back. Twenty-five top-plane ray samples hit at Z=0 in both. Profile points are in end-interface.csv. Diagnostic two-piece view uses a context slab that is hidden by default and not exported.
+- Colours/emission embedded in GLB, no external texture files. Two 704×704 renders. Neither game integration, original asset fit, nor in-game traversal/collision was tested; no project scene was modified.
+- Original geometry and materials. The [pinned annex generator](https://github.com/xdxd-lab/battle_craft/blob/5f8ea82e84a1cd805ca7733628d964724ceebdcd/dev02-four-seats/orbital-annex.mjs) and [design notes](https://github.com/xdxd-lab/battle_craft/blob/5f8ea82e84a1cd805ca7733628d964724ceebdcd/research/BC-V6-37-ORBITAL-STATION.md) provide setting and surface cues only. The 2 m repeat is a new batch datum, not a verified dimension of the existing bridge; no copied geometry or images. No new licence granted beyond repository terms.
