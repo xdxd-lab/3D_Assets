@@ -1,0 +1,27 @@
+{
+  "issue": 213,
+  "blender": "4.3.2",
+  "triangles": 640,
+  "triangle_limit": 750,
+  "bounds_xyz_mm": [
+    276.2,
+    180.5004,
+    40.5313
+  ],
+  "inner_aperture_xy_mm": [
+    259.0,
+    159.0
+  ],
+  "back_overlap_style": "single continuous mesh; no duplicated overlapping surfaces",
+  "back_crossing_samples": 63,
+  "min_back_radial_wall_mm": 8.7124,
+  "verified_neighbour_issue": 212,
+  "neighbour_commit": "bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7",
+  "sampled_bodice_clearance_min_mm": 4.0808,
+  "sampled_bodice_clearance_count": 216,
+  "cross_mesh_tri_overlap_count": 0,
+  "blend_reopened": true,
+  "glb_readback": true,
+  "unity_tested": false,
+  "a07_tested": false
+}

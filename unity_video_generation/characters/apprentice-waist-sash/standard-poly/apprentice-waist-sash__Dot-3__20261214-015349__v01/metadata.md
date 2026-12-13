@@ -1,0 +1,9 @@
+# 阿澄法袍束腰帶 / Acheng waist sash · v01
+
+Workspace #213 · SPACE-100-012 · Dot#3. Detachable mulberry brocade sash for the robe silhouette in shot E. Fine antique-gold binding and a folded overlap indicated at the back. That fold is one continuous mesh with an outer radial step, not two nearly coplanar layers. No buckle, robe, body, or rig in export.
+
+- Blender 4.3.2; one watertight mesh with 640 triangles (750 limit). X/Y/Z bounds 276.200 × 180.5004 × 40.5313 mm. Nominal inner aperture 259 × 159 mm. Metres, +Y front, +Z up, origin at the centre of the waist; GLB maps (X,Y,Z) to (X,Z,-Y).
+- Rear bend sampled with 63 radial rays: one entry and one exit each, minimum sampled wall 8.7124 mm. No duplicated faces. This tests the modeled lap, not animation, fabric deformation, or renderer-specific transparency.
+- **Static fit with the actual #212 bodice** at neutral shared origin, using its [fixed GLB](https://github.com/xdxd-lab/3D_Assets/blob/bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7/unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01/apprentice-robe-bodice.glb). At Z=2, 7 and 12 mm, 216 paired radial samples showed minimum 4.0808 mm clearance. No cross-mesh triangle overlaps detected in that pose. The fit preview is illustrative; #212 is not duplicated in the new BLEND or GLB. No A07, skirt, rig or Unity test was performed.
+- BLEND reopen and GLB reimport matched extents and triangles; no external texture dependencies. Weave is Blender-only. Three 704×704 previews show front, back and #212 fit.
+- Original geometry/materials. [Pinned character source](https://github.com/xdxd-lab/unity_video_generation/blob/c54d833a6defc7911229921a01e2f2b200ea4de5/unity/Assets/Editor/StoryBuilder.Apprentice3.cs#L145-L265) informs the costume, not source geometry or original dimensions. No borrowed textures or new licence grants.
