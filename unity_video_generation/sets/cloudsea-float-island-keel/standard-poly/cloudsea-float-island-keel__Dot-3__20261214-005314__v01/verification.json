@@ -1,0 +1,36 @@
+{
+  "issue": 264,
+  "blender": "4.3.2",
+  "triangles": 912,
+  "triangle_limit": 1500,
+  "bounds_xyz_m": [
+    10.249603,
+    9.975119,
+    14.36
+  ],
+  "top_platform_xy_m": [
+    4,
+    4
+  ],
+  "top_platform_plane_z_m": 0,
+  "top_rays_source": 81,
+  "top_rays_glb": 81,
+  "max_top_sample_height_error_m": 4.76837158203125e-07,
+  "three_strata_control_materials": [
+    "Upper slate | pale cleavage",
+    "Upper slate | pale cleavage",
+    "Upper slate | violet fracture",
+    "Middle bed | dusty rose",
+    "Middle bed | dusty rose",
+    "Middle bed | warm mauve",
+    "Lower keel | midnight",
+    "Lower keel | midnight",
+    "Lower keel | midnight"
+  ],
+  "manifold_source": true,
+  "fixture_excluded": true,
+  "blend_reopened": true,
+  "glb_readback": true,
+  "unity_tested": false,
+  "real_platform_fit_tested": false
+}
