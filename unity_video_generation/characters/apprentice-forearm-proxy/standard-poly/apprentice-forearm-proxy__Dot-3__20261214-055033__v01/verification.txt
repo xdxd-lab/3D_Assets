@@ -1,0 +1,8 @@
+#223 | Blender 4.3.2 | BLEND reopen and standalone GLB import
+Both: 436 triangles (max 650), bounds 32.800 × 28.000 × 111.000 mm, Dusty iris | inner proxy material.
+Mesh manifold after weld tolerance 1 µm. Origin and ATTACH_ELBOW coincide at (0,0,0).
+ATTACH_WRIST in world after read-back: (0,0,-108.000) mm.
++60° Blender world-X incremental rotation about elbow origin (not an overwrite of GLB node basis):
+ELBOW displacement 0.000 mm, WRIST (0,93.531,-54.000) mm; fixed elbow–wrist radius 108.000 mm.
+GLB import nodes exactly: ACHENG_ForearmProxy, ATTACH_ELBOW, ATTACH_WRIST.
+Two 704×704 PNGs. No engine, sleeve, wrist-mesh, upper-arm fit or skeleton testing.
