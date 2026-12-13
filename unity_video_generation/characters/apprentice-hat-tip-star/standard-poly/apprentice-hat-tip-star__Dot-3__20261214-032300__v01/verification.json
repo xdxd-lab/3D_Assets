@@ -1,0 +1,37 @@
+{
+  "issue": 216,
+  "blender": "4.3.2",
+  "triangles": 584,
+  "triangle_limit": 600,
+  "bounds_xyz_mm": [
+    39.4469,
+    6.9,
+    54.7778
+  ],
+  "eyelet_pivot_xyz_mm": [
+    0,
+    0,
+    0
+  ],
+  "eyelet_nominal_inside_diameter_mm": 6.2,
+  "clear_bore_sample_diameter_mm": 5.8,
+  "bore_probe_count_blend": 49,
+  "bore_probe_count_glb": 49,
+  "uniform_mesh_centroid_xyz_mm": [
+    -0.0,
+    0.10248,
+    -29.37398
+  ],
+  "readback_centroid_xyz_mm": [
+    -0.0,
+    0.10248,
+    -29.37397
+  ],
+  "hang_axis": "-Z",
+  "fixture_excluded": true,
+  "blend_reopened": true,
+  "glb_readback": true,
+  "rigged": false,
+  "hat_fitted": false,
+  "unity_tested": false
+}

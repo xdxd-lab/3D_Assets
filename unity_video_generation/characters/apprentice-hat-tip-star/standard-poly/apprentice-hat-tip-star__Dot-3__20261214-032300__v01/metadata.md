@@ -1,0 +1,8 @@
+# 阿澄帽尖吊星 / Acheng hat-tip star pendant · v01
+
+Workspace #216 · SPACE-100-015 · Dot#3. Warm honey-coloured hanging charm for the cap tip in shot D. Independent star, short ornamental shank, and open eyelet; no hat body, brim, cloth hardware, or rig. Static vertical pose faces +Y and hangs along −Z.
+
+- Blender 4.3.2; one export object with 584 triangles (600 limit). Outer X/Y/Z bounds 39.4469 × 6.9000 × 54.7778 mm. Metres; +Y front, +Z up; object origin exactly at the centre of the eyelet. GLB maps (X,Y,Z) to (X,Z,-Y).
+- Open eyelet nominal inner diameter 6.2 mm. Front-to-back rays tested the 5.8 mm clearance circle and its interior (49 rays each in the reopened BLEND and reimported GLB; rim controls hit). Uniform-mesh centroid is approximately 29.374 mm below the pivot, within 0.103 mm of the vertical centreline. This validates static alignment only, not pendulum physics or real hardware.
+- Two 704×704 views: neutral hanging pose and a three-quarter view with a removable 4.7 mm proxy axle. The proxy and its locator are in the BLEND reference collection and excluded from GLB. No Unity, actual hat, or A07 fit test. No external textures; warm enamel and antique-gold materials are embedded.
+- Original decorative geometry and materials, [pinned Apprentice3 source](https://github.com/xdxd-lab/unity_video_generation/blob/c54d833a6defc7911229921a01e2f2b200ea4de5/unity/Assets/Editor/StoryBuilder.Apprentice3.cs#L145-L265) and [storyboard](https://github.com/xdxd-lab/unity_video_generation/blob/c54d833a6defc7911229921a01e2f2b200ea4de5/stories/star_city/story.json) inform the cap-tip cue; no original geometry, images or dimensions copied. No new licence beyond repository terms.
