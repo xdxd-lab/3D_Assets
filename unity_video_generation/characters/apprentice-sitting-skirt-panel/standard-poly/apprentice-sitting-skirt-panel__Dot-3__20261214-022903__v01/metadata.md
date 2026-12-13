@@ -1,0 +1,8 @@
+# 阿澄坐姿袍身下片 / Acheng seated lower robe · v01
+
+Workspace #214 · SPACE-100-013 · Dot#3. Standalone folded lower drape for the seated pause in the crystal palace, shot F. One static cloth mesh. No hips, legs, bodice, belt, existing hem trim, armature or cloth simulation in the GLB.
+
+- Blender 4.3.2. 1,056 triangles out of 1,150; closed cloth topology around intentionally open waist and hem. Bounds 344.754 × 384.3765 × 239.7176 mm X/Y/Z. Metres, waist-centre origin at (0,0,0); +Y front toward knees, +Z up. Blender→GLB axes: (X,Y,Z)→(X,Z,-Y).
+- Two 212 mm long, 62 mm wide thigh proxies, centred 114 mm apart, each at 80° from the downward-standing direction. Reopened BLEND and reimported GLB each shielded all 428 proxy-hit samples from +Y on a 4 mm frontal grid. No mesh-pair overlaps were found with either proxy in the source trial. This is a static 80° test, not all animations, frontal angles or a production-rig fit.
+- Reopened BLEND and GLB had matching extents and triangle count. Proxies remain in a separate hidden BLEND collection, never exported. The translucent side preview is a diagnostic render only; the delivered cloth materials are opaque. Fabric grain is Blender-only. No Unity, production rig, adjacent asset, or A07 fit test.
+- Original geometry/materials; [pinned shot F story](https://github.com/xdxd-lab/unity_video_generation/blob/c54d833a6defc7911229921a01e2f2b200ea4de5/stories/star_city/story.json) establishes the seated scene. [Fixed Apprentice3 costume source](https://github.com/xdxd-lab/unity_video_generation/blob/c54d833a6defc7911229921a01e2f2b200ea4de5/unity/Assets/Editor/StoryBuilder.Apprentice3.cs#L145-L265) informs the drape and palette. No borrowed geometry or textures, and no new licence beyond repository terms.

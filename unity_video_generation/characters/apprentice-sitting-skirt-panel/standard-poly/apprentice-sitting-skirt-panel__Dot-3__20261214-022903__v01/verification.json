@@ -1,0 +1,32 @@
+{
+  "issue": 214,
+  "blender": "4.3.2",
+  "triangles": 1056,
+  "triangle_limit": 1150,
+  "bounds_xyz_mm": [
+    344.754,
+    384.3765,
+    239.7176
+  ],
+  "hip_flex_deg": [
+    80.0,
+    80.0
+  ],
+  "fixture_thigh_length_mm": 212,
+  "fixture_thigh_diameter_mm": 62,
+  "fixture_hip_spacing_mm": 114,
+  "front_probe_spacing_mm": 4,
+  "front_thigh_samples_reopened_blend": 428,
+  "front_thigh_samples_readback_glb": 428,
+  "smallest_projected_front_clearance_mm": 62.7194,
+  "smallest_glb_projected_front_clearance_mm": 63.8397,
+  "proxy_triangle_overlaps": [
+    0,
+    0
+  ],
+  "asset_source_manifold": true,
+  "fixtures_excluded": true,
+  "unity_tested": false,
+  "rig_tested": false,
+  "adjacent_assets_tested": false
+}
