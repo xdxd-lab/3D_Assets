@@ -1,0 +1,9 @@
+# 阿澄星碰指手勢 / Acheng reaching hand · v01
+
+Workspace #219 · SPACE-100-018 · Dot#3. A single static, stylized hand for the little star's first fingertip contact in shot D. One extended index, an offset thumb and three gently curled fingers; no sleeve, cuff mesh, star, rig or body parts. Not the palm-up star-lifting pose.
+
+- Editable original mesh; one closed component, 1,112 triangles against a 1,250 limit. Blender 4.3.2; metres; +Z up and +Y toward palm/front. GLB basis conversion: (X,Y,Z) becomes (X,Z,-Y). Extents in Blender X/Y/Z: 87.957 × 42.168 × 131.484 mm.
+- Wrist attach at (0,0,0) with flat Z=0 cap. Measured outside wrist section 34.870 × 25.441 mm. INDEX_TIP_CONTACT at (23.751, 8.325, 131.484) mm in Blender, placed on the mesh tip; WRIST_ATTACH at origin. Both are editable reference empties in the BLEND only, excluded from the GLB.
+- Four +Y silhouette ray rows at Z=55–64 mm identified 4–12 consecutive open 1 mm grid samples separating the thumb from the rest of the hand. A centre ray verified the planar wrist interface. See verification.json.
+- Warm peach material; no images or external dependencies. Blender source reopened and GLB reimported as one mesh with matching triangle count and dimensions. Two 704×704 views provided. Neither Unity nor fit to an existing hand/sleeve was tested; these are new benchmark dimensions.
+- Newly authored topology/sculpt and materials. [Fixed shot story](https://github.com/xdxd-lab/unity_video_generation/blob/c54d833a6defc7911229921a01e2f2b200ea4de5/stories/star_city/story.json), shot D, gives the contact beat; [fixed character source](https://github.com/xdxd-lab/unity_video_generation/blob/c54d833a6defc7911229921a01e2f2b200ea4de5/unity/Assets/Editor/StoryBuilder.Apprentice3.cs#L256-L265) gives hand and thumb art direction only. No source images, geometry or actual rig dimensions copied. No new licence beyond repository terms.

@@ -1,0 +1,55 @@
+{
+  "issue": 219,
+  "blender": "4.3.2",
+  "triangles": 1112,
+  "limit": 1250,
+  "size_xyz_mm": [
+    87.957,
+    42.168,
+    131.484
+  ],
+  "index_tip_xyz_mm": [
+    23.751,
+    8.325,
+    131.484
+  ],
+  "wrist_fit_xy_mm": [
+    34.87,
+    25.441
+  ],
+  "wrist_plane_z_mm": 0,
+  "thumb_silhouette_gap_samples": [
+    {
+      "z_mm": 55,
+      "palm_index_max_x_mm": 28,
+      "thumb_min_x_mm": 33,
+      "empty_ray_samples_mm": 4
+    },
+    {
+      "z_mm": 58,
+      "palm_index_max_x_mm": 28,
+      "thumb_min_x_mm": 36,
+      "empty_ray_samples_mm": 7
+    },
+    {
+      "z_mm": 61,
+      "palm_index_max_x_mm": 28,
+      "thumb_min_x_mm": 38,
+      "empty_ray_samples_mm": 9
+    },
+    {
+      "z_mm": 64,
+      "palm_index_max_x_mm": 27,
+      "thumb_min_x_mm": 40,
+      "empty_ray_samples_mm": 12
+    }
+  ],
+  "connected_components": 1,
+  "non_manifold_edges": 0,
+  "blend_reopened": true,
+  "glb_imported": true,
+  "glb_mesh_count": 1,
+  "glb_external_dependencies": false,
+  "unity_tested": false,
+  "existing_character_fit_tested": false
+}
