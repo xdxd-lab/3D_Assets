@@ -1,0 +1,8 @@
+#229 | Blender 4.3.2 | BLEND reopen and separate GLB reimport PASS.
+Both: 604 triangles <=650, AABB 63.40000 × 60.27509 × 16.91845 mm X/Y/Z.
+Parts: AnkleWrap plus independent BuckleFrame with one child BuckleTongue; GLB contains no gauge or studio.
+All three part meshes manifold after 1 micrometre duplicate-weld check.
+Gauge measured 55.000 × 47.000 × 30.000 mm; BVH surface overlap with all modeled parts: 0.
+Clearance on Z=-5.5, 0, +5.5 mm: 144 angular samples per section vs analytical ellipse, min 0.981819 mm for both BLEND and GLB.
+Four material slots across supplied objects. Preview PNG dimensions 704×704 in both views.
+Engine, actual boot mating, deforming ankle fit and dressing motion were not tested.
