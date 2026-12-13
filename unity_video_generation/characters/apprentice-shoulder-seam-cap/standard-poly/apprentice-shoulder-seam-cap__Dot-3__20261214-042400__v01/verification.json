@@ -1,0 +1,25 @@
+{
+  "issue": 218,
+  "blender": "4.3.2",
+  "triangles": 616,
+  "triangle_limit": 750,
+  "bounds_xyz_mm": [
+    65.1911,
+    106.9007,
+    114.1012
+  ],
+  "arm_abduction_deg": 25.0,
+  "proxy_arm_diameter_mm": 50,
+  "cap_chest_separation_X_mm": 3.499997,
+  "arm_chest_separation_X_mm": 16.669989,
+  "cap_chest_intersecting_tri_pairs": 0,
+  "cap_arm_intersecting_tri_pairs": 0,
+  "arm_chest_intersecting_tri_pairs": 0,
+  "distal_opening_probe_count_blend": 9,
+  "distal_opening_probe_count_glb": 9,
+  "blend_reopened": true,
+  "glb_readback": true,
+  "fixtures_excluded": true,
+  "engine_tested": false,
+  "actual_character_parts_tested": false
+}
