@@ -1,0 +1,36 @@
+{
+  "blender_version": "4.3.2",
+  "blend": {
+    "objects": 1,
+    "dimensions_m": [
+      0.20800000429153442,
+      0.17680000513792038,
+      0.20399999246001244
+    ],
+    "triangles": 1088,
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "material": "Warm peach | matte skin base",
+    "neck_clearance_m": 0.013000000268220901
+  },
+  "glb_readback": {
+    "objects": 1,
+    "dimensions_m": [
+      0.20800000429153442,
+      0.17680000513792038,
+      0.20399999246001244
+    ],
+    "triangles": 1088,
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "material": "Warm peach | matte skin base",
+    "neck_clearance_m": 0.013000000268220901
+  },
+  "pass_status": true
+}
