@@ -1,0 +1,9 @@
+# 民用維修員頭盔背殼 / Orbital technician rear shell · v01
+
+Workspace #232 · SPACE-100-031 · Dot#3. This is a fictional civilian game-art part for a character near the orbital annex's short bridge. Only the detachable rear shell is delivered. No protective or pressure function, visor, actual front frame, electronics, or game integration.
+
+- Glacier-white and grey outer panels, graphite Y=0 front cut, sea-green recognition line, amber tabs and storm-blue lining. One editable mesh, 1,008 exported triangles against 1,100. Bounds X/Y/Z: 295.819 × 147.000 × 323.820 mm.
+- Metres; Blender +Y front, +Z up; seam-centre origin. GLB conversion (X,Y,Z) → (X,Z,-Y). Planar seam at Y=0; outer rim 292 × 320 mm X/Z, inner 274 × 298 mm X/Z. The 56 rim points are in rear-rim-interface.csv and in the BLEND vertex group.
+- Full-size proxy head: 240 × 230 × 270 mm X/Y/Z. 937 sampled rear radial rays against the actual mesh reported a minimum 13.175 mm proxy-to-shell gap. This is a sampled fit to an ellipsoid, not a certified helmet fit. Front opening confirmed; detachable demo ring separated by 66 mm along +Y for the exploded preview. This ring is a display fixture, not #233 or proof that an independently authored front frame will fit.
+- Both fixture objects are hidden by default in a separate BLEND collection; enable REFERENCE to inspect them or rerun the display. GLB contains the rear shell only. BLEND reopen, manifold surface and GLB re-import verified; BattleCraft integration and fit with actual adjacent assets were not tested.
+- [Pinned BattleCraft orbital annex design](https://github.com/xdxd-lab/battle_craft/blob/5f8ea82e84a1cd805ca7733628d964724ceebdcd/research/BC-V6-37-ORBITAL-STATION.md) informs setting and accent colours; helmet and character parts are new fictional art, not extracted from the game. All geometry and materials are original. No external textures, geometries, or new licence grants.

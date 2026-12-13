@@ -1,0 +1,34 @@
+{
+  "issue": 232,
+  "blender": "4.3.2",
+  "triangles": 1008,
+  "triangle_limit": 1100,
+  "bounds_xyz_mm": [
+    295.819,
+    147.0,
+    323.82
+  ],
+  "head_fixture_xyz_mm": [
+    240.0,
+    230.0,
+    270.0
+  ],
+  "minimum_sampled_radial_clearance_mm": 13.175,
+  "rear_fit_ray_count": 937,
+  "proxies_excluded_from_glb": true,
+  "prototype_ring_separation_mm": 66.0,
+  "outer_seam_xz_mm": [
+    292.0,
+    320.0
+  ],
+  "inner_seam_xz_mm": [
+    274.0,
+    298.0
+  ],
+  "seam_plane_y_mm": 0,
+  "manifold": true,
+  "reopened_blend": true,
+  "glb_readback": true,
+  "actual_front_frame_fit_tested": false,
+  "engine_tested": false
+}
