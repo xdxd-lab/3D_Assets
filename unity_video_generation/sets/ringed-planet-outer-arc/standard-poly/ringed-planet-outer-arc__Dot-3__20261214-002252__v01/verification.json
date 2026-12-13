@@ -1,0 +1,25 @@
+{
+  "issue": 262,
+  "blender": "4.3.2",
+  "triangles": 796,
+  "triangle_limit": 950,
+  "angle_degree": 45.000001,
+  "radius_m": [
+    31.999999,
+    36.000002
+  ],
+  "bounds_xyz_m": [
+    27.553207,
+    6.435856,
+    0.128
+  ],
+  "tiling_count": 8,
+  "seam_comparisons_source": 128,
+  "max_source_gap_mm": 0.023223,
+  "seam_comparisons_glb": 128,
+  "max_glb_gap_mm": 0.023223,
+  "blend_reopened": true,
+  "glb_readback": true,
+  "fixture_excluded": true,
+  "unity_tested": false
+}

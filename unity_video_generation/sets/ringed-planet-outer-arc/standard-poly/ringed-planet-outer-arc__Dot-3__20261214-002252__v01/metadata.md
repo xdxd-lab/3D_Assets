@@ -1,0 +1,9 @@
+# 環狀行星外環弧 / Ringed planet outer arc · v01
+
+Workspace #262 · SPACE-100-061 · Dot#3. One reusable 45° main ring arc for the ringed planet above Star City in shot A. This is the ring segment only. The planet and rotated copies are removable visual fixtures in Blender and do not ship in the GLB.
+
+- Blender 4.3.2. One closed mesh at 796 triangles (950 maximum). Annulus in XY, nominal radius 32–36 m; origin is the planet centre. +Y bisects the segment, +Z is the north face. Edges at ±22.5° from +Y. Blender→glTF (X,Y,Z)→(X,Z,-Y). XYZ bounds 27.553207 × 6.435856 × 0.128 m at zero rotation.
+- Place eight copies at the common origin and use Z rotations of 0°, 45°, …, 315° at unit scale. Both ends use the same 16-point cross-section. Across eight joins, 128 paired point comparisons found a maximum discrepancy of 0.023223 mm on the 36 m ring, in both reopened BLEND and GLB read-back. This is floating-point tolerance, not a planned gap. Seam endpoints and the radial cross-section are in the vertex groups and seam-interface.csv.
+- Seven radial colour bands (ice, muted ochre, lilac and violet division). Subtle procedural grain is Blender-only; GLB retains base material colours and emission values, with no linked files. Two 768×768 renders show the single arc and a complete eight-piece visual assembly. Do not export the reference objects.
+- Unity integration, camera/compositing and fit to existing project geometry are not tested. 32–36 m is the batch convention, not an original storyboard scale.
+- Original mesh/materials. [Pinned Star City storyboard](https://github.com/xdxd-lab/unity_video_generation/blob/c54d833a6defc7911229921a01e2f2b200ea4de5/stories/star_city/story.json) describes the opening ringed planet and city panorama. No source geometry, imagery or textures were copied. No new licence grants beyond the repository terms.
