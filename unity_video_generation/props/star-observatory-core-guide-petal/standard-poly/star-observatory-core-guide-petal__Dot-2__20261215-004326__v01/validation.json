@@ -1,0 +1,48 @@
+{
+  "triangles": 464,
+  "dims_mm": [
+    118.0,
+    109.0,
+    227.0
+  ],
+  "materials": [
+    "Champagne bronze edge",
+    "Graphite pivot bushing",
+    "Patinated teal blade",
+    "Verdigris gold vein"
+  ],
+  "local_pivot_m": [
+    0,
+    0,
+    0
+  ],
+  "closed": {
+    "sample_count": 221,
+    "closest_proxy_center_z_m": 0.211,
+    "sample_surface_clearance_mm": -28.598,
+    "continuous_clearance_lower_mm": -29.098
+  },
+  "open_25": {
+    "sample_count": 221,
+    "closest_proxy_center_z_m": 0.231,
+    "sample_surface_clearance_mm": 65.272,
+    "continuous_clearance_lower_mm": 64.772
+  },
+  "fixture": {
+    "ball_diameter_mm": 80,
+    "hinges_blender_y_m": [
+      -0.1,
+      0.1
+    ],
+    "sweep_z_m": [
+      0.09,
+      0.31
+    ],
+    "sample_interval_mm": 1
+  },
+  "blender_preview_open_frame": 24,
+  "blender_axes": "+Z up / +Y front",
+  "glb_axes": "+Y up / -Z front",
+  "glb_neutral": true,
+  "unity_verified": false
+}
