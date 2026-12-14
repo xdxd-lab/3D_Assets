@@ -1,0 +1,37 @@
+{
+  "triangles": 1136,
+  "blender_reopened": true,
+  "glb_readback": true,
+  "sphere_radius_m": 8,
+  "base_radial_center_clearance_mm": [
+    6.041129441532789,
+    7.9210464750154586
+  ],
+  "first_hit_radial_rays": 504,
+  "band_basecolor_luminance_medians": {
+    "LIT": 0.27079819939583544,
+    "DUSK": 0.11771219845116139,
+    "NIGHT": 0.0516169987514615
+  },
+  "band_triangles": {
+    "LIT": 157,
+    "DUSK": 173,
+    "NIGHT": 174
+  },
+  "bounds_Blender_m": [
+    [
+      -1.5442830324172974,
+      1.5765376091003418
+    ],
+    [
+      -0.9118368625640869,
+      1.1276925802230835
+    ],
+    [
+      -0.16510677337646484,
+      0.19269084930419922
+    ]
+  ],
+  "fixture_exported": false,
+  "engine_tested": false
+}
