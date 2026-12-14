@@ -1,0 +1,24 @@
+{
+  "triangles": 229,
+  "mesh_count": 3,
+  "dimensions_mm": [
+    210.0,
+    264.0,
+    19.706
+  ],
+  "hinge_blender_mm": [
+    0.0,
+    -102.0,
+    14.0
+  ],
+  "clearance_mm": 0.28,
+  "sweep_samples": 116,
+  "sweep_degrees": [
+    0,
+    115
+  ],
+  "sweep_note": "Page I vertices vs highest Page II surface; no claim of physical hinge validation",
+  "glb_has_animation": false,
+  "game_verified": false,
+  "axes": "Blender +Z up / +Y front; GLB +Y up / -Z front"
+}
