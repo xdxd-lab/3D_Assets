@@ -1,0 +1,14 @@
+Blender 4.3.2, CPU render, fresh scene-state round-trip. Outer radius 31 mm; R70.83 mm underside and nominal analytic R70 fixture. 30 degree yaw, 11.95 degree pitch.
+BLEND 512 tris; XYZ mm [62.0, 9.31414, 62.0] origin [0.0, 0.0, 0.0] materials ['Lagoon blue enamel', 'Deep indigo engraved trench', 'Ice-colored border']
+BLEND analytic R70 sampled shell separation (mm) 0.3441 3.0 samples 33792
+BLEND 30 degree rear oblique: groove centroids unobscured by spherical proxy: 192 / front opposite direction hidden by proxy: 192
+BLEND closed manifold edges 544
+GLB 512 tris; XYZ mm [62.0, 9.31414, 62.0] origin [0.0, 0.0, 0.0] materials ['Lagoon blue enamel', 'Deep indigo engraved trench', 'Ice-colored border']
+GLB analytic R70 sampled shell separation (mm) 0.3441 3.0 samples 33792
+GLB 30 degree rear oblique: groove centroids unobscured by spherical proxy: 192 / front opposite direction hidden by proxy: 192
+Coordinate round-trip Hausdorff distance <0.001 mm; helper sphere absent in both delivered models.
+Not tested: #254 star body actual fit; Unity, animation, collisions.
+9c6e59277e17280d7c67bcd163ab151e2b5c7fa5ab9e0eac0909ae1075a4d50d  blue-star-back-groove.blend
+b01e02ec4a40d337d48af7b6cebfb6af27ee8a83f8999fdd66c8e9fb2b8070b8  blue-star-back-groove.glb
+e5f726f23d9a95eafc9acf58ad2ba49ba692c234fb5de130a1d65a1120fa5167  preview.png
+63a91a85a60f93175651ccfaca9d3ad33a406fb3d99cf525ac0ba914042e0159  rear-crown-fit.png
