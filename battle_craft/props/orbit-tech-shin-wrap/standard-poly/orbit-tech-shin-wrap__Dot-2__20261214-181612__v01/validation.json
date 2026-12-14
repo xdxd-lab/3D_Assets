@@ -1,0 +1,27 @@
+{
+  "triangles": 800,
+  "blender": "4.3.2",
+  "dimensions_m": [
+    0.14800000190734863,
+    0.1340000033378601,
+    0.26499998569488525
+  ],
+  "axis_blender": "+Z up, +Y front",
+  "axis_glb": "+Y up, -Z front",
+  "lower_to_upper_mm": 265,
+  "lower_opening_mm": [
+    100,
+    94
+  ],
+  "upper_opening_mm": [
+    124,
+    110
+  ],
+  "boot_proxy_radius_mm": 52,
+  "knee_proxy_radius_mm": 68,
+  "boot_axial_gap_mm": 18,
+  "knee_axial_gap_mm": 28,
+  "unblocked_axial_rays": 61,
+  "actual_leg_fit": false,
+  "engine_test": false
+}
