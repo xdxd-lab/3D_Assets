@@ -1,0 +1,31 @@
+{
+  "triangles": 500,
+  "blender_reopened": true,
+  "glb_readback": true,
+  "aperture_mm": [
+    900,
+    600
+  ],
+  "min_side_clearance_mm": [
+    3.0000030994415394,
+    3.0000090599059948
+  ],
+  "bounds_Blender_m": [
+    [
+      -0.44699999690055847,
+      0.44699999690055847
+    ],
+    [
+      -0.06800000369548798,
+      0.06800000369548798
+    ],
+    [
+      -0.296999990940094,
+      0.296999990940094
+    ]
+  ],
+  "pane_thickness_mm": 20,
+  "bidirectional_pane_rays": 234,
+  "glass_alpha_mode": "BLEND",
+  "engine_tested": false
+}
