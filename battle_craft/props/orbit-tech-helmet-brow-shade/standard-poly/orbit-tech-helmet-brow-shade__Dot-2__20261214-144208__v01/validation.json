@@ -1,0 +1,233 @@
+{
+  "blender": "4.3.2",
+  "triangles": 428,
+  "aabb_m": [
+    0.24799999594688416,
+    0.07699999958276749,
+    0.04943721741437912
+  ],
+  "pivot_m": [
+    0.0,
+    0.10700000077486038,
+    0.11299999803304672
+  ],
+  "tests": [
+    {
+      "degrees": 0,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.09749999642372131
+    },
+    {
+      "degrees": 1,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.09834007173776627
+    },
+    {
+      "degrees": 2,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.09918461740016937
+    },
+    {
+      "degrees": 3,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10003336519002914
+    },
+    {
+      "degrees": 4,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10088606923818588
+    },
+    {
+      "degrees": 5,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.1017424538731575
+    },
+    {
+      "degrees": 6,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.1026022732257843
+    },
+    {
+      "degrees": 7,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.1034652590751648
+    },
+    {
+      "degrees": 8,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10433115065097809
+    },
+    {
+      "degrees": 9,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10519968718290329
+    },
+    {
+      "degrees": 10,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10607059299945831
+    },
+    {
+      "degrees": 11,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10694360733032227
+    },
+    {
+      "degrees": 12,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10781846940517426
+    },
+    {
+      "degrees": 13,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10869491100311279
+    },
+    {
+      "degrees": 14,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10957266390323639
+    },
+    {
+      "degrees": 15,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10961925983428955
+    },
+    {
+      "degrees": 16,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10963558405637741
+    },
+    {
+      "degrees": 17,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10965292900800705
+    },
+    {
+      "degrees": 18,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10967130213975906
+    },
+    {
+      "degrees": 19,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10969068109989166
+    },
+    {
+      "degrees": 20,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10971107333898544
+    },
+    {
+      "degrees": 21,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10973246395587921
+    },
+    {
+      "degrees": 22,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10975485295057297
+    },
+    {
+      "degrees": 23,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10977823287248611
+    },
+    {
+      "degrees": 24,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10980258882045746
+    },
+    {
+      "degrees": 25,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.109827920794487
+    },
+    {
+      "degrees": 26,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10985422134399414
+    },
+    {
+      "degrees": 27,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10988147556781769
+    },
+    {
+      "degrees": 28,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10990968346595764
+    },
+    {
+      "degrees": 29,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10993883013725281
+    },
+    {
+      "degrees": 30,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10996890813112259
+    },
+    {
+      "degrees": 31,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.10999990999698639
+    },
+    {
+      "degrees": 32,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.11003182828426361
+    },
+    {
+      "degrees": 33,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.11006464809179306
+    },
+    {
+      "degrees": 34,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.11009836941957474
+    },
+    {
+      "degrees": 35,
+      "aperture_ray_hits": 0,
+      "rays": 140,
+      "min_z_m": 0.11013296246528625
+    }
+  ],
+  "engine_test": false
+}
