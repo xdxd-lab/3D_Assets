@@ -1,0 +1,39 @@
+{
+  "triangles": 936,
+  "clearance_frames": 25,
+  "aperture_diameter_across_flats_mm": 28,
+  "frame_views": [
+    {
+      "frame": 1,
+      "clear_grip_rays": 213,
+      "edge_controls": 4,
+      "plane_normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "frame": 25,
+      "clear_grip_rays": 213,
+      "edge_controls": 4,
+      "plane_normal": [
+        0,
+        -3.0294629027594056e-7,
+        -1
+      ]
+    }
+  ],
+  "pose_bbox_mm": {
+    "up": [
+      86.933,
+      86.933,
+      172
+    ],
+    "flat": [
+      86.933,
+      91.467,
+      127
+    ]
+  }
+}
