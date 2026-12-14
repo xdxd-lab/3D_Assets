@@ -1,0 +1,51 @@
+{
+  "triangles": 368,
+  "mesh_dims": [
+    0.184,
+    0.153,
+    0.248
+  ],
+  "shoe_clearance_mm_lower": 20.0,
+  "overhang_vertical_clearance_mm_lower": 41.0,
+  "materials": [
+    "Abyss teal enamel",
+    "Brushed champagne brass",
+    "Ivory gold directional inlay",
+    "Midnight teal anodized base",
+    "Oxidized turquoise trim"
+  ],
+  "source_reopen": {
+    "triangles": 368,
+    "mesh_dims": [
+      0.184,
+      0.153,
+      0.248
+    ],
+    "shoe_clearance_mm_lower": 20.0,
+    "overhang_vertical_clearance_mm_lower": 41.0,
+    "materials": [
+      "Abyss teal enamel",
+      "Brushed champagne brass",
+      "Ivory gold directional inlay",
+      "Midnight teal anodized base",
+      "Oxidized turquoise trim"
+    ]
+  },
+  "png_pixels": [
+    720,
+    720
+  ],
+  "glb_transform": "Blender +Z up / +Y front → glTF +Y up / –Z front",
+  "origin": "Floor at landmark center projection; mounting shoe outboard –Y",
+  "annulus_fixture_m": {
+    "center": [
+      0,
+      0.7,
+      0
+    ],
+    "inner_radius": 0.67,
+    "outer_radius": 0.73,
+    "height": 0.062
+  },
+  "engine_verified": false
+}
