@@ -1,0 +1,25 @@
+{
+  "blender": "4.3.2",
+  "triangles": 560,
+  "aabb_m": [
+    0.21915000677108765,
+    0.05379999428987503,
+    0.1460999995470047
+  ],
+  "origin_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "axis": "Blender X,Y,Z -> glTF X,Z,-Y",
+  "alpha_mode": "BLEND",
+  "alpha": 0.25,
+  "bore_mm": [
+    225,
+    150
+  ],
+  "minimum_vertex_to_frame_mm": 1.9484397489577532,
+  "exact_glb_surface_overlap": false,
+  "frame_pin": "baf09730adf5d38fb323a8734a039412ec17163aec40bcd9b389567bb4871815",
+  "engine_test": false
+}
