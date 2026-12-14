@@ -1,0 +1,32 @@
+{
+  "triangles": 888,
+  "blender": "4.3.2",
+  "dimensions_m": [
+    2.15556138753891,
+    2.8850228786468506,
+    0.8075071051716805
+  ],
+  "axis_blender": "+Z up +Y front",
+  "axis_glb": "+Y up -Z front",
+  "entry_m": [
+    0,
+    0,
+    0
+  ],
+  "exit_m": [
+    1.0161164999008179,
+    2.453122138977051,
+    0.0
+  ],
+  "turn_deg": 45,
+  "entry_width_m": 1.2,
+  "exit_width_m": 1.2,
+  "curve_radius_m": 1.9,
+  "centerline_length_m": 2.792256510455152,
+  "surface_sample_count": 900,
+  "surface_sample_z_range_m": [
+    -0.015664607286453247,
+    0.01293155550956726
+  ],
+  "engine_test": false
+}
