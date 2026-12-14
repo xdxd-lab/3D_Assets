@@ -1,0 +1,5 @@
+#255 | Blender 4.3.2 | BLEND reopen + isolated GLB import PASS.
+Both: single closed manifold mesh (1 µm read-back weld), 222 triangles <=720, AABB 66×30×48 mm, origin (0,0,0) m.
+Five materials, 3 emissive. Same effective emission RGB BLEND and GLB: Lumen Ice [0.15750,1.02900,1.97400]; Azure [0.04680,0.27040,0.85280]; Violet [0.06600,0.13200,0.40700].
+Bright/unlit PNGs: identical projection and stage lights, only material emission strength changes. Both 704×704 RGBA; thresholded alpha >=128 yields identical 92115-pixel silhouettes, IoU=1. Bright/unlit average Rec. 709-weighted display code values inside mask: 162.408 / 115.700 (not photometric intensity).
+No animation, engine, or #254 fit validation.
