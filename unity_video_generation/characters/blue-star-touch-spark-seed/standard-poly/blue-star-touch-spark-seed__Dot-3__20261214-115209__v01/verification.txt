@@ -1,0 +1,11 @@
+Blender 4.3.2, 28 CPU samples. Both renders visually reviewed; independent BLEND reopen and GLB import.
+BLEND 5 mesh parts, 376 triangles, XYZ envelope mm [29.1, 4.197721, 20.0] radial extent / height from tangent (mm) 20.0 20.0
+BLEND one contact at (0,0,0), positive Z for remaining mesh; materials: ['Champagne tip', 'Cornflower seed', 'Mint spark', 'Pale ice heart']
+GLB 5 mesh parts, 376 triangles, XYZ envelope mm [29.1, 4.197721, 20.0] radial extent / height from tangent (mm) 20.0 20.0
+GLB one contact at (0,0,0), positive Z for remaining mesh; materials: ['Champagne tip', 'Cornflower seed', 'Mint spark', 'Pale ice heart']
+Independent reload + round-trip verified; no camera, lights or proxy in GLB.
+The finger proof is only a 12.4 x 11.8 x 26 mm tangent ellipsoid; #219, Unity, animation and in-engine bloom untested.
+8786c33f8ce775c9aa71b6f26d830513522bcf98579e94e8271e6b07d9b12313  blue-star-touch-spark-seed.blend
+70a53225adedf5e3a2b2e767bccfe30d8d3e5494b1fe8317d3d17a767a99f504  blue-star-touch-spark-seed.glb
+afd63e7f3632f99311dd437666b68a093ec71b7486a064c8083733f26e5cad0e  contact-scale.png
+91ce9a7f5eff1640444414baff7a5f7a1076a5df8ffb96d39242877d78a12d50  preview.png
