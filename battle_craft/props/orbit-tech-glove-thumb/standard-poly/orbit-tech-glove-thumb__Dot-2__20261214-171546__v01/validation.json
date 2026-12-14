@@ -1,0 +1,28 @@
+{
+  "triangles": 508,
+  "blender": "4.3.2",
+  "dimensions_m": [
+    0.05698900669813156,
+    0.020800000056624413,
+    0.028159504756331444
+  ],
+  "blender_axes": "+Z up, +Y front",
+  "glb_axes": "+Y up, -Z front",
+  "thumb_root_m": [
+    0,
+    0,
+    0
+  ],
+  "proxy_rail_center_m": [
+    0.024281058460474014,
+    0.0,
+    0.012910467572510242
+  ],
+  "proxy_rail_axis": "+Y Blender / -Z GLB",
+  "rail_mm": 32,
+  "grip_arc_deg": 125,
+  "minimum_rail_surface_clearance_mm": 0.6059916628181998,
+  "opposing_proxy_clearance_mm": 0.5587897147108118,
+  "actual_palm_fit": false,
+  "engine_test": false
+}
