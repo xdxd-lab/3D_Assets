@@ -1,0 +1,25 @@
+{
+  "triangles": 356,
+  "blender_reopened": true,
+  "glb_readback": true,
+  "one_section_length_m": 4,
+  "two_section_length_m": 8,
+  "end_section_matching_vertices": 26,
+  "analytic_axial_gap_mm": 0,
+  "seam_neighbor_surface_rays": 342,
+  "bounds_Blender_m": [
+    [
+      -2.0,
+      2.0
+    ],
+    [
+      -0.6240000128746033,
+      0.6240000128746033
+    ],
+    [
+      -0.4230000078678131,
+      0.0
+    ]
+  ],
+  "engine_tested": false
+}
