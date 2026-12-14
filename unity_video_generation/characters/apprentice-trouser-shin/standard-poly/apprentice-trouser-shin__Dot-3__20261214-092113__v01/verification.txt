@@ -1,0 +1,6 @@
+#225 | Blender 4.3.2 | BLEND reopen and isolated GLB import PASS.
+Both: 620 triangles <=850; bounds X/Y/Z 62.400×56.596×172.000 mm. One manifold mesh (1 µm duplicate weld) and two named attachment nodes. Separate channels for 3 fabric materials.
+Neutral pose: origin equals ATTACH_KNEE. ATTACH_ANKLE=(0,0,-172) mm. Match 24 knee vertices to pinned #224 GLB at its ATTACH_KNEE center; max nearest separation <0.001 mm and both mating planes coincide.
+Seated pose: rotate fixed thigh +90° about Blender X; rotate shin -75° relative to fixed thigh around the shared knee. Measured bend 75.000°, ankle delta from knee (0,44.51688,-166.13923) mm. Thigh matrix unchanged during adjustment; knee center stays fixed and length 172.000 mm.
+Rigid knee cross-section overlap measured in the bent pose: 58 triangle pairs intersect. Not a collision-free or skinned joint. Mesh preview only; no Unity or boot fit test.
+Two 704×704 PNGs. Pinned #224 geometry is excluded from the published BLEND/GLB; used only while testing/previewing.
