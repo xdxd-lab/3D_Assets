@@ -1,0 +1,183 @@
+{
+  "blender": "4.3.2",
+  "triangles": 568,
+  "dimensions_m": [
+    0.07800000160932541,
+    0.06400000303983688,
+    0.04399999976158142
+  ],
+  "origin_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "moving_stud_dimensions_m": [
+    0.019999999552965164,
+    0.019999997690320015,
+    0.03099999763071537
+  ],
+  "test_pitch": [
+    {
+      "pitch_deg": -15,
+      "head_adapter_vertical_gap_mm": 10.054890182800591,
+      "head_collar_vertical_gap_mm": 45.05489023029804
+    },
+    {
+      "pitch_deg": -14,
+      "head_adapter_vertical_gap_mm": 10.412057978101075,
+      "head_collar_vertical_gap_mm": 45.412058025598526
+    },
+    {
+      "pitch_deg": -13,
+      "head_adapter_vertical_gap_mm": 10.765753802843392,
+      "head_collar_vertical_gap_mm": 45.76575385034084
+    },
+    {
+      "pitch_deg": -12,
+      "head_adapter_vertical_gap_mm": 11.11586217302829,
+      "head_collar_vertical_gap_mm": 46.11586222052574
+    },
+    {
+      "pitch_deg": -11,
+      "head_adapter_vertical_gap_mm": 11.462281574495137,
+      "head_collar_vertical_gap_mm": 46.46228162199259
+    },
+    {
+      "pitch_deg": -10,
+      "head_adapter_vertical_gap_mm": 11.628853273577988,
+      "head_collar_vertical_gap_mm": 46.62885332107544
+    },
+    {
+      "pitch_deg": -9,
+      "head_adapter_vertical_gap_mm": 11.683513526804745,
+      "head_collar_vertical_gap_mm": 46.6835135743022
+    },
+    {
+      "pitch_deg": -8,
+      "head_adapter_vertical_gap_mm": 11.734310653991997,
+      "head_collar_vertical_gap_mm": 46.73431070148945
+    },
+    {
+      "pitch_deg": -7,
+      "head_adapter_vertical_gap_mm": 11.781230685301125,
+      "head_collar_vertical_gap_mm": 46.781230732798576
+    },
+    {
+      "pitch_deg": -6,
+      "head_adapter_vertical_gap_mm": 11.824254994280636,
+      "head_collar_vertical_gap_mm": 46.82425504177809
+    },
+    {
+      "pitch_deg": -5,
+      "head_adapter_vertical_gap_mm": 11.86337519902736,
+      "head_collar_vertical_gap_mm": 46.86337524652481
+    },
+    {
+      "pitch_deg": -4,
+      "head_adapter_vertical_gap_mm": 11.898575467057526,
+      "head_collar_vertical_gap_mm": 46.89857551455498
+    },
+    {
+      "pitch_deg": -3,
+      "head_adapter_vertical_gap_mm": 11.92984834779054,
+      "head_collar_vertical_gap_mm": 46.92984839528799
+    },
+    {
+      "pitch_deg": -2,
+      "head_adapter_vertical_gap_mm": 11.957181734032929,
+      "head_collar_vertical_gap_mm": 46.95718178153038
+    },
+    {
+      "pitch_deg": -1,
+      "head_adapter_vertical_gap_mm": 11.980568175204098,
+      "head_collar_vertical_gap_mm": 46.98056822270155
+    },
+    {
+      "pitch_deg": 0,
+      "head_adapter_vertical_gap_mm": 12.00000022072345,
+      "head_collar_vertical_gap_mm": 47.0000002682209
+    },
+    {
+      "pitch_deg": 1,
+      "head_adapter_vertical_gap_mm": 12.015472282655537,
+      "head_collar_vertical_gap_mm": 47.01547233015299
+    },
+    {
+      "pitch_deg": 2,
+      "head_adapter_vertical_gap_mm": 12.02698063571006,
+      "head_collar_vertical_gap_mm": 47.02698068320751
+    },
+    {
+      "pitch_deg": 3,
+      "head_adapter_vertical_gap_mm": 12.034519691951573,
+      "head_collar_vertical_gap_mm": 47.034519739449024
+    },
+    {
+      "pitch_deg": 4,
+      "head_adapter_vertical_gap_mm": 12.038089451380074,
+      "head_collar_vertical_gap_mm": 47.038089498877525
+    },
+    {
+      "pitch_deg": 5,
+      "head_adapter_vertical_gap_mm": 12.03768712002784,
+      "head_collar_vertical_gap_mm": 47.03768716752529
+    },
+    {
+      "pitch_deg": 6,
+      "head_adapter_vertical_gap_mm": 12.033312697894871,
+      "head_collar_vertical_gap_mm": 47.03331274539232
+    },
+    {
+      "pitch_deg": 7,
+      "head_adapter_vertical_gap_mm": 12.024968978948891,
+      "head_collar_vertical_gap_mm": 47.02496902644634
+    },
+    {
+      "pitch_deg": 8,
+      "head_adapter_vertical_gap_mm": 12.012656894512475,
+      "head_collar_vertical_gap_mm": 47.012656942009926
+    },
+    {
+      "pitch_deg": 9,
+      "head_adapter_vertical_gap_mm": 11.996382032521069,
+      "head_collar_vertical_gap_mm": 46.99638208001852
+    },
+    {
+      "pitch_deg": 10,
+      "head_adapter_vertical_gap_mm": 11.976149049587548,
+      "head_collar_vertical_gap_mm": 46.976149097085
+    },
+    {
+      "pitch_deg": 11,
+      "head_adapter_vertical_gap_mm": 11.6912528173998,
+      "head_collar_vertical_gap_mm": 46.69125286489725
+    },
+    {
+      "pitch_deg": 12,
+      "head_adapter_vertical_gap_mm": 11.36535604018718,
+      "head_collar_vertical_gap_mm": 46.36535608768463
+    },
+    {
+      "pitch_deg": 13,
+      "head_adapter_vertical_gap_mm": 11.03569578845054,
+      "head_collar_vertical_gap_mm": 46.03569583594799
+    },
+    {
+      "pitch_deg": 14,
+      "head_adapter_vertical_gap_mm": 10.702365194447339,
+      "head_collar_vertical_gap_mm": 45.70236524194479
+    },
+    {
+      "pitch_deg": 15,
+      "head_adapter_vertical_gap_mm": 10.365473222918808,
+      "head_collar_vertical_gap_mm": 45.36547327041626
+    }
+  ],
+  "collar_inner_diameters_mm": [
+    100,
+    84
+  ],
+  "collar_upper_z_mm": -34,
+  "fixture": "actual pinned #202 head + disposable synthetic collar; no #212 fit",
+  "unity": false
+}
