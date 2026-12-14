@@ -1,0 +1,18 @@
+{
+  "blender": "4.3.2",
+  "triangles": 520,
+  "dimensions_m": [
+    0.09200000017881393,
+    0.007399003021419048,
+    0.054999999701976776
+  ],
+  "mesh_count": 7,
+  "origin": "mount datum (0,0,0), BL +Y front +Z up",
+  "materials": [
+    "Storm teal | woven backing",
+    "Blue-grey | welt stitching",
+    "Pale ceramic | orbital rail",
+    "Amber | service markings"
+  ],
+  "test_engine": false
+}
