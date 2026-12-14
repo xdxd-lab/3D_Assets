@@ -1,0 +1,11 @@
+Blender 4.3.2, 24 CPU samples; independent BLEND reopen and GLB import.
+BLEND XYZ mm [64.999998, 6.7, 34.400002] 414 tris; root centroid [0.0, -2.1827872842550278e-11, -7.275957614183426e-12] material Quiet sapphire enamel
+BLEND projected tip-ray deflection 40.000006 deg; tip displacement mm 44.896242 root drift mm 0.0
+GLB XYZ mm [64.999998, 6.7, 34.400002] 414 tris; root centroid [0.0, -2.1827872842550278e-11, -7.275957614183426e-12] material Quiet sapphire enamel
+GLB projected tip-ray deflection 40.000006 deg; tip displacement mm 44.896242 root drift mm 0.0
+Independent BLEND and GLB geometry/pose check. Model supplied neutral, no rig or animation, fixture not exported.
+No mating test against actual star, no Unity check.
+a620dd836c76822ef91d1e16c07dbd4ab15b364c12fce1417be50ccad3e7d1ad  blue-star-rest-petal.blend
+a71a6643d079364813e8c1b98de1182889d655e06f4fc0acc4b5d0f235a8a70c  blue-star-rest-petal.glb
+84a78c41ce05ddf3b41469617cf64a62a9e867d733d6f9aef7052b4d6f794279  fold-comparison.png
+17bdff147a422f28d8a6b9d6a7c862c859422d43af993c5f85e0ee3b642b7f54  preview.png
