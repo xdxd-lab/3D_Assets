@@ -1,0 +1,69 @@
+{
+  "triangles": 726,
+  "blender": "4.3.2",
+  "dimensions_m": [
+    0.10000000149011612,
+    0.07327960059046745,
+    0.13199999928474426
+  ],
+  "axis_blender": "+Z up, +Y front",
+  "axis_glb": "+Y up, -Z front",
+  "lid_hinge_xyz_m_blender": [
+    0,
+    0.009,
+    0.066
+  ],
+  "lid_hinge_xyz_m_glb": [
+    0,
+    0.066,
+    -0.009
+  ],
+  "lid_axis": "+X 0\u201335\u00b0",
+  "leg_radius_mm": 95,
+  "backing_surface_sample_count": 6600,
+  "backing_clearance_mm_range": [
+    2.133143768694265,
+    2.6000000070780516
+  ],
+  "readback_lid_positions_checked": 36,
+  "body_lid_surface_crossings": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "engine_test": false,
+  "actual_garment_fit": false
+}
