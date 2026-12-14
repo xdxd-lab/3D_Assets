@@ -1,0 +1,22 @@
+{
+  "blender": "4.3.2",
+  "triangles": 800,
+  "dimensions_m": [
+    0.164000004529953,
+    0.164000004529953,
+    0.10400000214576721
+  ],
+  "pivot_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "fixture_diameter_mm": 140,
+  "neutral_span_mm": 104,
+  "morph_angle_deg": 30,
+  "inside_bend_axial_ratio_min": 0.5871625038551874,
+  "folds": 3,
+  "fit_actual_garment": false,
+  "engine_test": false,
+  "readback_morph_max_displacement_mm": 50.06881524115259
+}
