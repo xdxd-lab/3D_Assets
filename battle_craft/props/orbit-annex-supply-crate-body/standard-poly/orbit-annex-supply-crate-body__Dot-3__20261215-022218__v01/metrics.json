@@ -1,0 +1,26 @@
+{
+  "triangles": 916,
+  "bbox_m": [
+    0.5649999976158142,
+    0.320499986410141,
+    0.25999999046325684
+  ],
+  "outer_rim_m": [
+    0.47999998927116394,
+    0.3199999928474426
+  ],
+  "inner_rim_m": [
+    0.444,
+    0.284
+  ],
+  "rim_height_m": 0.26,
+  "cavity_bottom_samples": 425,
+  "handle_hole_rays": 182,
+  "actual_lid_vertices_below_rim": 12,
+  "actual_lid_min_rim_bounds_gap_mm": [
+    4.000005245208743,
+    4.0000034570693845
+  ],
+  "actual_lid_lowest_mm": 250,
+  "lid_reference_sha": "7ccf4700370282151f777e05bff2e4bd596f0ecbce1d4a4509797575ed7871dd"
+}
