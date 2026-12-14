@@ -1,0 +1,24 @@
+{
+  "triangles": 728,
+  "blender": "4.3.2",
+  "dimensions_m": [
+    0.04900000989437103,
+    0.24650144577026367,
+    0.14757269620895386
+  ],
+  "strap_width_mm": 38,
+  "proxy_ellipse_depth_radius_mm": 121,
+  "proxy_ellipse_height_radius_mm": 198,
+  "profile_samples": 9660,
+  "min_sampled_radial_clearance_mm": 1.9318647702605725,
+  "max_sampled_radial_clearance_mm": 8.937408443920908,
+  "axes_blender": "+Z up; +Y front",
+  "axes_glb": "+Y up; -Z front",
+  "parts": [
+    "webbing",
+    "adjustment frame",
+    "center bar"
+  ],
+  "actual_torso_fit": false,
+  "engine_test": false
+}
