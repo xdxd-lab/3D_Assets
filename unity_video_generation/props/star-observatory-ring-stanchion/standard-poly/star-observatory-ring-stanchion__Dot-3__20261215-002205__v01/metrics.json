@@ -1,0 +1,19 @@
+{
+  "triangles": 488,
+  "bbox_m": [
+    2.380000114440918,
+    0.4399999976158142,
+    1.0520000457763672
+  ],
+  "reflection_matched_vertices": 256,
+  "ring_center_m": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "ring_center_radius_m": 0.7,
+  "proxy_tube_radius_m": 0.035,
+  "safe_sweep_bound_radius_m": 0.735,
+  "nearest_fixed_surface_to_center_m": 0.8400095105171204,
+  "conservative_clearance_mm": 105.00951051712038
+}
