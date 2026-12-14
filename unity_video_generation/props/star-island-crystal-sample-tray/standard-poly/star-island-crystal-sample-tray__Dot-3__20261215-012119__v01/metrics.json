@@ -1,0 +1,17 @@
+{
+  "triangles": 680,
+  "bbox_m": [
+    0.20399999618530273,
+    0.09110000357031822,
+    0.030700000002980232
+  ],
+  "three_floor_heights_m": [
+    0.005000010132789612,
+    0.004999995231628418,
+    0.005000010132789612
+  ],
+  "sphere_diameter_mm": 25,
+  "clearance_from_non_floor_min_mm": 5.000000074505805,
+  "center_samples": 93,
+  "sample_z_step_mm": 1
+}
