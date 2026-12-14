@@ -1,0 +1,12 @@
+Blender 4.3.2, 26 CPU samples; independent BLEND reopen and GLB import. Reference #232 pinned at a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c.
+BLEND 504 tris; XYZ bounds mm [295.20002, 97.000003, 323.200017] origin [0.0, 0.0, 0.0]
+BLEND 225 x 150 mm aperture at Y=76 and 97 mm; 21 mm throat, unobstructed sampling rays 229 materials ['Basalt seam', 'Glacier ceramic', 'Sea-green identification stripe', 'Ink-blue inner bore', 'Amber registration tabs']
+GLB 504 tris; XYZ bounds mm [295.20002, 97.000003, 323.200017] origin [0.0, 0.0, 0.0]
+GLB 225 x 150 mm aperture at Y=76 and 97 mm; 21 mm throat, unobstructed sampling rays 229 materials ['Basalt seam', 'Glacier ceramic', 'Sea-green identification stripe', 'Ink-blue inner bore', 'Amber registration tabs']
+MATCH #232 actual pinned GLB 56/56 rim points max error mm 1.67e-05 ; opposite interiors about Y=0. Planar contact only; caps can be coplanar and are not welded.
+No visor, certification, collision, live-engine, or BattleCraft integration tests.
+4fb9cb52366bf66df00dd914da44d1d6619f26ba70c436cc5a1d4a6f4a110eea  orbit-tech-helmet-window-frame.blend
+5663d4506486b7446d63f09200eb3cd17adcae66f4072e518eb46acc62e1bfc1  orbit-tech-helmet-window-frame.glb
+f4f162ca611caa903384ba50a5e1e962cd30dc15031e1b6eb3fe346397321d34  frame-fit-and-section.png
+53af339406d4c2f0e32b2f82ccee98b28f2ca2d4d9c1a43c814cb6a900268466  preview.png
+91538967197809a84d12e3e244d5e31ad5004edc35c9a2bb0e2da0067dbd49a6  window-interface.csv
