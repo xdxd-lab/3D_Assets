@@ -1,0 +1,25 @@
+{
+  "triangles": 580,
+  "mesh_parts": [
+    "Lamp core",
+    "Pedestal",
+    "Shade cage"
+  ],
+  "dimensions_mm": [
+    225.427,
+    225.427,
+    325.0
+  ],
+  "floor_rays": 317,
+  "floor_centered_support_radius_test_mm": 100,
+  "default_glb_variant": "On",
+  "glb_emission_variants": {
+    "On": true,
+    "Off": false
+  },
+  "floor_max_error_mm": 0.001,
+  "blender_axes": "+Z up / +Y front",
+  "glb_axes": "+Y up / -Z front",
+  "pivot": "Flat pedestal base center",
+  "engine_verified": false
+}
