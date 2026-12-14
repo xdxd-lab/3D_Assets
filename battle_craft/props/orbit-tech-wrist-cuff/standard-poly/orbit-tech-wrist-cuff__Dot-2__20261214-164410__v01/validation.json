@@ -1,0 +1,31 @@
+{
+  "blender": "4.3.2",
+  "triangles": 672,
+  "dimensions_m": [
+    0.0835999995470047,
+    0.0835999995470047,
+    0.019999999552965164
+  ],
+  "component": "cuff only",
+  "blender_axes": "+Z up, +Y front",
+  "glb_axes": "+Y up, -Z front",
+  "sleeve_issue": 244,
+  "sleeve_commit": "fe7a0acfa83c5b3dad6170a55d86473403c76ada380e47e7447af6546ee3b634",
+  "sleeve_glb_sha256": "086c0b5032c62cf9add749e7b84fccd6d3087950de81697c1b83ba8d2cb79c62",
+  "sleeve_wrist_glb_local_m": [
+    0,
+    0.193,
+    0
+  ],
+  "rim_vertices": 56,
+  "outer_nominal_mm": 78,
+  "inner_nominal_mm": 72,
+  "bore_across_flats_mm": 71.54727911231346,
+  "minimum_test_ray_radius_margin_mm": 0.27363955615673063,
+  "unblocked_axial_rays": 49,
+  "actual_sleeve_max_bidirectional_rim_error_mm": 7.16418403781795e-15,
+  "glb_readback_rim_error_mm": 7.16418403781795e-15,
+  "neutral_fit": true,
+  "animated_test": false,
+  "engine_test": false
+}
