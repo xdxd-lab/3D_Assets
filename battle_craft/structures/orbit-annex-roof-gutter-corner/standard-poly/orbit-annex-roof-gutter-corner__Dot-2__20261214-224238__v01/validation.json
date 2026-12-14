@@ -1,0 +1,37 @@
+{
+  "triangles": 636,
+  "blender_reopened": true,
+  "glb_readback": true,
+  "bounds_Blender_m": [
+    [
+      -0.20000000298023224,
+      0.20000000298023224
+    ],
+    [
+      -0.20000000298023224,
+      0.20000000298023224
+    ],
+    [
+      0.0,
+      0.054999999701976776
+    ]
+  ],
+  "tangents_Blender": [
+    [
+      8.742277657347586e-08,
+      -1.0,
+      0.0
+    ],
+    [
+      -1.0,
+      -1.3435884227419592e-07,
+      0.0
+    ]
+  ],
+  "angle_between_ports_degrees": 90,
+  "port_profile_points_each": 16,
+  "matched_endpoint_and_interior_profile_points": 64,
+  "max_profile_error_mm": 0,
+  "open_channel_floor_rays": 126,
+  "engine_tested": false
+}
