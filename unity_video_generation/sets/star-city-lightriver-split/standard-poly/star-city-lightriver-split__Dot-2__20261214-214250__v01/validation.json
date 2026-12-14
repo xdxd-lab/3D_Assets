@@ -1,0 +1,28 @@
+{
+  "triangles": 662,
+  "reopened_blend": true,
+  "glb_readback": true,
+  "mouth_actual_widths_m": [
+    1.2000000476837158,
+    1.1999999284744263,
+    1.1999999284744263
+  ],
+  "core_mouth_width_m": 0.86,
+  "mouth_section_rays": 531,
+  "mesh_bounds_Blender": [
+    [
+      -2.43042254447937,
+      2.43042254447937
+    ],
+    [
+      -2.4600000381469727,
+      1.74961519241333
+    ],
+    [
+      -0.10999999940395355,
+      0.10400000214576721
+    ]
+  ],
+  "fixture_exported": false,
+  "unity_tested": false
+}
