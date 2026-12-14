@@ -1,0 +1,35 @@
+{
+  "triangles": 792,
+  "parts": {
+    "Handle": [
+      220,
+      110.0
+    ],
+    "Ferrule": [
+      188,
+      20.0
+    ],
+    "Bristle bundle": [
+      384,
+      20.947
+    ]
+  },
+  "dims_mm": [
+    42.0,
+    142.947,
+    22.0
+  ],
+  "roughness_variant": {
+    "Dry": 0.8,
+    "Wet": 0.24
+  },
+  "brush_geometry_unchanged_on_state_switch": true,
+  "root_m": [
+    0,
+    0,
+    0
+  ],
+  "root_location": "At grip end / ferrule join",
+  "test": "Blender reopen; GLB default reimport and material-variant JSON check; side-by-side Blender renders under identical lighting",
+  "engine_verified": false
+}
