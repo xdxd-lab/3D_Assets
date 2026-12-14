@@ -1,0 +1,7 @@
+#224 | Blender 4.3.2 | BLEND reopen + isolated GLB import PASS.
+Both: 668 triangles <=850; AABB 68.931576 × 62.375048 × 211.999997 mm (Blender X/Y/Z). Three fabric material slots.
+Mesh manifold after 1 µm read-back weld check. Mesh origin and ATTACH_HIP coincide. ATTACH_KNEE at (0,0,-212) mm, exactly 212 mm from hip within 0.001 mm.
+24 unique rim points at knee Z=-212 mm match the ellipse 58×52 mm and supplied knee-interface.csv, max distance below 0.001 mm.
+25 upward rays from below (center and 24 at 90% ellipse radius) intersect the knee face; greatest deviation from Z=-212 mm below 0.001 mm.
+GLB has one mesh with two attachment nodes; no gauge. Two 704×704 PNGs.
+Unity, bend, shin and #214 skirt mating not tested.
