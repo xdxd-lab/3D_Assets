@@ -1,0 +1,12 @@
+Blender 4.3.2, cloud CPU. Two independent read-back passes in fresh scene states.
+BLEND tris 382 dims_mm [24.0, 14.0, 31.5] origin [0.0, 0.0, 0.0] materials ['Soft sapphire glaze', 'Night-blue root band', 'Periwinkle crown']
+BLEND manifold all 384 edges; positive volume 5.3655737560809315e-06
+Root: both rings 24 x 14 mm and 24 vertices; reference shares all 48 root vertices in generation assert.
+GLB tris 382 dims_mm [24.0, 14.0, 31.5] origin [0.0, 0.0, 0.0] materials ['Soft sapphire glaze', 'Night-blue root band', 'Periwinkle crown']
+Geometry alignment BLEND to GLB read-back maximum point distance <0.001 mm; no proof meshes exported.
+No engine, body fit, animation or rig test performed.
+Preview (704, 704) Proof (896, 672) root_y_px 526 height_difference_px 85 sharp_bbox (115, 156, 333, 526) soft_bbox (563, 241, 781, 526)
+91faa150b0913ad5af1d8c0309dc9ba2a4e66e1cde142d99c6a8e4b6fffed0ba  blue-star-soft-tip-cap.blend
+cf9f52c0799e863f76902e7cd538bc2ce9612f32a97a7d72de122e9d6d31ff3e  blue-star-soft-tip-cap.glb
+bb85abb6297f9b43ea8661e3ffd93314b6680be65a77a4b8a26ee2648efc4989  preview.png
+ca27dc073bf3d805107ac055eda95884b6228c29ec4cad2736f1f3279063b3bc  profile-comparison.png
