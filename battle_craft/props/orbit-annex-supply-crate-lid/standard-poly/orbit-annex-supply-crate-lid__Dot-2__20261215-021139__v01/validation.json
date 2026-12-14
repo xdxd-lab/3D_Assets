@@ -1,0 +1,43 @@
+{
+  "triangles": 592,
+  "footprint_mm": [
+    480,
+    320
+  ],
+  "overall_mm": [
+    480.0,
+    341.0,
+    75.0
+  ],
+  "seat_plane_z_mm": 0,
+  "seat_samples": 158,
+  "clearance_mm": [
+    4.0,
+    4.0,
+    4.0
+  ],
+  "parts": [
+    "Crate lid · back hinge pivot",
+    "Locator pad"
+  ],
+  "materials": [
+    "Amber handling marks",
+    "Annex petrol stripe",
+    "Black liner",
+    "Civil gray enamel",
+    "Graphite anodized frame"
+  ],
+  "fixture": {
+    "mouth_outer_mm": [
+      480,
+      320
+    ],
+    "wall_thickness_mm": 18,
+    "mouth_near_y_mm": 12,
+    "hinge_line_local": "X through 0,0,0",
+    "shown_open_angle_deg": 55
+  },
+  "blender_axes": "+Z up / +Y front",
+  "glb_axes": "+Y up / -Z front",
+  "game_verified": false
+}
