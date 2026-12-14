@@ -1,0 +1,27 @@
+{
+  "triangles": 656,
+  "blender": "4.3.2",
+  "dimensions_m": [
+    0.032800525426864624,
+    0.08816533535718918,
+    0.10599999874830246
+  ],
+  "blender_axis": "+Z up, +Y front, dorsal -X",
+  "gltf_axis": "+Y up, -Z front, dorsal -X",
+  "mount_xyz_m": [
+    0,
+    0,
+    0
+  ],
+  "bend_deg": 65,
+  "proxy_radius_mm": 36,
+  "fold_span_mm": 106,
+  "fixture_wrist_after_bend_mm": 144,
+  "minimum_wrist_plane_gap_mm": {
+    "fit-neutral": 143.99999380111694,
+    "fit-flex-65": 143.99999659508467
+  },
+  "actual_garment_fit": false,
+  "engine_test": false,
+  "readback_morph_max_displacement_mm": 81.49464825928636
+}
