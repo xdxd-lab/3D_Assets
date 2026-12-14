@@ -1,0 +1,11 @@
+Blender 4.3.2, 24 CPU samples; independent BLEND reopen and GLB import.
+BLEND 498 triangles; XYZ bounds mm [141.262637, 26.094223, 44.494035] centerline mm 179.999995 chord mm 138.947557 material Star-tail vertex gradient
+BLEND 26 cross-section/tip samples taper strictly; root/world origin [-9.313225884932663e-11, -4.6566129424663316e-11, 0.0] root width mm 17.4 last ring width mm 0.172979 vertex color WispTint
+GLB 498 triangles; XYZ bounds mm [141.262637, 26.094223, 44.494035] centerline mm 179.999995 chord mm 138.947557 material Star-tail vertex gradient
+GLB 26 cross-section/tip samples taper strictly; root/world origin [-9.313225884932663e-11, -4.6566129424663316e-11, 0.0] root width mm 17.4 last ring width mm 0.172979 vertex color Color
+GLB COLOR_0 present, no stage objects or overlays; no actual star attachment, animation or Unity test.
+683613321fc43dd7a0cbd11fcfa4df91c3dddd5a35280e79179c82e2b7c74df9  blue-star-floating-wisp.blend
+45741cc24baac142e0eb776f4aa27008f3ad820cc5ab13d4dfdba95c73116dc0  blue-star-floating-wisp.glb
+9565819a15ca16f2244477b35a3e5935eedbf9234738cc660fd3066d4776850f  preview.png
+3ad0dab4c126c2b2929f93f4def192c0a7d1405f416351a55eee1134907c39e5  wisp-length-proof.png
+5d7827ca389e66f14e8be79e5bff26202d9748f9740e273703396eb256ee2252  centerline.csv
