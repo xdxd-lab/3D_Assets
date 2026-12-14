@@ -1,0 +1,18 @@
+{
+  "triangles": 2,
+  "dimensions_m": [
+    8.0,
+    0.0,
+    6.0
+  ],
+  "alphaMode": "BLEND",
+  "doubleSided": true,
+  "image_resolution": [
+    384,
+    384
+  ],
+  "alpha_max": 237,
+  "outer_texel_count": 1532,
+  "outer_alpha_max": 0,
+  "center_row_transition_texels": 47
+}
