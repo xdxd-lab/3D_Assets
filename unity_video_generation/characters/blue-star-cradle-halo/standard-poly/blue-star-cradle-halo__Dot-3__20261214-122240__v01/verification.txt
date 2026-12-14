@@ -1,0 +1,11 @@
+Blender 4.3.2, 32 CPU samples; independent BLEND reopen and GLB import.
+BLEND 480 triangles; dimensions xyz (mm) [83.999999, 49.293223, 49.799494] R42 maximum vertex radial error (mm) 1.569387175770487e-06 minimum outward normal radial dot 0.999999925494194
+BLEND 64 axial clearance rays at radii <=39 mm passed, 6 single-sided materials, one mesh
+GLB 480 triangles; dimensions xyz (mm) [83.999999, 49.293223, 49.799494] R42 maximum vertex radial error (mm) 1.569387175770487e-06 minimum outward normal radial dot 0.9998939633369446
+GLB 64 axial clearance rays at radii <=39 mm passed, 6 single-sided materials, one mesh
+GLB JSON confirms alphaMode=BLEND and doubleSided=false/default for each material; physical sheet has no base or duplicate back faces.
+Read-back preview rendered from imported GLB in Blender; Unity, alpha sorting in target engine and real palm fit untested.
+43df73b78b3e371725bbf36628e0cb6a43b9be20c79ddfb36f9dfef9e83c9790  blue-star-cradle-halo.blend
+8b17e0f6a2f0f3ebcedaccd2d7c05befcb3e99a12a7339fd8278fac2b35f8ec9  blue-star-cradle-halo.glb
+5173cc0d83ba4391876f2a9dee3b2fb5df2dbfd434e7a25640e2157dd9101a4c  glb-open-base.png
+50b88948dae80124f36c5821a96dec8d93282dc3326ea345a5a60e04cbd3be1d  preview.png
