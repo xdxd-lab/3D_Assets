@@ -1,0 +1,25 @@
+{
+  "triangles": 674,
+  "blender": "4.3.2",
+  "dimensions_m": [
+    2.682206392288208,
+    1.7177580446004868,
+    1.310507208108902
+  ],
+  "axes_blender": "+Z up +Y flow",
+  "axes_glb": "+Y up -Z flow",
+  "lip_center_m": [
+    0,
+    0,
+    0
+  ],
+  "lip_clear_width_m": 0.6,
+  "sampled_transverse_width_m": 0.598,
+  "clear_axial_rays": 305,
+  "clear_band_above_lip_m": [
+    0.015,
+    0.1
+  ],
+  "contains_water": false,
+  "unity_test": false
+}
