@@ -1,0 +1,29 @@
+{
+  "triangles": 674,
+  "blender": "4.3.2",
+  "dimensions_m": [
+    1.6177575588226318,
+    1.4777741432189941,
+    2.7699975967407227
+  ],
+  "axis_blender": "+Z up; +Y front",
+  "axis_glb": "+Y up; -Z front",
+  "piece_count_in_glb": 1,
+  "mesh_parts_in_single_piece": 4,
+  "pair_offset_m": [
+    1.05,
+    -1.05
+  ],
+  "second_rotation_deg": 180,
+  "minimum_pair_x_gap_m": 2.1,
+  "through_rays_both_directions": 4182,
+  "sampled_clear_region_x_m": [
+    -1,
+    1
+  ],
+  "sampled_clear_region_z_m": [
+    0.025,
+    2.525
+  ],
+  "engine_test": false
+}
