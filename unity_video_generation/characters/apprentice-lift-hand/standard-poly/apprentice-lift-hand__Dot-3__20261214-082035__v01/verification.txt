@@ -1,0 +1,6 @@
+#221 | Blender 4.3.2 | BLEND reopen and isolated GLB import PASS.
+Both: 1120 triangles <=1200; one connected manifold mesh after 1 µm duplicate weld. Single Porcelain peach | Apprentice material.
+Both: 65.7634 × 72.8781 × 92.7158 mm Blender X/Y/Z; wrist root at (0,0,0).
+Design palm normal (0,0.7660444,0.6427876); measured central 3×3 patch normal approx. (-0.08165,0.73714,0.67079), elevation 42.302°.
+Analytical sphere: 80.000 mm diameter; near-release center (0,15.61731,64.01537) mm. Move 0–30 mm along design normal, 16 positions 2 mm apart. Minimum distance from sphere surface to hand is 1.800 mm at start, 31.764 mm at end. All hand vertices are behind the initial sphere-center plane normal to movement, so their point-to-center distances increase down this direction. Thumb-side triangle subset (X>25 mm and palm-local Z<72 mm) stays >=11.690 mm away at start (rounded).
+GLB contains the hand only; previews 704×704. Actual star/slot, sleeve fit, animation and Unity not tested.
