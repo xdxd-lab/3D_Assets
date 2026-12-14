@@ -1,0 +1,49 @@
+{
+  "triangles": 1000,
+  "overall_mm": [
+    400.0,
+    655.486,
+    688.0
+  ],
+  "deck_dims_mm": [
+    400,
+    600
+  ],
+  "deck_z_mm": 161,
+  "samples": 651,
+  "wheel_positions_mm": [
+    [
+      "Wheel · Front left",
+      -158.0,
+      233.0,
+      57.0
+    ],
+    [
+      "Wheel · Front right",
+      158.0,
+      233.0,
+      57.0
+    ],
+    [
+      "Wheel · Rear left",
+      -158.0,
+      -233.0,
+      57.0
+    ],
+    [
+      "Wheel · Rear right",
+      158.0,
+      -233.0,
+      57.0
+    ]
+  ],
+  "unit": "metres",
+  "pivot": "Ground-plane center beneath deck",
+  "axes": "Blender +Z up, +Y front; GLB +Y up, -Z front",
+  "note": "Geometric four-wheel stationary plane, not physics or load certification",
+  "fixture_cargo_footprint_mm": [
+    320,
+    480
+  ],
+  "game_verified": false
+}
