@@ -1,0 +1,5 @@
+#230 | Blender 4.3.2 | BLEND reopen and isolated GLB import PASS.
+Both: one 700-triangle mesh (limit 800); bounds X/Y/Z 193.99001 × 122.520 × 100.000 mm, 3 material slots; all edges manifold after 1 µm read-back weld.
+The mesh about X=0 and the loci (-57,0,0), (+57,0,0) mm mirror to a maximum positional discrepancy <0.001 mm. Both locate 57 mm from origin and share axes.
+Neutral proxy endpoints (±57,0,-212) mm. Both pivot about +X by 85° to knee endpoints (±57,211.19328,-18.47703) mm, preserving the 114 mm lateral separation. Seat witnesses only; collision of real limbs and garment not tested.
+Two 704×704 PNGs. No proof geometry in GLB; no Unity or rig validation.
