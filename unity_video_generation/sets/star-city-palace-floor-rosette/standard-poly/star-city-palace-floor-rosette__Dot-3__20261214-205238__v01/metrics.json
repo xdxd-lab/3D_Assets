@@ -1,0 +1,17 @@
+{
+  "triangles": 718,
+  "dimensions_m": [
+    1.0,
+    1.0,
+    0.04500000178813934
+  ],
+  "top_area_m2": 0.9999999990843268,
+  "material_area_m2": {
+    "Indigo palace stone": 0.9194894766750933,
+    "Inlaid dawn brass": 0.039746843720699546,
+    "Twilight violet glass inlay": 0.04076367868853388
+  },
+  "perimeter_edges": 40,
+  "grid_samples": 961,
+  "peak_Z_m": 1.4901161193847656e-08
+}
