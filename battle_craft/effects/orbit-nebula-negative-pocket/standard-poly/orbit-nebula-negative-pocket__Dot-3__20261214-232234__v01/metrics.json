@@ -1,0 +1,23 @@
+{
+  "triangles": 320,
+  "dimensions_m": [
+    6.082473993301392,
+    0.45637276768684387,
+    5.592271089553833
+  ],
+  "alpha_mode": "BLEND",
+  "double_sided": true,
+  "samples": [
+    {
+      "angle_deg": 0,
+      "clear_rays": 113,
+      "control_hit": 8
+    },
+    {
+      "angle_deg": 27,
+      "clear_rays": 113,
+      "control_hit": 8
+    }
+  ],
+  "grid_radius_m": 0.6
+}
