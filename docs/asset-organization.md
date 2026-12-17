@@ -10,7 +10,7 @@
 
 | 專案目錄 | 建議分類 |
 | --- | --- |
-| `battle_craft/` | `units/`、`structures/`、`terrain/`、`effects/` |
+| `battle_craft/` | `units/`、`structures/`、`terrain/`、`effects/`、`environment/`、`props/`（後兩者於實際需要時新增，非預建） |
 | `plush_rescue/` | `characters/`、`environments/`、`props/`、`effects/` |
 | `whackamole_polarbear/` | `characters/`、`playfield/`、`props/`、`effects/` |
 | `beast_fighter/` | `characters/`、`arenas/`、`props/`、`effects/` |
