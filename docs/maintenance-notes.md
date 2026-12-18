@@ -65,6 +65,28 @@
 - 既有素材維持原樣，上列命名、檔名、空目錄與紀錄格式的差異只作紀錄。
 - 需要清單或統計時用 `git ls-files` 即時查詢，例如 `git ls-files '*/metadata.md'` 可列出所有套件。本文件數字只代表 `ae8fcfe` 當時的狀態。
 
+## 工具試用
+
+2026-12-18 整理時試用的 Claude Code plugin：
+
+- feature-dev 的 code-explorer：判讀 70 支 `build.py`／`verify.py` 的共通做法、`/tmp` 依賴與驗證紀錄格式，用於整理上方的維護經驗。它不執行指令，計數另以 `git ls-files` 統計。
+- feature-dev 的 code-reviewer：覆核本次文件 diff，指出分類表新增項與「預建」敘述的落差，已在 [3D 素材目錄與命名規則](asset-organization.md) 分類表該行補註。
+- code-simplifier：唯讀檢視 `beast_fighter/characters/panda-ear/` 的 `build.py`。它指出分號串接、單空格縮排與重複的燈光、相機設定可以整理；但改寫可能改變頂點順序、匯出選取狀態與預覽取樣，要重跑 Blender 比對輸出才能確認等價。本次沒有改動任何已入庫腳本；它較適合用在尚未入庫的新腳本。
+- claude-md-management：依其範本與評分項起草 `CLAUDE.md`，只保留文件指標與事實備註。
+- typescript-lsp：repo 沒有 TypeScript／JavaScript 檔案，不適用。
+- feature-dev 的 code-architect 與 `/feature-dev` 流程以新功能開發為對象，本次未使用。
+
+## 已知議題與待辦（未處理）
+
+截至 `ae8fcfe`，下列項目仍未處理，列出供後續參考：
+
+- 目標引擎匯入未驗：驗收紀錄只涵蓋 Blender 與 GLB 回讀，過半紀錄（156 份）註明未在目標引擎驗證或未整合。
+- Beacon 高精度版未交付：`battle_craft/structures/beacon/high-poly/` 只有 `.gitkeep`。
+- 13 套 `build.py`／`verify.py` 寫死 `/tmp/dot3-*` 路徑，無法原樣重跑，清單見「維護經驗」。
+- 命名與檔名差異：23 套早期格式、5 套無版本目錄、40 套檔名與 asset slug 不同、`environment/` 與 `environments/` 單複數不一，見「現況」。
+- 外部連結：256 份 `metadata.md` 共 257 個工作單連結指向 `xdxd-lab/ChatGPT_Dots_Workspace`，能否開啟取決於該 repo 是否維持公開。
+- 沒有素材索引：清單與統計以 `git ls-files` 即時查詢，本文件數字是 `ae8fcfe` 的快照。
+
 ## 結案狀態
 
 - 2026-12-18 完成：修正 [3D 素材目錄與命名規則](asset-organization.md) 的分類表，補上 battle_craft 的 `environment/`、`props/`；新增本文件與 `CLAUDE.md`。
