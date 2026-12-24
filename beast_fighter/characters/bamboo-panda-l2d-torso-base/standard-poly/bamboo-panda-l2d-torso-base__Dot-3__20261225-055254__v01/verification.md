@@ -1,0 +1,6 @@
+# Verification — L2D-120-050 / #350
+PASS Blender 4.3.2 independent source reopen and GLB import; one mesh, 738 vertices, 768 editable faces (704 quads), 1472 tris <=1600, 1 material, zero nonfinite coordinates, degenerate triangles or nonmanifold edges; positive signed volume .030916559 m³. .40×.30×.43 m, Z=.245–.675, pivot (0,0,.46), source/import bounds and pivot agree within 10 µm. No head/limbs/proxies in exported source.
+PASS 100 shoulder/hip insertion proxy rays: 50 shoulder samples Y±18mm,Z .55–.59, min overlap41.4367mm; 50 hip samples abs X .085–.115,Y±20mm, min63.9964mm. None below25mm. Actual limbs not tested.
+PASS unchanged actual #351 head SHA 25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c; 35 vertical ray pairs across 120×80mm footprint, min overlap83.8181mm, zero below25mm. 768² assembly inspected; continuous silhouette with intentional two-part seam. Not an animated rig or actual joint fit.
+PASS 2048² front and 768² ±15° full-frame transparent RGBA, corners alpha=0, nonempty opaque and antialias contours. Alpha-weighted brightness difference min RGB vs nearest opaque pixel max8.589/255, zero >20. See alpha-check.json. 
+Not tested: Cubism import, PSD/ArtMesh/.moc3, arbitrary transforms, full character, game or physical device. No external textures.

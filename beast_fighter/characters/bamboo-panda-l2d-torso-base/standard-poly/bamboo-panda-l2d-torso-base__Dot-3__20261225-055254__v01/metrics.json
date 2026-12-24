@@ -1,0 +1,48 @@
+{
+  "vertices": 738,
+  "faces": 768,
+  "quads": 704,
+  "triangles": 1472,
+  "dimensions_m": [
+    0.4000000059604645,
+    0.30000001192092896,
+    0.4300000071525574
+  ],
+  "pivot_m": [
+    0.0,
+    0.0,
+    0.46000000834465027
+  ],
+  "bounds_z": [
+    0.24500000476837158,
+    0.6749999970197678
+  ],
+  "topology": {
+    "nonmanifold_edges": 0,
+    "zero_area_faces": 0,
+    "signed_volume_m3": 0.030916558863081933
+  },
+  "proxy_overlap": {
+    "shoulder_-1": {
+      "rays": 25,
+      "min_overlap_m": 0.04143671274185182,
+      "below_025": 0
+    },
+    "hip_-1": {
+      "rays": 25,
+      "min_overlap_m": 0.06399642586708071,
+      "below_025": 0
+    },
+    "shoulder_1": {
+      "rays": 25,
+      "min_overlap_m": 0.04143671274185182,
+      "below_025": 0
+    },
+    "hip_1": {
+      "rays": 25,
+      "min_overlap_m": 0.06399642586708071,
+      "below_025": 0
+    }
+  },
+  "material_count": 1
+}
