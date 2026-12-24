@@ -1,0 +1,284 @@
+{
+  "vertices": 130,
+  "triangles": 256,
+  "dimensions_open_m": [
+    0.03700000047683716,
+    0.01614302396774292,
+    0.05199998617172241
+  ],
+  "pivot_m": [
+    0.10999999940395355,
+    0.17294178903102875,
+    0.800000011920929
+  ],
+  "head_surface_anchor_m": [
+    0.11,
+    0.17034178972244263,
+    0.8
+  ],
+  "topology": {
+    "nonmanifold_edges": 0,
+    "zero_area_faces": 0,
+    "signed_volume_m3": 2.1019721045020178e-06
+  },
+  "clearance_checks": [
+    {
+      "phase": 0.0,
+      "weights": [
+        0.0,
+        0
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.000738188624382019,
+      "max_clearance_m": 0.0026001781225204468,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 0.1,
+      "weights": [
+        0.1,
+        0
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.000695452094078064,
+      "max_clearance_m": 0.0026001334190368652,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 0.2,
+      "weights": [
+        0.2,
+        0
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0006601512432098389,
+      "max_clearance_m": 0.002600163221359253,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 0.3,
+      "weights": [
+        0.3,
+        0
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0006873905658721924,
+      "max_clearance_m": 0.0026001185178756714,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 0.4,
+      "weights": [
+        0.4,
+        0
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0006278753280639648,
+      "max_clearance_m": 0.0026001334190368652,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 0.5,
+      "weights": [
+        0.5,
+        0
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.000705718994140625,
+      "max_clearance_m": 0.0026001185178756714,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 0.6,
+      "weights": [
+        0.6,
+        0
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0007260441780090332,
+      "max_clearance_m": 0.002600163221359253,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 0.7,
+      "weights": [
+        0.7,
+        0
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0007984936237335205,
+      "max_clearance_m": 0.002600163221359253,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 0.8,
+      "weights": [
+        0.8,
+        0
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0007755905389785767,
+      "max_clearance_m": 0.0026001185178756714,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 0.9,
+      "weights": [
+        0.9,
+        0
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0009188055992126465,
+      "max_clearance_m": 0.0026001334190368652,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 1.0,
+      "weights": [
+        1.0,
+        0
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0009426921606063843,
+      "max_clearance_m": 0.0026001185178756714,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 1.1,
+      "weights": [
+        0.8999999999999999,
+        0.10000000000000009
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0009310096502304077,
+      "max_clearance_m": 0.002600163221359253,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 1.2,
+      "weights": [
+        0.8,
+        0.19999999999999996
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0009166449308395386,
+      "max_clearance_m": 0.0026001781225204468,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 1.3,
+      "weights": [
+        0.7,
+        0.30000000000000004
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.000896066427230835,
+      "max_clearance_m": 0.002600163221359253,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 1.4,
+      "weights": [
+        0.6000000000000001,
+        0.3999999999999999
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0008756816387176514,
+      "max_clearance_m": 0.0026001334190368652,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 1.5,
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0008550882339477539,
+      "max_clearance_m": 0.0026001334190368652,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 1.6,
+      "weights": [
+        0.3999999999999999,
+        0.6000000000000001
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0008345842361450195,
+      "max_clearance_m": 0.0026001334190368652,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 1.7,
+      "weights": [
+        0.30000000000000004,
+        0.7
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0008140653371810913,
+      "max_clearance_m": 0.0026001334190368652,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 1.8,
+      "weights": [
+        0.19999999999999996,
+        0.8
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0007935017347335815,
+      "max_clearance_m": 0.002600148320198059,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 1.9,
+      "weights": [
+        0.10000000000000009,
+        0.8999999999999999
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.0007731020450592041,
+      "max_clearance_m": 0.002600163221359253,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    },
+    {
+      "phase": 2.0,
+      "weights": [
+        0.0,
+        1.0
+      ],
+      "samples": 1154,
+      "min_clearance_m": 0.000752568244934082,
+      "max_clearance_m": 0.0026001185178756714,
+      "zero_tris": 0,
+      "anchor_delta_m": 0.0
+    }
+  ],
+  "material_count": 1,
+  "shape_keys": [
+    "Basis",
+    "Half",
+    "Closed"
+  ]
+}

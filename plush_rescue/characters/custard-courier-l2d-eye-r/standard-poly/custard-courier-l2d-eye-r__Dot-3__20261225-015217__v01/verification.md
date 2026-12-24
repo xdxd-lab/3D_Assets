@@ -1,0 +1,8 @@
+# Verification — L2D-120-007 / #310
+PASS source BLEND reopen and GLB import independently in Blender 4.3.2; one mesh, 130 vertices/256 triangles (350 budget), one material, two morph targets Half and Closed, Basis=Open. Four sample weights (0,0),(1,0),(0,1),(.5,.5) finite, no zero-area triangles, source/import bounds and pivot agree <10 µm. Closed source topology no nonmanifold edges. Open world W×D×H=.037×.016143×.052 m; D incorporates curvature. No imported head or left eye in source or export.
+
+PASS actual #302 fixed head surface: 21 phased states Open→Half→Closed, 1,154 vertex/triangle samples each (24,234 total); minimum +Y clearance .627875 mm, max 2.600178 mm, center anchor drift 0 m. No sampled degenerate triangle. Not a proof of arbitrary morph combinations.
+
+PASS actual #306 left eye fixed GLB: three matching states, 130 vertex samples each (390 total), maximum mirrored distance 0.000179 mm (floating-point tolerance). Left eye held open while right transitions open, half, closed: all 130 left eye vertex positions identical, zero drift. Four QA composites (both open, right half, right closed, reverse wink) demonstrate independent eyes on actual head. No head/left geometry is duplicated in output; fixed upstream SHAs in metadata and pair-fit.json.
+
+PASS 3×2048² transparent full-frame state PNG, ±15° previews 768², 4 separate full-frame QA images 768². All transparent corners/opaque interiors/antialiased boundaries; no near-white partial-alpha sample with alpha≥8/255. Source Blender geometry and rendered images, actual GLB morph readback. No claim of Cubism import, PSD/.moc3 rig, full character assembly, engine integration or real device testing.
