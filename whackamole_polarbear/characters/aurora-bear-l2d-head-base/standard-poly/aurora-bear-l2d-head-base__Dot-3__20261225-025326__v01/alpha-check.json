@@ -1,0 +1,74 @@
+{
+  "head-front.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      646,
+      236,
+      1402,
+      894
+    ],
+    "alpha0": 3806989,
+    "alpha255": 382457,
+    "partial_alpha": 4858,
+    "median_opaque_rgb": [
+      207.0,
+      208.0,
+      203.0
+    ],
+    "max_alpha_weighted_allchannel_edge_brightening": 8.823529411764707,
+    "brightening_over_20_pixels": 0,
+    "near_white_opaque_fraction": 4.967878741923929e-05,
+    "transparent_corners": true
+  },
+  "head-yaw-minus15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      243,
+      88,
+      525,
+      336
+    ],
+    "alpha0": 535274,
+    "alpha255": 52794,
+    "partial_alpha": 1756,
+    "median_opaque_rgb": [
+      206.0,
+      207.0,
+      202.0
+    ],
+    "max_alpha_weighted_allchannel_edge_brightening": 9.176470588235293,
+    "brightening_over_20_pixels": 0,
+    "near_white_opaque_fraction": 1.8941546387847104e-05,
+    "transparent_corners": true
+  },
+  "head-yaw-plus15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      243,
+      88,
+      525,
+      336
+    ],
+    "alpha0": 535273,
+    "alpha255": 52792,
+    "partial_alpha": 1759,
+    "median_opaque_rgb": [
+      207.0,
+      207.0,
+      202.0
+    ],
+    "max_alpha_weighted_allchannel_edge_brightening": 8.972549019607843,
+    "brightening_over_20_pixels": 0,
+    "near_white_opaque_fraction": 0.0,
+    "transparent_corners": true
+  }
+}

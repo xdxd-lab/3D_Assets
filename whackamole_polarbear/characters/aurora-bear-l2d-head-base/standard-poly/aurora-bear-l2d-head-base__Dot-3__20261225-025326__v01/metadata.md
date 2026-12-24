@@ -1,0 +1,7 @@
+# 極光雪地小熊｜頭部基底（L2D-120-025）
+
+- 工作單 [#327](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/327)。Dot#3 原創設計，2026-12-25 台北時間。圓潤額側及柔和下巴、完整雪白空白頭殼，不含眼、眉、鼻、耳、嘴與身體。以 [whackamole_polarbear/README.md](https://github.com/xdxd-lab/whackamole_polarbear/blob/e278e061631a4e6649858cec4d49be7704d32c92/README.md) 的冰湖世界與極光用色為概念參考，未擷取既有 AVIF、品牌角色、圖包或模型。原創模型與材質公開入庫供 xdxd-lab 協作，不另授第三方重用權。
+- Blender 4.3.2，m、+Z up、+Y front；GLB Y-up。頭 W×D×H=.46×.36×.40 m；頭中心 (0,0,.78)，Z=.58–.98，pivot (0,0,.65)，共610點、640面（576四角、64極點三角），GLB 1,216 tris（≤1,400）、1材質。完整閉合隱藏填色，不把五官烘入。
+- 角色自身左 X<0，正面畫布右；同角色頭部 pivot 畫布 (1024,778.24) px。眼 X±.1012, Z=.80：前表面 Y 左 .16428262、右 .16427314 m（射線採不同三角面對角線，差9.5µm，後續各側須按實際固定頭殼投影）。嘴 (0,.16604155,.70)，鼻參考 (0,.17482042,.73)；耳根 X±.18,Z=.87 前表面約 Y=.08894；耳件規格直徑 .11 m，真正接合另驗。anchors.json 記表面法向與正面畫布像素；其他部件可讀固定版本以避免猜測。
+- 色票 BaseColor sRGB 雪白 #EEECE5（冷灰 #B7CDD8、深藍灰 #384A54 留後件），roughness .86，specular IOR .20。正交相機 (0,3,.5)→(0,0,.5)，ortho 1.25，2048²透明完整畫布，±15° 768²（繞 pivot Z）。Standard、None、exposure0/gamma1、Cycles CPU。白色皮毛保留亮部，專屬三柔光沿與前批頭一致方向，Key(-1.8,2,2.8)88W/3.5m/(1,.99,.96)，Fill(1.5,2,1.25)48W/3m/(.90,.96,1)，Rim(0,-1.7,2.2)58W/2.8m/(.94,.97,1)，均看 (0,0,.75)；world(.2,.2,.2) strength .2。其他極光小熊分件用相同設定，不套杏色犬光強。
+- 建議 Live2D ArtMesh AB_Head_Base、ParamAngleX/ParamAngleY，頭層放軀幹、頸、後耳前面，眼眉鼻嘴頰在頭之上；完整 hidden fill。獨立原檔、GLB、三張透明 PNG。驗證：metrics.json、anchors.json、readback.json、alpha-check.json、verification.md，以及可攜 build.py、verify.py。未與完整角色、未來耳/頸、PSD、Cubism/遊戲實際組裝。
