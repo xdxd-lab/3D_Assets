@@ -1,0 +1,6 @@
+# Verification — L2D-120-055 / #357
+PASS Blender 4.3.2 independent source reopen and GLB import: one eye mesh, 130 verts/256 tris <=350, one material, Basis Open/Half/Closed; four weights (0,0),(1,0),(0,1),(.5,.5) finite, zero degenerate triangles, bounds/pivot <10µm. Closed manifold source; open W×D×H=.039×.01392999×.049 m (D includes curvature). No head/left-eye mesh in export.
+PASS exact #351 head SHA 25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c; 21 phases ×1154 samples=24,234; +Y min2.101272mm/max4.209682mm; zero anchor drift/degenerate tris; future independent patch not checked, arbitrary weights not guaranteed.
+PASS exact #356 left eye SHA a494e48e7cd408acc0f5e73fa714b839746eed3c30e7577b745658520320a4ae. Three states/390 mirrored nearest vertex comparisons, max difference0.046313mm (0.2mm tolerance). Left held open while right open/half/closed: 130 vertices unchanged, zero drift. Four QA images, both open and each unilateral wink visually inspected. No upstream geometry re-exported.
+PASS 3×2048² RGBA, ±15° 768²; transparent corners, opaque and partial-alpha contours, zero near-white partial samples (alpha≥8/255, min RGB>225).
+Not tested: actual independent eye patch fit, full character, Cubism/PSD/ArtMesh/.moc3, game/physical device. No external textures.
