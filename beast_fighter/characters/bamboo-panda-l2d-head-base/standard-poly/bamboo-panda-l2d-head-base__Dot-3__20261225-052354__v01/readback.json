@@ -1,0 +1,57 @@
+{
+  "blend": [
+    {
+      "mesh": "BP_Head_Base",
+      "verts": 610,
+      "tris": 1216,
+      "nonfinite": 0,
+      "zero_triangles": 0,
+      "minimum": [
+        -0.25999999046325684,
+        -0.1850000023841858,
+        0.5699999928474426
+      ],
+      "maximum": [
+        0.25999999046325684,
+        0.1850000023841858,
+        0.9900000095367432
+      ],
+      "materials": [
+        "Bamboo_Warm_Ivory_F2EBDD"
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.6499999761581421
+      ]
+    }
+  ],
+  "glb": [
+    {
+      "mesh": "BP_Head_Base",
+      "verts": 610,
+      "tris": 1216,
+      "nonfinite": 0,
+      "zero_triangles": 0,
+      "minimum": [
+        -0.25999999046325684,
+        -0.1850000023841858,
+        0.5699999928474426
+      ],
+      "maximum": [
+        0.25999999046325684,
+        0.1850000023841858,
+        0.9900000095367432
+      ],
+      "materials": [
+        "Bamboo_Warm_Ivory_F2EBDD"
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.6499999761581421
+      ]
+    }
+  ],
+  "coordinate": "GLB Y-up converted back by Blender importer"
+}
