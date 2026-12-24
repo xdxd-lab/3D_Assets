@@ -1,0 +1,5 @@
+# Verification — L2D-120-054 / #356
+PASS Blender 4.3.2 independent BLEND reopen / GLB import: one eye mesh, 130 verts/256 tris <=350, one material, Basis Open and Half/Closed morph targets. Four weights (0,0),(1,0),(0,1),(.5,.5) finite, no zero-area triangles, source/import bounds and pivot match within 10µm. Closed manifold. Open W×D×H=.039×.01392868×.049 m (D includes curvature); head not embedded.
+PASS actual fixed #351 head SHA 25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c. 21 phases Open→Half→Closed with 1154 samples each, 24,234 total; min +Y clearance 2.105713mm, max4.200220mm, zero anchor drift and degenerate triangles. Pre-reserves eye patch space; future patch not tested, arbitrary weight combinations not guaranteed.
+PASS 2048²×3 full-frame RGBA expressions, 768²×2 ±15° yaw, 3 separate head-eye QA images. Transparent corners, opaque and antialias contours, zero near-white partial samples (alpha≥8/255, min RGB>225). Visually inspected open and closed states. Slight satin highlight; charcoal patch remains independent.
+No Cubism import, PSD/ArtMesh/.moc3, full face/character, engine or physical device. No external textures.
