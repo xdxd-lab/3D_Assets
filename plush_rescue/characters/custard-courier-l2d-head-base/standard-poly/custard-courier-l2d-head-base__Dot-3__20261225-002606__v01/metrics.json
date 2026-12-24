@@ -1,0 +1,46 @@
+{
+  "vertices": 610,
+  "faces": 640,
+  "quads": 576,
+  "triangles": 1216,
+  "dimensions_m": [
+    0.5,
+    0.3799999952316284,
+    0.4300000071525574
+  ],
+  "pivot_m": [
+    0.0,
+    0.0,
+    0.6499999761581421
+  ],
+  "bounds_z": [
+    0.5649999976158142,
+    0.9950000047683716
+  ],
+  "topology": {
+    "nonmanifold_edges": 0,
+    "zero_area_faces": 0,
+    "signed_volume_m3": 0.0431646410536504
+  },
+  "occlusion": [
+    {
+      "yaw_deg": -15,
+      "rays": 77,
+      "miss": 0,
+      "min_front_y_m": 0.13956797122955322
+    },
+    {
+      "yaw_deg": 0,
+      "rays": 77,
+      "miss": 0,
+      "min_front_y_m": 0.14420998096466064
+    },
+    {
+      "yaw_deg": 15,
+      "rays": 77,
+      "miss": 0,
+      "min_front_y_m": 0.13956785202026367
+    }
+  ],
+  "material_count": 1
+}
