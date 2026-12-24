@@ -1,0 +1,5 @@
+# Verification — L2D-120-073 / #375
+PASS Blender 4.3.2 independent source reopen and GLB import: one mesh, 610 vertices, 640 polygon faces (576 quads and 64 pole triangles), 1216 exported tris <=1400, one material. No nonfinite or zero-area triangles; closed manifold, signed volume .0397520801 m³. .48×.37×.43 m, Z .565–.995, pivot (0,0,.65)m, source/import bounds and pivot within 10µm. No proxy or external texture.
+PASS upper-neck proxy X[-.05,.05], Z[.64,.70], front Y=.065m; 77 orthographic +Y rays per yaw -15°,0°,15° (231 total), zero misses, min head front Y=.126748383m → min coverage 61.7484mm. Actual neck/torso not yet tested; anchors sampled from source and recorded.
+PASS 2048² RGBA front, 768² ±15° yaw. Transparent corners, opaque interior, antialiased edges. Alpha-weighted min-channel edge brightening vs nearest opaque max 9.843/255; zero >20. Median front opaque RGB126,151,168. Visual inspected front and -15° yaw, broad forehead/round cheeks, no features baked. This is fringe test, not complete compositing QA.
+Not tested: future ear/eye/trunk/torso fit, actual Cubism / PSD / ArtMesh /.moc3, full character rig, engine or device.

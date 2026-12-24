@@ -1,0 +1,57 @@
+{
+  "blend": [
+    {
+      "mesh": "CE_Head_Base",
+      "verts": 610,
+      "tris": 1216,
+      "nonfinite": 0,
+      "zero_triangles": 0,
+      "minimum": [
+        -0.23999999463558197,
+        -0.1850000023841858,
+        0.5649999976158142
+      ],
+      "maximum": [
+        0.23999999463558197,
+        0.1850000023841858,
+        0.9950000047683716
+      ],
+      "materials": [
+        "Cloud_Mist_Blue_91ACBF"
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.6499999761581421
+      ]
+    }
+  ],
+  "glb": [
+    {
+      "mesh": "CE_Head_Base",
+      "verts": 610,
+      "tris": 1216,
+      "nonfinite": 0,
+      "zero_triangles": 0,
+      "minimum": [
+        -0.23999999463558197,
+        -0.1850000023841858,
+        0.5649999976158142
+      ],
+      "maximum": [
+        0.23999999463558197,
+        0.1850000023841858,
+        0.9950000047683716
+      ],
+      "materials": [
+        "Cloud_Mist_Blue_91ACBF"
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.6499999761581421
+      ]
+    }
+  ],
+  "coordinate": "GLB Y-up converted back by Blender importer"
+}
