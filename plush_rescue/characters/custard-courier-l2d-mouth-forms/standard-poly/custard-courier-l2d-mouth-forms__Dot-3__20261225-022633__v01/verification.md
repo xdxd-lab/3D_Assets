@@ -1,0 +1,8 @@
+# Verification — L2D-120-011 / #311
+PASS Blender 4.3.2 BLEND reopen and GLB import independently: 1 mouth mesh, source 194 vertices, 384 triangles (budget650), two materials, six morph targets Smile/A/I/U/E/O plus Basis=Rest. All six weights default zero, one rest mesh only. All seven explicit states evaluated in source and imported GLB, finite vertices, 0 zero-area triangles, material faces 288 outer/back and 96 inner; bounds/pivot agree within 10µm. Closed source topology 0 nonmanifold edges, positive volume. No head/eyes in source or GLB.
+
+PASS head surface fit to exact #302 fixed head 351054b258881826624b4f7bfb05b120573706dc71ad9220e4aef9899801ecd7. 21 unordered viseme transition pairs tested at 0/.25/.5/.75/1, 105 sampled shapes, 1,730 samples each (181,650); minimum positive +Y clearance 0.742659 mm, maximum 3.800243 mm, anchor drift 0 m, no degenerate triangles per sample. This is sampled validation, not a proof for arbitrary morph weights, continuous transitions, future muzzle or changed head geometry.
+
+PASS 7 separate full canvas 2048² RGBA viseme PNGs; ±15° 768² Smile previews; 7 separate 768² face QA renders using prior original #302/#306/#310 without mesh duplication in deliverable. All 16 PNGs transparent corners/opaque interior/antialias edges; no near-white partial-alpha sample with alpha≥8/255. Individually inspected A, O, Smile on head+eyes for silhouette. Thickness kept shallow; no teeth/tongue cavity or brand features. See readback.json, metrics.json, alpha-check.json.
+
+Not tested: future muzzle attachment, complete articulated character, Live2D Cubism ArtMesh/PSD/.moc3, engine or physical-device performance.
