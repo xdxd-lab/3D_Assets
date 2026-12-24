@@ -1,0 +1,98 @@
+{
+  "torso-front.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      728,
+      744,
+      1320,
+      1435
+    ],
+    "alpha0": 3848462,
+    "alpha255": 341270,
+    "partial_alpha": 4572,
+    "near_white_partial_alpha": 1,
+    "max_alpha_near_white": 2,
+    "near_white_alpha_ge_8": 0,
+    "median_opaque_rgb": [
+      212.0,
+      174.0,
+      107.0
+    ],
+    "transparent_corners": true
+  },
+  "torso-yaw-minus15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      273,
+      278,
+      495,
+      539
+    ],
+    "alpha0": 541076,
+    "alpha255": 47070,
+    "partial_alpha": 1678,
+    "near_white_partial_alpha": 0,
+    "max_alpha_near_white": 0,
+    "near_white_alpha_ge_8": 0,
+    "median_opaque_rgb": [
+      212.0,
+      174.0,
+      107.0
+    ],
+    "transparent_corners": true
+  },
+  "torso-yaw-plus15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      273,
+      278,
+      495,
+      539
+    ],
+    "alpha0": 541076,
+    "alpha255": 47069,
+    "partial_alpha": 1679,
+    "near_white_partial_alpha": 0,
+    "max_alpha_near_white": 0,
+    "near_white_alpha_ge_8": 0,
+    "median_opaque_rgb": [
+      212.0,
+      174.0,
+      106.0
+    ],
+    "transparent_corners": true
+  },
+  "qa-head-body-assembly.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      229,
+      79,
+      539,
+      539
+    ],
+    "alpha0": 484955,
+    "alpha255": 102147,
+    "partial_alpha": 2722,
+    "near_white_partial_alpha": 2,
+    "max_alpha_near_white": 2,
+    "near_white_alpha_ge_8": 0,
+    "median_opaque_rgb": [
+      218.0,
+      179.0,
+      110.0
+    ],
+    "transparent_corners": true
+  }
+}

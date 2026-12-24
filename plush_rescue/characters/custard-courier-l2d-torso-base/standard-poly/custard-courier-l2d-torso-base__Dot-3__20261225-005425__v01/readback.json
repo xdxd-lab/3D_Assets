@@ -1,0 +1,57 @@
+{
+  "blend": [
+    {
+      "mesh": "CC_Torso_Base",
+      "verts": 738,
+      "tris": 1472,
+      "nonfinite": 0,
+      "zero_triangles": 0,
+      "minimum": [
+        -0.18000000715255737,
+        -0.14499999582767487,
+        0.25
+      ],
+      "maximum": [
+        0.18000000715255737,
+        0.14499999582767487,
+        0.6700000166893005
+      ],
+      "materials": [
+        "Custard_Apricot_E5BA70"
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.46000000834465027
+      ]
+    }
+  ],
+  "glb": [
+    {
+      "mesh": "CC_Torso_Base",
+      "verts": 738,
+      "tris": 1472,
+      "nonfinite": 0,
+      "zero_triangles": 0,
+      "minimum": [
+        -0.18000000715255737,
+        -0.14499999582767487,
+        0.25
+      ],
+      "maximum": [
+        0.18000000715255737,
+        0.14499999582767487,
+        0.6700000166893005
+      ],
+      "materials": [
+        "Custard_Apricot_E5BA70"
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.46000000834465027
+      ]
+    }
+  ],
+  "coordinate": "GLB Y-up converted back by Blender importer"
+}
