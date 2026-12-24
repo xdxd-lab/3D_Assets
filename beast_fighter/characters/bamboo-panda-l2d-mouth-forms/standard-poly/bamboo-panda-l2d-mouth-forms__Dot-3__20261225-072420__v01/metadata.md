@@ -1,0 +1,9 @@
+# 竹影小熊貓（原創新分件版）｜口型表情組 v001（L2D-120-059）
+
+- [工作單 #361](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/361)。Dot#3，2026-12-25 台北時間。原創閉合薄層，含閉口、微笑、A、I、U、E、O 七態。參考 [beast_fighter README](https://github.com/xdxd-lab/beast_fighter/blob/f8ece18d9e2deff994c58bfe020303ce2253d3f4/README.md) 專案用途，未複製現有圖包、貼圖、第三方模型。原創模型/材質公開入庫供 xdxd-lab 協作，不另外授予第三方重用權。
+- Blender 4.3.2，m、+Z 上/+Y 前，GLB Y-up；194 頂點、384 tris（上限650），#202427 炭黑外緣與 #181B1E 內層。前面 +Y 3.8mm、背面 1.9mm，隨頭曲面投影。實測頭表面 (0,.173014045,.70)、pivot (0,.176814049,.70) m；畫布 pivot (1024,696.32) px，左上原點。
+- 七態 X/Z 投影 mm：Rest 66×6.121、Smile 86×16.259、A 65.591×50、I 92×14.122、U 32×33、E 80.028×30、O 50×50。深度含曲率，不等於薄層厚度。
+- 單一 mesh，Basis=Rest，六個 shape keys（Smile/A/I/U/E/O）預設全0；建議單態1，或兩態權重合計1，其餘0。建議 ArtMesh BP_Mouth_Forms、ParamMouthOpenY／ParamMouthForm 和自訂 viseme selector；嘴層在頭殼前、鼻與口鼻底座未加入。未來眼圈與鼻需獨立接合。
+- 正交 (0,3,.5)→(0,0,.5)，ortho 1.25，7×2048² RGBA 全畫布不裁切、微笑 ±15° 768² 繞頸 Z 軸，7×768² 頭眼口 QA（不是獨立口型）。三柔光、Standard/None、exposure0/gamma1、Cycles CPU 與前件一致。
+- 固定版本前件：[reference-head.glb](https://github.com/xdxd-lab/3D_Assets/blob/25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c/beast_fighter/characters/bamboo-panda-l2d-head-base/standard-poly/bamboo-panda-l2d-head-base__Dot-3__20261225-052354__v01/bamboo-panda-head.glb)、[reference-left.glb](https://github.com/xdxd-lab/3D_Assets/blob/a494e48e7cd408acc0f5e73fa714b839746eed3c30e7577b745658520320a4ae/beast_fighter/characters/bamboo-panda-l2d-eye-l/standard-poly/bamboo-panda-l2d-eye-l__Dot-3__20261225-062431__v01/bamboo-panda-eye-l.glb)、[reference-right.glb](https://github.com/xdxd-lab/3D_Assets/blob/09bd8db83b21fa8a5c59ee2a07e599ff025ae9b61a6dabe7d4688c026e8ed0dd/beast_fighter/characters/bamboo-panda-l2d-eye-r/standard-poly/bamboo-panda-l2d-eye-r__Dot-3__20261225-065354__v01/bamboo-panda-eye-r.glb)。重建時下載到 build.py 同目錄，以連結名稱命名；左右眼只用於 QA，未嵌入單件口形。
+- 未改動其他素材、遊戲；Cubism PSD/ArtMesh/.moc3、完整角色與手機實測未驗。

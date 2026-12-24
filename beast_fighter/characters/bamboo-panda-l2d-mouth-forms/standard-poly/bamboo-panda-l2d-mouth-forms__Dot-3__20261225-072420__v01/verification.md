@@ -1,0 +1,5 @@
+# Verification — L2D-120-059 / #361
+PASS Blender 4.3.2 source reopen and GLB import, exactly one mesh, 194 source vertices/384 tris (650 budget), two materials (288 outer/back, 96 inner triangles). Six morph targets all default zero; seven explicit states source/import bounds and pivot agree within 10µm. No nonfinite or degenerate triangles; source closed manifold, signed volume 5.8714371e-7 m³.
+PASS actual fixed #351 head, 21 pair paths ×5 weights, 105 sampled blends ×1730 vertices/triangle samples =181,650. +Y clearance 1.015291–3.801152mm, anchor drift zero; no sampled degenerate triangles. Not arbitrary weights or future muzzle.
+PASS 7×2048² full-frame state RGBA PNGs, 2×768² yaw, 7×768² head/eye QA with unchanged #351/#356/#357. All 16 transparent corners, opaque and antialias regions; all nine dark-ink standalone PNGs zero near-white edge pixels (min RGB>225 and 8<=alpha<255). QA Smile/A/O visually inspected. No teeth, tongue, nose, or muzzle.
+Not tested: Cubism import/PSD/ArtMesh/.moc3, future mouth/nose assembly, full character, game or physical phone. No external texture.
