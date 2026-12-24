@@ -1,0 +1,57 @@
+{
+  "blend": [
+    {
+      "mesh": "AB_Torso_Base",
+      "verts": 738,
+      "tris": 1472,
+      "nonfinite": 0,
+      "zero_triangles": 0,
+      "minimum": [
+        -0.1899999976158142,
+        -0.15000000596046448,
+        0.23999999463558197
+      ],
+      "maximum": [
+        0.1899999976158142,
+        0.15000000596046448,
+        0.6800000071525574
+      ],
+      "materials": [
+        "Aurora_Snow_EEECE5"
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.46000000834465027
+      ]
+    }
+  ],
+  "glb": [
+    {
+      "mesh": "AB_Torso_Base",
+      "verts": 738,
+      "tris": 1472,
+      "nonfinite": 0,
+      "zero_triangles": 0,
+      "minimum": [
+        -0.1899999976158142,
+        -0.15000000596046448,
+        0.23999999463558197
+      ],
+      "maximum": [
+        0.1899999976158142,
+        0.15000000596046448,
+        0.6800000071525574
+      ],
+      "materials": [
+        "Aurora_Snow_EEECE5"
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.46000000834465027
+      ]
+    }
+  ],
+  "coordinate": "GLB Y-up converted back by Blender importer"
+}
