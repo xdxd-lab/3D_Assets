@@ -1,0 +1,414 @@
+{
+  "blend": {
+    "dimensions": [
+      0.12576471269130707,
+      0.1406647339463234,
+      0.0820000022649765
+    ],
+    "verts": 326,
+    "tris": 648,
+    "pivot": [
+      0.10000000149011612,
+      0.0,
+      0.05000000074505806
+    ],
+    "mirror_max_m": 0.0,
+    "color_error": 0.0,
+    "ground_min_z": 0.0,
+    "ground_contact_vertices": 19,
+    "pose_checks": [
+      {
+        "angle": -30,
+        "ankle_axial_overlap_m": 0.056239386554807425,
+        "rays": 49,
+        "min_z_m": -0.033793382346630096
+      },
+      {
+        "angle": -28,
+        "ankle_axial_overlap_m": 0.05629228474572301,
+        "rays": 49,
+        "min_z_m": -0.03185923025012016
+      },
+      {
+        "angle": -26,
+        "ankle_axial_overlap_m": 0.05637782486155629,
+        "rays": 49,
+        "min_z_m": -0.02982534095644951
+      },
+      {
+        "angle": -24,
+        "ankle_axial_overlap_m": 0.056495473720133305,
+        "rays": 49,
+        "min_z_m": -0.027694206684827805
+      },
+      {
+        "angle": -22,
+        "ankle_axial_overlap_m": 0.056645201751962304,
+        "rays": 49,
+        "min_z_m": -0.025661731138825417
+      },
+      {
+        "angle": -20,
+        "ankle_axial_overlap_m": 0.05676060332916677,
+        "rays": 49,
+        "min_z_m": -0.023573774844408035
+      },
+      {
+        "angle": -18,
+        "ankle_axial_overlap_m": 0.05674757622182369,
+        "rays": 49,
+        "min_z_m": -0.021396184340119362
+      },
+      {
+        "angle": -16,
+        "ankle_axial_overlap_m": 0.056731714168563485,
+        "rays": 49,
+        "min_z_m": -0.019131628796458244
+      },
+      {
+        "angle": -14,
+        "ankle_axial_overlap_m": 0.056640514405444264,
+        "rays": 49,
+        "min_z_m": -0.016951467841863632
+      },
+      {
+        "angle": -12,
+        "ankle_axial_overlap_m": 0.05658186611253768,
+        "rays": 49,
+        "min_z_m": -0.014752168208360672
+      },
+      {
+        "angle": -10,
+        "ankle_axial_overlap_m": 0.05649129982339218,
+        "rays": 49,
+        "min_z_m": -0.012473971582949162
+      },
+      {
+        "angle": -8,
+        "ankle_axial_overlap_m": 0.05636681686155498,
+        "rays": 49,
+        "min_z_m": -0.010119669139385223
+      },
+      {
+        "angle": -6,
+        "ankle_axial_overlap_m": 0.05628154720761813,
+        "rays": 49,
+        "min_z_m": -0.007692133076488972
+      },
+      {
+        "angle": -4,
+        "ankle_axial_overlap_m": 0.05623323595500551,
+        "rays": 49,
+        "min_z_m": -0.005194293800741434
+      },
+      {
+        "angle": -2,
+        "ankle_axial_overlap_m": 0.05622062727707089,
+        "rays": 49,
+        "min_z_m": -0.002629208378493786
+      },
+      {
+        "angle": 0,
+        "ankle_axial_overlap_m": 0.05624204874038696,
+        "rays": 49,
+        "min_z_m": 0.0
+      },
+      {
+        "angle": 2,
+        "ankle_axial_overlap_m": 0.05622062727707089,
+        "rays": 49,
+        "min_z_m": -0.0008842589450068772
+      },
+      {
+        "angle": 4,
+        "ankle_axial_overlap_m": 0.05623323595500551,
+        "rays": 49,
+        "min_z_m": -0.001706521026790142
+      },
+      {
+        "angle": 6,
+        "ankle_axial_overlap_m": 0.05628154720761813,
+        "rays": 49,
+        "min_z_m": -0.0024657852482050657
+      },
+      {
+        "angle": 8,
+        "ankle_axial_overlap_m": 0.05636681686155498,
+        "rays": 49,
+        "min_z_m": -0.0031611251179128885
+      },
+      {
+        "angle": 10,
+        "ankle_axial_overlap_m": 0.05649129982339218,
+        "rays": 49,
+        "min_z_m": -0.003791701514273882
+      },
+      {
+        "angle": 12,
+        "ankle_axial_overlap_m": 0.05658186611253768,
+        "rays": 49,
+        "min_z_m": -0.004356746096163988
+      },
+      {
+        "angle": 14,
+        "ankle_axial_overlap_m": 0.056640514405444264,
+        "rays": 49,
+        "min_z_m": -0.0048555610701441765
+      },
+      {
+        "angle": 16,
+        "ankle_axial_overlap_m": 0.056731714168563485,
+        "rays": 49,
+        "min_z_m": -0.005287542007863522
+      },
+      {
+        "angle": 18,
+        "ankle_axial_overlap_m": 0.05674757622182369,
+        "rays": 49,
+        "min_z_m": -0.005652156658470631
+      },
+      {
+        "angle": 20,
+        "ankle_axial_overlap_m": 0.05676060332916677,
+        "rays": 49,
+        "min_z_m": -0.006070823408663273
+      },
+      {
+        "angle": 22,
+        "ankle_axial_overlap_m": 0.056645201751962304,
+        "rays": 49,
+        "min_z_m": -0.006491157226264477
+      },
+      {
+        "angle": 24,
+        "ankle_axial_overlap_m": 0.056495473720133305,
+        "rays": 49,
+        "min_z_m": -0.006842663511633873
+      },
+      {
+        "angle": 26,
+        "ankle_axial_overlap_m": 0.05637782486155629,
+        "rays": 49,
+        "min_z_m": -0.007124912925064564
+      },
+      {
+        "angle": 28,
+        "ankle_axial_overlap_m": 0.05629228474572301,
+        "rays": 49,
+        "min_z_m": -0.007337571121752262
+      },
+      {
+        "angle": 30,
+        "ankle_axial_overlap_m": 0.056239386554807425,
+        "rays": 49,
+        "min_z_m": -0.00748036801815033
+      }
+    ]
+  },
+  "glb": {
+    "dimensions": [
+      0.12576471269130707,
+      0.1406647339463234,
+      0.0820000022649765
+    ],
+    "verts": 326,
+    "tris": 648,
+    "pivot": [
+      0.10000000149011612,
+      0.0,
+      0.05000000074505806
+    ],
+    "mirror_max_m": 0.0,
+    "color_error": 0.0,
+    "ground_min_z": 0.0,
+    "ground_contact_vertices": 19,
+    "pose_checks": [
+      {
+        "angle": -30,
+        "ankle_axial_overlap_m": 0.056239386554807425,
+        "rays": 49,
+        "min_z_m": -0.033793382346630096
+      },
+      {
+        "angle": -28,
+        "ankle_axial_overlap_m": 0.05629228474572301,
+        "rays": 49,
+        "min_z_m": -0.03185923770070076
+      },
+      {
+        "angle": -26,
+        "ankle_axial_overlap_m": 0.05637775780633092,
+        "rays": 49,
+        "min_z_m": -0.029825348407030106
+      },
+      {
+        "angle": -24,
+        "ankle_axial_overlap_m": 0.056495473720133305,
+        "rays": 49,
+        "min_z_m": -0.0276942178606987
+      },
+      {
+        "angle": -22,
+        "ankle_axial_overlap_m": 0.056645201751962304,
+        "rays": 49,
+        "min_z_m": -0.025661740452051163
+      },
+      {
+        "angle": -20,
+        "ankle_axial_overlap_m": 0.05676060332916677,
+        "rays": 49,
+        "min_z_m": -0.023573774844408035
+      },
+      {
+        "angle": -18,
+        "ankle_axial_overlap_m": 0.05674757622182369,
+        "rays": 49,
+        "min_z_m": -0.021396184340119362
+      },
+      {
+        "angle": -16,
+        "ankle_axial_overlap_m": 0.056731714168563485,
+        "rays": 49,
+        "min_z_m": -0.019131628796458244
+      },
+      {
+        "angle": -14,
+        "ankle_axial_overlap_m": 0.056640514405444264,
+        "rays": 49,
+        "min_z_m": -0.016951467841863632
+      },
+      {
+        "angle": -12,
+        "ankle_axial_overlap_m": 0.05658186611253768,
+        "rays": 49,
+        "min_z_m": -0.01475217193365097
+      },
+      {
+        "angle": -10,
+        "ankle_axial_overlap_m": 0.05649129982339218,
+        "rays": 49,
+        "min_z_m": -0.01247397530823946
+      },
+      {
+        "angle": -8,
+        "ankle_axial_overlap_m": 0.05636681686155498,
+        "rays": 49,
+        "min_z_m": -0.010119668208062649
+      },
+      {
+        "angle": -6,
+        "ankle_axial_overlap_m": 0.05628154720761813,
+        "rays": 49,
+        "min_z_m": -0.007692133076488972
+      },
+      {
+        "angle": -4,
+        "ankle_axial_overlap_m": 0.05623323595500551,
+        "rays": 49,
+        "min_z_m": -0.005194293800741434
+      },
+      {
+        "angle": -2,
+        "ankle_axial_overlap_m": 0.05622062727707089,
+        "rays": 49,
+        "min_z_m": -0.002629208378493786
+      },
+      {
+        "angle": 0,
+        "ankle_axial_overlap_m": 0.05624204874038696,
+        "rays": 49,
+        "min_z_m": 0.0
+      },
+      {
+        "angle": 2,
+        "ankle_axial_overlap_m": 0.05622062727707089,
+        "rays": 49,
+        "min_z_m": -0.0008842589450068772
+      },
+      {
+        "angle": 4,
+        "ankle_axial_overlap_m": 0.05623323595500551,
+        "rays": 49,
+        "min_z_m": -0.001706521026790142
+      },
+      {
+        "angle": 6,
+        "ankle_axial_overlap_m": 0.05628154720761813,
+        "rays": 49,
+        "min_z_m": -0.0024657852482050657
+      },
+      {
+        "angle": 8,
+        "ankle_axial_overlap_m": 0.05636681686155498,
+        "rays": 49,
+        "min_z_m": -0.0031611246522516012
+      },
+      {
+        "angle": 10,
+        "ankle_axial_overlap_m": 0.05649129982339218,
+        "rays": 49,
+        "min_z_m": -0.0037917052395641804
+      },
+      {
+        "angle": 12,
+        "ankle_axial_overlap_m": 0.05658186611253768,
+        "rays": 49,
+        "min_z_m": -0.00435674749314785
+      },
+      {
+        "angle": 14,
+        "ankle_axial_overlap_m": 0.056640514405444264,
+        "rays": 49,
+        "min_z_m": -0.0048555610701441765
+      },
+      {
+        "angle": 16,
+        "ankle_axial_overlap_m": 0.056731714168563485,
+        "rays": 49,
+        "min_z_m": -0.005287542007863522
+      },
+      {
+        "angle": 18,
+        "ankle_axial_overlap_m": 0.05674757622182369,
+        "rays": 49,
+        "min_z_m": -0.005652156658470631
+      },
+      {
+        "angle": 20,
+        "ankle_axial_overlap_m": 0.05676060332916677,
+        "rays": 49,
+        "min_z_m": -0.006070823408663273
+      },
+      {
+        "angle": 22,
+        "ankle_axial_overlap_m": 0.056645201751962304,
+        "rays": 49,
+        "min_z_m": -0.006491160951554775
+      },
+      {
+        "angle": 24,
+        "ankle_axial_overlap_m": 0.056495473720133305,
+        "rays": 49,
+        "min_z_m": -0.0068426672369241714
+      },
+      {
+        "angle": 26,
+        "ankle_axial_overlap_m": 0.05637775780633092,
+        "rays": 49,
+        "min_z_m": -0.007124913856387138
+      },
+      {
+        "angle": 28,
+        "ankle_axial_overlap_m": 0.05629228474572301,
+        "rays": 49,
+        "min_z_m": -0.007337571121752262
+      },
+      {
+        "angle": 30,
+        "ankle_axial_overlap_m": 0.056239386554807425,
+        "rays": 49,
+        "min_z_m": -0.00748036801815033
+      }
+    ]
+  }
+}

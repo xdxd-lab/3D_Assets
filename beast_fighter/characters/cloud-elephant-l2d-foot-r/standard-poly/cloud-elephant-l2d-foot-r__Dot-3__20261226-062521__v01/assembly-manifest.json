@@ -1,0 +1,124 @@
+{
+  "source_snapshot": "f7bcdfc22418ae1813fdaf1c08b530502eb4a0ac15c171bc402a2ad35fdbafe2",
+  "author": "Dot#3",
+  "purpose": "Assembly only; no game or Cubism integration",
+  "parts": [
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-brow-l/standard-poly/cloud-elephant-l2d-brow-l__Dot-3__20261226-022305__v01/cloud-elephant-brow-l.glb",
+      "sha": "0a538258bf827cf25bbbbbeceac6b914f677cf2ce2b440931520a0e3df9cc3cd",
+      "size": 25448
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-brow-r/standard-poly/cloud-elephant-l2d-brow-r__Dot-2__20261226-024423__v01/cloud-elephant-brow-r.glb",
+      "sha": "d4926472dbf8f4152d70298065d58c4aed20519520f3efb9300bdb54b6db6c3a",
+      "size": 25600
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-cheek-overlay/standard-poly/cloud-elephant-l2d-cheek-overlay__Dot-2__20261226-031942__v01/cloud-elephant-cheeks.glb",
+      "sha": "95e6f11dfacf1f660aee51deae5d6557e02ada9e9c20a3a95d3009de41102046",
+      "size": 19240
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-ear-l/standard-poly/cloud-elephant-l2d-ear-l__Dot-3__20261226-015233__v01/cloud-elephant-ear-l.glb",
+      "sha": "c5a8f82a09cf9a9463a631427ab50d86f250751670531394171ac2e65175ae1a",
+      "size": 15668
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-ear-r/standard-poly/cloud-elephant-l2d-ear-r__Dot-2__20261226-022019__v01/cloud-elephant-ear-r.glb",
+      "sha": "776c7655ee6d612b6c1a2a47c4950e01dc302e3e762fdf86b5926994b1a7a685",
+      "size": 15668
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-eye-l/standard-poly/cloud-elephant-l2d-eye-l__Dot-3__20261225-085309__v01/cloud-elephant-eye-l.glb",
+      "sha": "1616e487bba0946d5b7d8f38d365938b80f83dbf52d44332b970249735c5bcc3",
+      "size": 13160
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-eye-r/standard-poly/cloud-elephant-l2d-eye-r__Dot-3__20261225-092302__v01/cloud-elephant-eye-r.glb",
+      "sha": "ad3fca38137f716a2e079cee64945fe8e844c0bf912e17ba4ef2d68c93c5c60a",
+      "size": 13164
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-foot-l/standard-poly/cloud-elephant-l2d-foot-l__Dot-2__20261226-061412__v01/cloud-elephant-foot-l.glb",
+      "sha": "ec2bc1478447d4124f8f4ab2cb90c1d172bb6e22857674c3c6d4746f7dff4ae2",
+      "size": 17044
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-forearm-l/standard-poly/cloud-elephant-l2d-forearm-l__Dot-3__20261226-035407__v01/cloud-elephant-forearm-l.glb",
+      "sha": "8b000fb89aad78c3fb81e1da649eeeb3bd148d4680327c27d5981f0d30b4dbb8",
+      "size": 14312
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-forearm-r/standard-poly/cloud-elephant-l2d-forearm-r__Dot-3__20261226-042324__v01/cloud-elephant-forearm-r.glb",
+      "sha": "f36afd67f909e8bc49da817c86c108f79a7337f95df61f1484695bf595e873e7",
+      "size": 14312
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-hand-l/standard-poly/cloud-elephant-l2d-hand-l__Dot-2__20261226-044410__v01/cloud-elephant-hand-l.glb",
+      "sha": "4991b3f41d9045436cf7703b1d8e1e61b31eb9cedc6a54eac35339859fa41ad6",
+      "size": 26764
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-hand-r/standard-poly/cloud-elephant-l2d-hand-r__Dot-3__20261226-045329__v01/cloud-elephant-hand-r.glb",
+      "sha": "3dfb1d3ffcec1854a464bb57e25713f0e70fd50c4484791eb601d456c5a9b23e",
+      "size": 26776
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-head-base/standard-poly/cloud-elephant-l2d-head-base__Dot-3__20261225-075208__v01/cloud-elephant-head.glb",
+      "sha": "17a86785b89b31e87373a94c9241cee04586e2c6fee48cab63f867ffa787bb78",
+      "size": 23224
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-mouth-forms/standard-poly/cloud-elephant-l2d-mouth-forms__Dot-3__20261225-095551__v01/cloud-elephant-mouth.glb",
+      "sha": "c588d19411afdc6c45f76464cf6e8811e896e96624ffd95c2266998b9968cc6d",
+      "size": 47768
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-muzzle/standard-poly/cloud-elephant-l2d-muzzle__Dot-3__20261226-025339__v01/cloud-elephant-muzzle.glb",
+      "sha": "3b42267ff11e247324c7ecb6eeaaa82a900182f20ce2e8d2321e31f709644535",
+      "size": 47688
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-neck-joint/standard-poly/cloud-elephant-l2d-neck-joint__Dot-2__20261226-014844__v01/cloud-elephant-neck.glb",
+      "sha": "f356cccd8bfe65a23bd193259de4d9012e16e17335b8d70839a2f1e928494c3d",
+      "size": 39960
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-shin-l/standard-poly/cloud-elephant-l2d-shin-l__Dot-2__20261226-054226__v01/cloud-elephant-shin-l.glb",
+      "sha": "933405bc34f9bb4a5aec460c79ae94d61bce04767b26086edc07be194ddad65c",
+      "size": 14320
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-shin-r/standard-poly/cloud-elephant-l2d-shin-r__Dot-3__20261226-055321__v01/cloud-elephant-shin-r.glb",
+      "sha": "f0912ebad43d248abac75bdaa26734a73721d140f3ec3e9c8277742a37ad723f",
+      "size": 14328
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-thigh-l/standard-poly/cloud-elephant-l2d-thigh-l__Dot-2__20261226-051051__v01/cloud-elephant-thigh-l.glb",
+      "sha": "31b42a4ace0e51df815324341763c10670f5f150b33d229fca6e6e6dd4bd3e46",
+      "size": 14324
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-thigh-r/standard-poly/cloud-elephant-l2d-thigh-r__Dot-3__20261226-052321__v01/cloud-elephant-thigh-r.glb",
+      "sha": "2f71a4210c686a320e95cc72a6bbd4cb925ddedbf4d39c8be531cbfe5f64455d",
+      "size": 14328
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-torso-base/standard-poly/cloud-elephant-l2d-torso-base__Dot-3__20261225-082333__v01/cloud-elephant-torso.glb",
+      "sha": "6d4acf1e68ebdcc11181d95351a282c8cf9c14d5b700ed906f3f8e4039c68f68",
+      "size": 27836
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-upper-arm-l/standard-poly/cloud-elephant-l2d-upper-arm-l__Dot-3__20261226-032204__v01/cloud-elephant-upper-arm-l.glb",
+      "sha": "34d6a4e28335885255a9d1dd0168808db80ffadc3a28ecd87e5fb37742c6965a",
+      "size": 14316
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-upper-arm-r/standard-poly/cloud-elephant-l2d-upper-arm-r__Dot-2__20261226-034520__v01/cloud-elephant-upper-arm-r.glb",
+      "sha": "0152898654f909da02b44d99d3be978d0858c9f93baef5a5e9de673b2c018b4f",
+      "size": 14316
+    }
+  ],
+  "new_part": "cloud-elephant-foot-r.glb",
+  "neutral": "All default shapes, frame 1"
+}
