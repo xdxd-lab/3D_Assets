@@ -1,0 +1,47 @@
+import bpy,math,os,json
+from mathutils import Vector,Matrix
+from mathutils.bvhtree import BVHTree
+from collections import Counter
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+def imp(f):
+ bpy.ops.import_scene.gltf(filepath=os.path.abspath(f));return [o for o in bpy.context.selected_objects if o.type=='MESH']
+def mesh(o):
+ e=o.evaluated_get(bpy.context.evaluated_depsgraph_get());m=e.to_mesh();m.calc_loop_triangles();vs=[e.matrix_world@v.co for v in m.vertices];ts=[tuple(t.vertices) for t in m.loop_triangles];e.to_mesh_clear();assert all(math.isfinite(a) for v in vs for a in v);assert all((vs[b]-vs[a]).cross(vs[c]-vs[a]).length>1e-12 for a,b,c in ts);return vs,ts
+def tree(o):
+ v,t=mesh(o);return BVHTree.FromPolygons(v,t,all_triangles=True)
+def interval(B,p,d):
+ a,*_=B.ray_cast(p+d,-d);b,*_=B.ray_cast(p-d,d)
+ if a is None or b is None:return None
+ return (b-p).dot(d),(a-p).dot(d)
+def overlap(A,B,p,d,u,v,rad=.008):
+ out=[]
+ for i in range(-4,5):
+  for j in range(-4,5):
+   if i*i+j*j>16:continue
+   q=p+u*i*rad/4+v*j*rad/4;a=interval(A,q,d);b=interval(B,q,d)
+   assert a and b,(p,i,j)
+   out.append(min(a[1],b[1])-max(a[0],b[0]))
+ return min(out),len(out)
+p=Vector((-.10,0,.16));el=Vector((-.10,0,.05));D=(el-p).normalized();L=(el-p).length;U=Vector((-D.z,0,D.x));V=Vector((0,1,0))
+R={}
+for kind in ('blend','glb'):
+ bpy.ops.wm.read_factory_settings(use_empty=True)
+ if kind=='blend':
+  bpy.ops.wm.open_mainfile(filepath=os.path.abspath('delivery/aurora-bear-shin-l.blend'));bpy.context.scene.frame_set(1);obs=[o for o in bpy.context.scene.objects if o.type=='MESH']
+ else:obs=imp('delivery/aurora-bear-shin-l.glb')
+ assert len(obs)==1;o=obs[0];assert (o.location-p).length<1e-6 and len(o.data.materials)==1
+ v,t=mesh(o);assert len(t)==720
+ def key(p):return tuple(round(x,6) for x in p)
+ edges=Counter(tuple(sorted((key(v[a]),key(v[b])))) for f in t for a,b in zip(f,f[1:]+f[:1]));assert all(n==2 for n in edges.values())
+ body=imp('reference-thigh-l.glb')[0];B=tree(body)
+ bpy.ops.mesh.primitive_uv_sphere_add(segments=24,ring_count=16);proxy=bpy.context.object;proxy.scale=(.047,.055,.035)
+ o.animation_data_clear();rows=[]
+ for deg in range(-30,31,2):
+  rot=Matrix.Rotation(math.radians(deg),3,'Y');o.matrix_world=Matrix.Translation(p)@rot.to_4x4();ek=p+rot@(D*L);proxy.location=p+rot@(D*(L+.015));proxy.rotation_euler=(rot@D.to_track_quat('Z','Y').to_matrix()).to_euler();bpy.context.view_layer.update();T=tree(o)
+  hip,n=overlap(T,B,p,Vector((0,0,1)),Vector((1,0,0)),Vector((0,1,0)))
+  knee,n2=overlap(T,tree(proxy),ek,rot@D,rot@U,rot@V)
+  rows.append(dict(angle=deg,knee_overlap_m=hip,ankle_proxy_overlap_m=knee,rays=[n,n2],knee=list(ek)))
+  assert hip>.025 and knee>.025,(deg,hip,knee)
+ R[kind]={'dimensions':[max(q[i] for q in v)-min(q[i] for q in v) for i in range(3)],'verts':len(v),'tris':len(t),'pivot':list(p),'pose_checks':rows}
+json.dump(R,open('delivery/readback.json','w'),indent=2);print('VERIFY_OK',[(k,v['dimensions'],min(t['knee_overlap_m'] for t in v['pose_checks']),min(t['ankle_proxy_overlap_m'] for t in v['pose_checks'])) for k,v in R.items()])
+

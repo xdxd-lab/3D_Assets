@@ -1,0 +1,218 @@
+[
+  {
+    "axis": "X",
+    "hip_deg": -30,
+    "knee_deg": -30,
+    "overlap_vertices": 84,
+    "anchor_error_m": 1.666000468656264e-08,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      -0.15526282787322998,
+      0.12107700109481812
+    ]
+  },
+  {
+    "axis": "X",
+    "hip_deg": -30,
+    "knee_deg": 0,
+    "overlap_vertices": 73,
+    "anchor_error_m": 0.0,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      -0.11500002443790436,
+      0.0808141827583313
+    ]
+  },
+  {
+    "axis": "X",
+    "hip_deg": -30,
+    "knee_deg": 30,
+    "overlap_vertices": 84,
+    "anchor_error_m": 3.725290298461914e-09,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      -0.06000000610947609,
+      0.06607696413993835
+    ]
+  },
+  {
+    "axis": "X",
+    "hip_deg": 0,
+    "knee_deg": -30,
+    "overlap_vertices": 84,
+    "anchor_error_m": 0.0,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      -0.05500001460313797,
+      0.0647372156381607
+    ]
+  },
+  {
+    "axis": "X",
+    "hip_deg": 0,
+    "knee_deg": 0,
+    "overlap_vertices": 73,
+    "anchor_error_m": 0.0,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      0.0,
+      0.05000000074505806
+    ]
+  },
+  {
+    "axis": "X",
+    "hip_deg": 0,
+    "knee_deg": 30,
+    "overlap_vertices": 84,
+    "anchor_error_m": 0.0,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      0.05500001460313797,
+      0.0647372156381607
+    ]
+  },
+  {
+    "axis": "X",
+    "hip_deg": 30,
+    "knee_deg": -30,
+    "overlap_vertices": 84,
+    "anchor_error_m": 3.725290298461914e-09,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      0.06000000610947609,
+      0.06607696413993835
+    ]
+  },
+  {
+    "axis": "X",
+    "hip_deg": 30,
+    "knee_deg": 0,
+    "overlap_vertices": 73,
+    "anchor_error_m": 0.0,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      0.11500002443790436,
+      0.0808141827583313
+    ]
+  },
+  {
+    "axis": "X",
+    "hip_deg": 30,
+    "knee_deg": 30,
+    "overlap_vertices": 84,
+    "anchor_error_m": 1.666000468656264e-08,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      0.15526282787322998,
+      0.12107700109481812
+    ]
+  },
+  {
+    "axis": "Y",
+    "hip_deg": -30,
+    "knee_deg": -30,
+    "overlap_vertices": 84,
+    "anchor_error_m": 1.5359765386647212e-08,
+    "ankle_world_m": [
+      0.055262815207242966,
+      0.0,
+      0.12107700109481812
+    ]
+  },
+  {
+    "axis": "Y",
+    "hip_deg": -30,
+    "knee_deg": 0,
+    "overlap_vertices": 73,
+    "anchor_error_m": 0.0,
+    "ankle_world_m": [
+      0.015000022947788239,
+      0.0,
+      0.0808141827583313
+    ]
+  },
+  {
+    "axis": "Y",
+    "hip_deg": -30,
+    "knee_deg": 30,
+    "overlap_vertices": 84,
+    "anchor_error_m": 3.725290298461914e-09,
+    "ankle_world_m": [
+      -0.03999999538064003,
+      0.0,
+      0.06607696413993835
+    ]
+  },
+  {
+    "axis": "Y",
+    "hip_deg": 0,
+    "knee_deg": -30,
+    "overlap_vertices": 84,
+    "anchor_error_m": 0.0,
+    "ankle_world_m": [
+      -0.04499998688697815,
+      0.0,
+      0.0647372156381607
+    ]
+  },
+  {
+    "axis": "Y",
+    "hip_deg": 0,
+    "knee_deg": 0,
+    "overlap_vertices": 73,
+    "anchor_error_m": 0.0,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      0.0,
+      0.05000000074505806
+    ]
+  },
+  {
+    "axis": "Y",
+    "hip_deg": 0,
+    "knee_deg": 30,
+    "overlap_vertices": 84,
+    "anchor_error_m": 0.0,
+    "ankle_world_m": [
+      -0.1550000160932541,
+      0.0,
+      0.0647372156381607
+    ]
+  },
+  {
+    "axis": "Y",
+    "hip_deg": 30,
+    "knee_deg": -30,
+    "overlap_vertices": 84,
+    "anchor_error_m": 1.4901161193847656e-08,
+    "ankle_world_m": [
+      -0.1600000262260437,
+      0.0,
+      0.06607696413993835
+    ]
+  },
+  {
+    "axis": "Y",
+    "hip_deg": 30,
+    "knee_deg": 0,
+    "overlap_vertices": 73,
+    "anchor_error_m": 0.0,
+    "ankle_world_m": [
+      -0.21500003337860107,
+      0.0,
+      0.0808141827583313
+    ]
+  },
+  {
+    "axis": "Y",
+    "hip_deg": 30,
+    "knee_deg": 30,
+    "overlap_vertices": 84,
+    "anchor_error_m": 1.4901161193847656e-08,
+    "ankle_world_m": [
+      -0.2552628219127655,
+      0.0,
+      0.12107700109481812
+    ]
+  }
+]
