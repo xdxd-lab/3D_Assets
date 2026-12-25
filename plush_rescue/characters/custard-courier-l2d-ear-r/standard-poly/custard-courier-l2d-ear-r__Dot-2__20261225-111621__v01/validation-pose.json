@@ -1,0 +1,17 @@
+{
+  "mirror_max_error_m": 0.0,
+  "overlap": {
+    "1": {
+      "left": 110,
+      "right": 110
+    },
+    "10": {
+      "left": 100,
+      "right": 100
+    },
+    "20": {
+      "left": 95,
+      "right": 95
+    }
+  }
+}

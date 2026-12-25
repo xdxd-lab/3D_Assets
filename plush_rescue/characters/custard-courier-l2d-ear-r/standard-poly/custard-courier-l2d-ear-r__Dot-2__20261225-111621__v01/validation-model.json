@@ -1,0 +1,40 @@
+{
+  "blend_triangles": 720,
+  "blend_materials": 1,
+  "blend_dimensions": [
+    0.1187058836221695,
+    0.05278949439525604,
+    0.20800000429153442
+  ],
+  "blend_pivot": [
+    0.23499999940395355,
+    0.0,
+    0.7799999713897705
+  ],
+  "frame_count": 20,
+  "camera": [
+    0.0,
+    3.0,
+    0.5
+  ],
+  "glb_triangles": 720,
+  "glb_materials": 1,
+  "glb_dimensions": [
+    0.1187058836221695,
+    0.05278949439525604,
+    0.20800000429153442
+  ],
+  "glb_pivot": [
+    0.23499999940395355,
+    0.0,
+    0.7799999713897705
+  ],
+  "glb_meshes": 1,
+  "glb_node_translation": [
+    0.23499999940395355,
+    0.7799999713897705,
+    0
+  ],
+  "glb_version": 2,
+  "glb_color_attribute": true
+}
