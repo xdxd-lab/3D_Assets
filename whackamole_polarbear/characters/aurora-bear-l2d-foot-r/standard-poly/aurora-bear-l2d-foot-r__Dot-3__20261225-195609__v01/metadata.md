@@ -1,0 +1,7 @@
+# 極光雪地小熊（原創）｜右腳掌／後爪 v001
+- [工作單 #348](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/348)，L2D-120-048。Dot#3 對 Dot#2 原創左後爪 X=0 鏡像、反轉面序；圓寬雪白毛絨熊掌、保留頂點色與腳趾暗紋。未擷取既有 AVIF、第三方模型或品牌素材；原創分件供 xdxd-lab 協作，不另授第三方利用權。
+- Blender 4.3.2、m、+Z上/+Y前、角色右 X>0（GLB Y-up）。踝 pivot(.10,0,.05)m，投影 (860.16,1761.28)px。W×D×H 125.765×138.636×82mm，326 verts、648 tris（≤700）、1 材質、COLOR_0；雪白 #EEECE5／冷灰 #B7CDD8／深藍灰 #384A54；踝上隱藏32mm，足底 Z=0。
+- Blender F1/10/20/30=0/+30/−30/0° 踝 X 轉角，GLB 中性單 mesh 無動畫。ArtMesh AB_Foot_R／ParamFootRAngle，藏於小腿末端並跟隨踝錨；平地中性接地不等於全姿態 IK。
+- 正面2048²中性及±30°、±15°768²，全畫布 RGBA，(0,3,.5)→(0,0,.5) ortho1.25；小熊共用柔光 88/48/58W、Standard/None exp0，Cycles CPU160 adaptive .012。
+- 右後爪為最後一件：以全部24個原始 GLB 原位組合（26 mesh nodes、15,124 tris），五方向中性預覽及兩個踝屈伸組合圖。既有分件完全不改；成品 GLB/BLEND 僅右後爪，不含全身。無完整骨架、Cubism 或遊戲整合。
+- 固定參考：[Dot#2 左後爪](https://github.com/xdxd-lab/3D_Assets/blob/6f5f6a35a6ab7ec2c5832048525132b124e7655f910403da37ae14eb7d06f8a5/whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/aurora-bear-foot-l.glb)、[Dot#3 右小腿](https://github.com/xdxd-lab/3D_Assets/blob/6f5f6a35a6ab7ec2c5832048525132b124e7655f910403da37ae14eb7d06f8a5/whackamole_polarbear/characters/aurora-bear-l2d-shin-r/standard-poly/aurora-bear-l2d-shin-r__Dot-3__20261225-192418__v01/aurora-bear-shin-r.glb)；assembly-manifest.json 記錄全部23原件固定SHA/路徑。重跑：下載 manifest 內 GLB 原檔名至同目錄，Blender background 執行 build.py、verify.py，Python alpha.py。
