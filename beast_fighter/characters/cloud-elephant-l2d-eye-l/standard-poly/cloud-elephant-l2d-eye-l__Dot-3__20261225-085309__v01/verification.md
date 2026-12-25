@@ -1,0 +1,5 @@
+# Verification — L2D-120-078 / #379
+PASS Blender 4.3.2 source reopen / GLB import; one eye mesh, 130 verts/256 tris <=350, one material, Basis Open and Half/Closed morph targets both default zero. Four state weights (0,0),(1,0),(0,1),(.5,.5) finite, no zero-area triangles, source/import bounds and pivot agree within 10µm. Closed manifold, positive signed volume 1.8594368e-6 m³. Open W×D×H=.037×.0147199×.046m; head not embedded.
+PASS actual fixed #375 head SHA e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f. 21 phases Open→Half→Closed ×1154 samples=24,234, min +Y clearance1.433611mm, max3.415436mm, zero anchor drift and degenerate triangles. Arbitrary weight combinations not tested.
+PASS 3×2048² RGBA and 2×768² yaw, full-frame, all transparent corners and opaque/antialias contours, zero near-white partial samples (alpha8..254,min RGB>225). 3 QA composites; open and closed visual inspections show clean dark gray oval/arc.
+Not tested: actual Cubism/PSD/ArtMesh/.moc3, future other facial layers, full character, game or physical device. No external textures.
