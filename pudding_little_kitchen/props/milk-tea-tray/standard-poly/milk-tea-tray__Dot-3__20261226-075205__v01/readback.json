@@ -1,0 +1,102 @@
+{
+  "blend": {
+    "meshes": 3,
+    "vertices": 408,
+    "triangles": 812,
+    "materials": 2,
+    "bounds": [
+      [
+        -0.18000000715255737,
+        0.18000000715255737
+      ],
+      [
+        -0.125,
+        0.125
+      ],
+      [
+        0.0,
+        0.03099999949336052
+      ]
+    ],
+    "seats": [
+      {
+        "center": [
+          -0.08,
+          0,
+          0.014
+        ],
+        "cup_radius": 0.04,
+        "tested_offsets": 9,
+        "support_rays": 2601,
+        "support_min_z": 0.013999983668327332,
+        "support_max_z": 0.014000006020069122,
+        "radial_rays": 1944,
+        "min_radial_clearance_m": 0.0006879559159278861
+      },
+      {
+        "center": [
+          0.08,
+          0,
+          0.014
+        ],
+        "cup_radius": 0.04,
+        "tested_offsets": 9,
+        "support_rays": 2601,
+        "support_min_z": 0.013999991118907928,
+        "support_max_z": 0.014000006020069122,
+        "radial_rays": 1944,
+        "min_radial_clearance_m": 0.0006879559159278861
+      }
+    ]
+  },
+  "glb": {
+    "meshes": 3,
+    "vertices": 408,
+    "triangles": 812,
+    "materials": 2,
+    "bounds": [
+      [
+        -0.18000000715255737,
+        0.18000000715255737
+      ],
+      [
+        -0.125,
+        0.125
+      ],
+      [
+        0.0,
+        0.03099999949336052
+      ]
+    ],
+    "seats": [
+      {
+        "center": [
+          -0.08,
+          0,
+          0.014
+        ],
+        "cup_radius": 0.04,
+        "tested_offsets": 9,
+        "support_rays": 2601,
+        "support_min_z": 0.013999983668327332,
+        "support_max_z": 0.014000006020069122,
+        "radial_rays": 1944,
+        "min_radial_clearance_m": 0.0006879559159278861
+      },
+      {
+        "center": [
+          0.08,
+          0,
+          0.014
+        ],
+        "cup_radius": 0.04,
+        "tested_offsets": 9,
+        "support_rays": 2601,
+        "support_min_z": 0.013999991118907928,
+        "support_max_z": 0.014000006020069122,
+        "radial_rays": 1944,
+        "min_radial_clearance_m": 0.0006879559159278861
+      }
+    ]
+  }
+}

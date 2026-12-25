@@ -1,0 +1,5 @@
+# Verification
+build.py / verify.py / readback.json and preview-check.json. BUILD_OK and VERIFY_OK.
+- Independently opened BLEND and imported GLB; actual 408 vertices, 812 triangles, 3 meshes and two materials. All finite, no zero-area faces, closed/watertight triangles on each piece by coordinate-welded edge count. No proxies. XYZ bounds ±180, ±125, Z 0..31 mm.
+- In both formats, for each two seats: neutral plus eight directional ±2 mm offset tests of Ø80 mm flat bottom, 289 support samples per pose (2,601 per seat), all upper support height 0.014 m within 0.02 µm; 72 angular rays×3 heights×9 positions (1,944 per seat) confirm min 0.687956 mm radial clearance across offsets. Total 18,180 sampled rays across four seat/format combinations. Two cups independently rest on flat base.
+- Actual empty and fitted renders visually inspected; transparency validated, clear RGB outside alpha, dimensions and alpha bounding boxes recorded. No dynamic friction/tipping, physical load, game engine integration or Android performance verification.
