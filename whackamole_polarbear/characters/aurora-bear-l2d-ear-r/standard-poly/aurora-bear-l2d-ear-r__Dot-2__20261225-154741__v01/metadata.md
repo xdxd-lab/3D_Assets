@@ -1,0 +1,8 @@
+# 極光雪地小熊（原創）｜右耳可動層 v001
+
+- [工作單 #331](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/331)（L2D-120-029）。Dot#2 依同系列原創左耳 #329 鏡像重建，圓耳雪白軟緣及冰灰藍凹內耳；參考[專案 README](https://github.com/xdxd-lab/whackamole_polarbear/blob/e278e061631a4e6649858cec4d49be7704d32c92/README.md) 的冰湖語彙，未擷取 AVIF、第三方模型或品牌。原創素材公開入庫予 xdxd-lab 協作，不另授第三方重用權。
+- Blender 4.3.2，m、+Z上/+Y前，角色右 X>0；GLB Y-up。704 tris（≤900）、354 原始頂點、2 材質，110×59×110mm；圓心(.205,0,.908)、根 pivot(.18,0,.87)。原左耳位置作 X 鏡像並反轉面序，實際固定 GLB 中性頂點雙向最近距離為零（浮點容許 1µm）。
+- 獨立耳根 pivot，Blink 不受影響；F1/10/20/30/40/50 為中性、X+35°、X−35°、Y−25°、Y+25°、中性。GLB 為中性靜態原料，Blender 有獨立耳朵旋轉 keyframes。翻動和傾斜可獨立；ArtMesh AB_Ear_R，ParamEarRFlip / ParamEarRTilt。耳根藏在頭殼後方，保留 hidden fill；內耳獨立材質。
+- 雪白 #EEECE5 / 冷灰 #B7CDD8，粗糙度 .86、Specular IOR .20；相機正交(0,3,.5)→(0,0,.5)，ortho1.25，共用 2048² 透明完整畫布（五姿勢）、斜面±15° 768²。pivot 正面投影(729.088,417.792)px。沿用白色小熊固定三柔光與 world、Standard/None exposure0，Cycles CPU64（姿勢48）／QA24。無外部貼圖。
+- 驗證參照：固定原創 [#329 左耳](https://github.com/xdxd-lab/3D_Assets/blob/232507dfa91472f05b47d1087f5df72df4add887bcb6cc05bb6e96a9f382813e/whackamole_polarbear/characters/aurora-bear-l2d-ear-l/standard-poly/aurora-bear-l2d-ear-l__Dot-3__20261225-152711__v01/aurora-bear-ear-l.glb)、[#327 頭殼](https://github.com/xdxd-lab/3D_Assets/blob/c733ba2eb653eb32286fa11bb384326114a36fc7f60e09ae791ce89f9eb96716/whackamole_polarbear/characters/aurora-bear-l2d-head-base/standard-poly/aurora-bear-l2d-head-base__Dot-3__20261225-025326__v01/aurora-bear-head.glb)。（QA-only，未混入正式產物。）
+- 重跑：下載上述兩個固定 GLB 為 reference-ear-l.glb / reference-head.glb；將 build.py、verify.py、validate_images.py 放同目錄，建立 delivery/，Blender background run build.py 與 verify.py，再執行 validate_images.py。完整 Live2D/Cubism、PSD 與遊戲尚未驗證，未改主線或左耳。
