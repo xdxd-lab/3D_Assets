@@ -1,0 +1,198 @@
+{
+  "repository": "xdxd-lab/3D_Assets",
+  "revision": "8ed19460842bb5a930572900a10be2ab1e1cd1c97580038b750eeb36d9868ee6",
+  "inputs": [
+    {
+      "issue": 324,
+      "file": "issue-324.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-torso-base/standard-poly/aurora-bear-l2d-torso-base__Dot-3__20261225-032232__v01/aurora-bear-torso.glb",
+      "bytes": 27832,
+      "sha256": "f4364a9ff6fea3b71049483610d10439ad2af3b650949d95e3b58f42a998856a",
+      "git_blob": "588e630ab8458c6e2d18b656ccaf10cc72d34475381e63edbaec1a64085afac1"
+    },
+    {
+      "issue": 327,
+      "file": "issue-327.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-head-base/standard-poly/aurora-bear-l2d-head-base__Dot-3__20261225-025326__v01/aurora-bear-head.glb",
+      "bytes": 23224,
+      "sha256": "bcee7ad8597fd27d8a09f9cedc52d58e114f84c778afaf9cba929dedb6efdbb3",
+      "git_blob": "cfeedc8eecf0bb324e83ffc72693b462823bfe67021c468bf7ed7c48fd0f5fe6"
+    },
+    {
+      "issue": 328,
+      "file": "issue-328.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-neck-joint/standard-poly/aurora-bear-l2d-neck-joint__Dot-2__20261225-151451__v01/aurora-bear-neck.glb",
+      "bytes": 39964,
+      "sha256": "0168f6f1d86edb423a64a96cb5fef7e75d288813d16777532e5708a4eeaeff67",
+      "git_blob": "ddcfc29a5ce5d1dfbb907d08f2bbf1213811d0371df35d9b6866a8ad728a0133"
+    },
+    {
+      "issue": 329,
+      "file": "issue-329.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-ear-l/standard-poly/aurora-bear-l2d-ear-l__Dot-3__20261225-152711__v01/aurora-bear-ear-l.glb",
+      "bytes": 15676,
+      "sha256": "b99727b5fe32f1103cbac99cae7c90a279a29fab5ae18832026536b2e275e492",
+      "git_blob": "1a9ee51d9f50828ef9236a87e805e3781d8ef572242c8de02ae7668ab28be9c7"
+    },
+    {
+      "issue": 330,
+      "file": "issue-330.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-eye-r/standard-poly/aurora-bear-l2d-eye-r__Dot-3__20261225-042310__v01/aurora-bear-eye-r.glb",
+      "bytes": 13160,
+      "sha256": "12d000953d75fd92abc6b8e24ef72cf6d645e3125bbf02966463406be8c609e6",
+      "git_blob": "1ea41de20b2033bf4700d8b8161b611933f1066b5607153d3d0bdadcb014927d"
+    },
+    {
+      "issue": 331,
+      "file": "issue-331.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-ear-r/standard-poly/aurora-bear-l2d-ear-r__Dot-2__20261225-154741__v01/aurora-bear-ear-r.glb",
+      "bytes": 15676,
+      "sha256": "e0236398ec1a375b71dc79b480681a4b6745dc7ac7e9e43c2cf762364ed63cf7",
+      "git_blob": "c925403a5cdd32e6e81a872bec62c3c3e7687d3959630377d03459184b12029b"
+    },
+    {
+      "issue": 332,
+      "file": "issue-332.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-eye-l/standard-poly/aurora-bear-l2d-eye-l__Dot-3__20261225-035307__v01/aurora-bear-eye-l.glb",
+      "bytes": 13164,
+      "sha256": "468e4199831b891702994f06b7ed0eadc4e4e8c2a01170c69a2f1970b2d2d0c8",
+      "git_blob": "d5aa9519520ca592a011d84db5bf7556c63b1850f213a0ee3c1ae59ec921aa4e"
+    },
+    {
+      "issue": 333,
+      "file": "issue-333.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/aurora-bear-cheeks.glb",
+      "bytes": 19428,
+      "sha256": "e5cce9cca0d4e5158d8fa05cb96464db38ec34f2a9d717346e6c222186df6632",
+      "git_blob": "f247146831ccc697464acd2d0ad5a96a48f310375c8d624485516b1d4decc801"
+    },
+    {
+      "issue": 334,
+      "file": "issue-334.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-muzzle/standard-poly/aurora-bear-l2d-muzzle__Dot-3__20261225-162438__v01/aurora-bear-muzzle.glb",
+      "bytes": 24372,
+      "sha256": "cefc4b4a2121652abf2f7e710f0e62b4f31bcacb37ef85ac726024d8af71e29a",
+      "git_blob": "0a825c2644e782fac2002b44e4929a27dc94777e0c726e172a0900327b3b3934"
+    },
+    {
+      "issue": 335,
+      "file": "issue-335.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-brow-l/standard-poly/aurora-bear-l2d-brow-l__Dot-3__20261225-155226__v01/aurora-bear-brow-l.glb",
+      "bytes": 25592,
+      "sha256": "ed7b9d3ca9e0d0d7e6e315625476b9be41ef6b60c648f573d274546e25c02393",
+      "git_blob": "a6f22fc5c4a65314ce43eefa38f1d43ce670ef9fbcdb35804b6e8dd23ca1d2d5"
+    },
+    {
+      "issue": 336,
+      "file": "issue-336.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-mouth-forms/standard-poly/aurora-bear-l2d-mouth-forms__Dot-3__20261225-045453__v01/aurora-bear-mouth.glb",
+      "bytes": 47772,
+      "sha256": "4a581da62ec0b30ec095cc92b96b298ab01cad7cc6cda268bfeac15754aa382d",
+      "git_blob": "4db4aab1fdf8708ecd47ca8e9fffcc2e3f0a09c1bc4b5d5b8cb64eeac31f4efa"
+    },
+    {
+      "issue": 337,
+      "file": "issue-337.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-brow-r/standard-poly/aurora-bear-l2d-brow-r__Dot-2__20261225-161801__v01/aurora-bear-brow-r.glb",
+      "bytes": 26032,
+      "sha256": "2d272bd2d8530c822bb475ef53b9e066e2ffe2c62e05d40e3faecacd992c6fb1",
+      "git_blob": "d71d5ad992423d79e4d0567f0e5931bdd18ce8df6a4d617bbcccc533ed72f7db"
+    },
+    {
+      "issue": 338,
+      "file": "issue-338.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-upper-arm-r/standard-poly/aurora-bear-l2d-upper-arm-r__Dot-2__20261225-174525__v01/aurora-bear-upper-arm-r.glb",
+      "bytes": 14312,
+      "sha256": "b5f19d4bac9292a27763db24e6457d4797a8e7db8702410d304bfc26df6657a8",
+      "git_blob": "1d0070f9a3f136d54ef4b434b5170eac6e2ff799025b1713b4f0155c4793320e"
+    },
+    {
+      "issue": 339,
+      "file": "issue-339.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-hand-l/standard-poly/aurora-bear-l2d-hand-l__Dot-2__20261225-181523__v01/aurora-bear-paw-l.glb",
+      "bytes": 26724,
+      "sha256": "5fc046b012687361175f780d42d84f1a49e7f15491e2af79e75d54ebbe82d2d7",
+      "git_blob": "9f79cc12fb9e93081f28d4d4dbd6d7bb02524fb0b31d7e9184d2ae6e63fe4eef"
+    },
+    {
+      "issue": 340,
+      "file": "issue-340.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-forearm-r/standard-poly/aurora-bear-l2d-forearm-r__Dot-3__20261225-175453__v01/aurora-bear-forearm-r.glb",
+      "bytes": 14316,
+      "sha256": "8dbe0f2810e188af9afe189d02baf90b8472085f3a80da9a04df2102f29f7dd8",
+      "git_blob": "8328eb76ea2911b14d2fd5c2078a456eb30c436b5b48f2fcfbd33e97bacd24d0"
+    },
+    {
+      "issue": 341,
+      "file": "issue-341.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-forearm-l/standard-poly/aurora-bear-l2d-forearm-l__Dot-3__20261225-172540__v01/aurora-bear-forearm-l.glb",
+      "bytes": 14316,
+      "sha256": "60090a30453e7bba3a24e7a00e8fa896e8046a8ea29a95499fd2194488999574",
+      "git_blob": "dc4228fd49abe311dec376bd914bb30ba95c3f14bef2be7c2f71c6265ad6ee29"
+    },
+    {
+      "issue": 342,
+      "file": "issue-342.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-upper-arm-l/standard-poly/aurora-bear-l2d-upper-arm-l__Dot-3__20261225-165635__v01/aurora-bear-upper-arm-l.glb",
+      "bytes": 14316,
+      "sha256": "c403a9557d81ab621245a1406b907b265fa3df65cf9bd66dab723332e99b5649",
+      "git_blob": "f676767d63bdf739e227a865438281c42c310543ab37578040f2f6f904724c1d"
+    },
+    {
+      "issue": 343,
+      "file": "issue-343.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-hand-r/standard-poly/aurora-bear-l2d-hand-r__Dot-3__20261225-182328__v01/aurora-bear-paw-r.glb",
+      "bytes": 26720,
+      "sha256": "7278b6ec3f0c19d62379095620f99a20a100be33b78f2b0bb947e8126631ac46",
+      "git_blob": "b68c009110fdb6a83faa442a4bcfcf74c7a1bda5cae4fd5e1500026e1580167e"
+    },
+    {
+      "issue": 344,
+      "file": "issue-344.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-thigh-l/standard-poly/aurora-bear-l2d-thigh-l__Dot-2__20261225-184522__v01/aurora-bear-thigh-l.glb",
+      "bytes": 14312,
+      "sha256": "a8de22e0eb25cc01af4093de6babba439f9298f873661a15e1e9875ed63f69b8",
+      "git_blob": "954c53c2e11f7c84a3d9006da4d9647b3a3cac26a04846a5f375a51ce79fb087"
+    },
+    {
+      "issue": 345,
+      "file": "issue-345.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-shin-r/standard-poly/aurora-bear-l2d-shin-r__Dot-3__20261225-192418__v01/aurora-bear-shin-r.glb",
+      "bytes": 14312,
+      "sha256": "d0857a4c67de1d559ff01727bf152a24ad9f8a4de5b5818849dafc3d29ab0669",
+      "git_blob": "7053e19f6eb9ac242213be7b407d621bf17d8610eea48d72533b0f981eb013c9"
+    },
+    {
+      "issue": 346,
+      "file": "issue-346.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-shin-l/standard-poly/aurora-bear-l2d-shin-l__Dot-2__20261225-191607__v01/aurora-bear-shin-l.glb",
+      "bytes": 14312,
+      "sha256": "b69aa9cf9be7a7d24234e6face04a3268017312687075cc0bb080448b80f7373",
+      "git_blob": "95e844cf9d3ff910f243e6b8b1db31cdbec56c2164622c80da5f35cbb3bcc02c"
+    },
+    {
+      "issue": 347,
+      "file": "issue-347.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-thigh-r/standard-poly/aurora-bear-l2d-thigh-r__Dot-3__20261225-185402__v01/aurora-bear-thigh-r.glb",
+      "bytes": 14316,
+      "sha256": "c06d2ec5906d07a3ae3a700d95d322346260768408893e22f6747667dd773ff5",
+      "git_blob": "11dbc8b52220fce529bffdda01fba04db26e743bd2ce9940183417fed81114fc"
+    },
+    {
+      "issue": 348,
+      "file": "issue-348.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-r/standard-poly/aurora-bear-l2d-foot-r__Dot-3__20261225-195609__v01/aurora-bear-foot-r.glb",
+      "bytes": 17028,
+      "sha256": "6174729211d5d6abff1f9a6176dba41650584a2eef193065e3553266e6f57863",
+      "git_blob": "508f5adcd79275f2dfac1240efc07bc0f2b12b089168eef7fdae568212adf877"
+    },
+    {
+      "issue": 349,
+      "file": "issue-349.glb",
+      "path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/aurora-bear-foot-l.glb",
+      "bytes": 17032,
+      "sha256": "8721a4f9108182fe3e73d704d1f8cb69cad62a1cd4712c73ccd65dedff96790f",
+      "git_blob": "2445fe64c5094c7b57296d863b3d6f90c970ddc5bb8188eed756f05a82b6e5b4"
+    }
+  ]
+}

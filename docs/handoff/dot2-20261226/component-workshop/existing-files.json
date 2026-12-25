@@ -1,0 +1,1170 @@
+[
+  {
+    "workspace": "ear307",
+    "delivery_directory": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01",
+    "already_tracked": [
+      {
+        "working_path": "delivery/qa-flipped.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/qa-flipped.png",
+        "blob": "16c51b294890c40695d4c784802e5295d0f54f805e58ade969c9ce1114792dab"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/verification.md",
+        "blob": "d2606a093947c776b988d8d4ffcaf8291249d830e28820754e63e8f3b4367e35"
+      },
+      {
+        "working_path": "delivery/angle-minus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/angle-minus15.png",
+        "blob": "da6222034a6538d0f85b9b5cacb3f73c5a4bc635a12abab71fbab577f7502b2b"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/metadata.md",
+        "blob": "46897c6b8628f366126eb8767a6af01e6d00e6a25ef0df654147b1af15c91f7b"
+      },
+      {
+        "working_path": "delivery/qa-pair.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/qa-pair.png",
+        "blob": "a8f5a169be3891db5fc75836ccec215b59e63a8d58e864502e427c12b935ea7e"
+      },
+      {
+        "working_path": "delivery/custard-courier-ear-r.glb",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/custard-courier-ear-r.glb",
+        "blob": "48dd06d615ca4f75a07f066595c75aa8d57e04e9e764a915867112324194dc52"
+      },
+      {
+        "working_path": "delivery/qa-neutral.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/qa-neutral.png",
+        "blob": "067619d46c67d11622f6a5a859bce123d6a947eb6e9f6688da828dd35fb3e778"
+      },
+      {
+        "working_path": "delivery/validation-images.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/validation-images.json",
+        "blob": "76467563934cd1a85879a4a23463336d04b8c73621eaedc030e3eeea7793f168"
+      },
+      {
+        "working_path": "delivery/front.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/front.png",
+        "blob": "8dcf81b9aac589eb448a0ecafa9eb34dda8c0163ad9422ec877e0e2d50feb1a5"
+      },
+      {
+        "working_path": "delivery/validation-model.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/validation-model.json",
+        "blob": "6788095da0aa201cfcfd05e2ab8a411bd26dfa24be92a08908b8791c518a33f0"
+      },
+      {
+        "working_path": "delivery/custard-courier-ear-r.blend",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/custard-courier-ear-r.blend",
+        "blob": "0f285e7b1c3be2f25fa03bddfbd8a9bffdaf71580ab04c85aee06f293b417c67"
+      },
+      {
+        "working_path": "delivery/angle-plus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/angle-plus15.png",
+        "blob": "3d5b3d816f0500edf3438574560d04b26c91a492a150da244cf9d4550179277c"
+      },
+      {
+        "working_path": "delivery/validation-pose.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/validation-pose.json",
+        "blob": "cfe0e807ea8c66a56843c9704574a0681a44d60b68fcb4f911846765923f0333"
+      }
+    ]
+  },
+  {
+    "workspace": "thigh322",
+    "delivery_directory": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01",
+    "already_tracked": [
+      {
+        "working_path": "validate_images.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validate_images.py",
+        "blob": "8d2611c1436336ffb2823bb5c3d71f67b60892420bd3e9c98f1c5c1def38b34e"
+      },
+      {
+        "working_path": "delivery/custard-courier-thigh-l.blend",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/custard-courier-thigh-l.blend",
+        "blob": "7cd9c76448976cc4343a042cf8c15e2e82d69f703c344070b36e712716ba5bd1"
+      },
+      {
+        "working_path": "delivery/qa-plus30.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/qa-plus30.png",
+        "blob": "ba4f5da124b5a2703d26477f2e9507e2041399b51274195ae375ab52bea925a6"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/verification.md",
+        "blob": "e4cc5516b9205c18b8b5e5d66ae976600418b1057f90f6a8b72bfc3a30c11c88"
+      },
+      {
+        "working_path": "delivery/qa-minus30.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/qa-minus30.png",
+        "blob": "9c43cae5833ba12a3ba7febed918801a7697ea9e1b2c50948e17c756502012e6"
+      },
+      {
+        "working_path": "delivery/validation-geometry.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/validation-geometry.json",
+        "blob": "8ece2b971984bdd9d0ee6cabde3f35b144dc5056801dc232172aa01b59673685"
+      },
+      {
+        "working_path": "delivery/angle-minus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/angle-minus15.png",
+        "blob": "da12dc28f072d7463118da4d3cfeccf8b2f815debb0345a710a702c2520b19b2"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/metadata.md",
+        "blob": "7aba76ec13dcbbd9e75f99c58d9821457c7f5581f69b88c5ead9e4c33dd31fdc"
+      },
+      {
+        "working_path": "delivery/qa-neutral.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/qa-neutral.png",
+        "blob": "15ec40d0b814121c822703f958b79e8f41b492c254ad3be09e81bf7c0f7c8928"
+      },
+      {
+        "working_path": "delivery/validation-images.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/validation-images.json",
+        "blob": "dc020a63874a6e18a259eb9457fc569be7ff9aa5bf2773d992ec9fd844406c93"
+      },
+      {
+        "working_path": "delivery/front.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/front.png",
+        "blob": "1e60ae304b049c868348199115355064da23eca8b59a0d9d7856337d88788076"
+      },
+      {
+        "working_path": "delivery/validation-model.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/validation-model.json",
+        "blob": "9537fc984c69147407940e2e0bf36b36d422277aa7d2ebb4ad7bebde6a7dfcf2"
+      },
+      {
+        "working_path": "delivery/custard-courier-thigh-l.glb",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/custard-courier-thigh-l.glb",
+        "blob": "acad98c8864426be7129de4432acbc16a6529fece3746af8504f7b7d8fea6e1a"
+      },
+      {
+        "working_path": "delivery/angle-plus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/angle-plus15.png",
+        "blob": "fb0935886000001fd91e1b6ce63f87280368e356635262ac2506b7168058a7b0"
+      }
+    ]
+  },
+  {
+    "workspace": "ear303",
+    "delivery_directory": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01",
+    "already_tracked": [
+      {
+        "working_path": "delivery/qa-flipped.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/qa-flipped.png",
+        "blob": "e0d601af16435d816df2678af1750a68842390f345177818f6d56a82e5dfa66a"
+      },
+      {
+        "working_path": "delivery/custard-courier-ear-l.blend",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/custard-courier-ear-l.blend",
+        "blob": "8491de05b2aec86a5f4f6bf40c5dce65c7d4e9e5216e9a7b3d609978408cecda"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/verification.md",
+        "blob": "320d89da208d77ca7386d42e09e77d48aa37f2cd1729d78045805299c0bfcb1a"
+      },
+      {
+        "working_path": "delivery/custard-courier-ear-l.glb",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/custard-courier-ear-l.glb",
+        "blob": "de800749996bf45d3b60f6d5a94f43d1f191247cd1a6b8f8a66de782415f344b"
+      },
+      {
+        "working_path": "delivery/angle-minus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/angle-minus15.png",
+        "blob": "44c15827d1e1118b2c9b1d4ddad3a8864e64cfb1938d84cca6fb45cf857128ab"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/metadata.md",
+        "blob": "98125706f019932a0e2b53905c9be093b98ea60d079543797b5ccdcfed49d476"
+      },
+      {
+        "working_path": "delivery/qa-neutral.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/qa-neutral.png",
+        "blob": "0598c4275032e78010cb98797c9b5824b80d7e439f29e1dc4b426047e58863bf"
+      },
+      {
+        "working_path": "delivery/validation-images.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/validation-images.json",
+        "blob": "19521a9172ab09b992e58a310e8607ee66682d5314dff58e0f46452366c9fc8b"
+      },
+      {
+        "working_path": "delivery/front.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/front.png",
+        "blob": "68390a18352c15b4dd1075162ce3a7b1578bd4f26fbb5667dece95ecd0b57c45"
+      },
+      {
+        "working_path": "delivery/validation-model.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/validation-model.json",
+        "blob": "f368e4610d3abd54107276cce8a78ad399782bde04498e6d96ea54863144de65"
+      },
+      {
+        "working_path": "delivery/angle-plus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/angle-plus15.png",
+        "blob": "67eaf1b1f14adaa6b4dff8aa627a50168f46e4d965ddf0a40806cb521e95082b"
+      },
+      {
+        "working_path": "delivery/validation-pose.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/validation-pose.json",
+        "blob": "f15fce85030ceb2783cad6fcb6c3382cf90ce2e9fc5af2688fde54b52302727b"
+      }
+    ]
+  },
+  {
+    "workspace": "arm315",
+    "delivery_directory": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01",
+    "already_tracked": [
+      {
+        "working_path": "delivery/validation-pair.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/validation-pair.json",
+        "blob": "b6740ead06fa11be9891dd19b017d65cc4a3359714391c126c53a113e9ed9978"
+      },
+      {
+        "working_path": "delivery/custard-courier-upper-arm-r.glb",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/custard-courier-upper-arm-r.glb",
+        "blob": "d2e949c133ec21d8ae2d142e3dd0923315cf15b2a85ea7a9198a246b92204626"
+      },
+      {
+        "working_path": "delivery/qa-plus30.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/qa-plus30.png",
+        "blob": "abd768c982596281469b0455e09682f3fef5b825a8105238b8a54b609bd97d09"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/verification.md",
+        "blob": "a06a6e34153d6f67417cc5c905cbd97c0a9cf02247fc79b0a9b1278c6a7aa273"
+      },
+      {
+        "working_path": "delivery/qa-minus30.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/qa-minus30.png",
+        "blob": "d7783afd8806b4e22286a07012136b4b7633c4909dc398d7868ededfccf4f056"
+      },
+      {
+        "working_path": "delivery/validation-geometry.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/validation-geometry.json",
+        "blob": "0b192583e2347029c61d5d3e22f215a2103533853f5b1994e41233b05cfc931c"
+      },
+      {
+        "working_path": "delivery/custard-courier-upper-arm-r.blend",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/custard-courier-upper-arm-r.blend",
+        "blob": "9eb9db0897c05a0cf011d7a4be757a51177c32e8367fd08d1c3649b2c0155243"
+      },
+      {
+        "working_path": "delivery/angle-minus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/angle-minus15.png",
+        "blob": "70a781e076e013e11137c292c02460d30d17cc0217511a2cca8185afaf8bb884"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/metadata.md",
+        "blob": "b1975c3fb06efec4c14586c40bdc246e0f922506f10263d715dcf569ac048a90"
+      },
+      {
+        "working_path": "delivery/qa-pair.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/qa-pair.png",
+        "blob": "8b96b62a00cba4e339a9ff66d141deab4508af072cbbacd61ebc2abb9ca20afc"
+      },
+      {
+        "working_path": "delivery/qa-neutral.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/qa-neutral.png",
+        "blob": "8d4144bcae2e17fe4e41fc2b6ab0817ab29a0696d1677fbbea49fd394f761da7"
+      },
+      {
+        "working_path": "delivery/validation-images.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/validation-images.json",
+        "blob": "1eff258cc46762d3a586394169f7604ff2ac3bd7c1ea98efd8bdb645888a49ae"
+      },
+      {
+        "working_path": "delivery/front.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/front.png",
+        "blob": "87a14b1ee52b22682062d89ddac3cfc6211b365d44fbd23cfb4fae64e1883598"
+      },
+      {
+        "working_path": "delivery/validation-model.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/validation-model.json",
+        "blob": "ed4be56d907393fd228dd1ce8e890e49ee8ffafd581ad364331ed74897fc65c4"
+      },
+      {
+        "working_path": "delivery/angle-plus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/angle-plus15.png",
+        "blob": "096e6beb1f580090def667edce28e1717e730c5ca3350fd9888b8c0b14125c41"
+      }
+    ]
+  },
+  {
+    "workspace": "foot349",
+    "delivery_directory": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01",
+    "already_tracked": [
+      {
+        "working_path": "validate_images.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validate_images.py",
+        "blob": "8d2611c1436336ffb2823bb5c3d71f67b60892420bd3e9c98f1c5c1def38b34e"
+      },
+      {
+        "working_path": "build.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/build.py",
+        "blob": "1c47b95b70a18626544739cef14c4e1277144677ad584ff69101aa97e1877ac8"
+      },
+      {
+        "working_path": "validate.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validate.py",
+        "blob": "ffe07039ea14e26f33ebe696ad9ff74ff3a47e4142d6950afa8074cf2fb1ca54"
+      },
+      {
+        "working_path": "delivery/validation-ground-chain.json",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validation-ground-chain.json",
+        "blob": "d046dfde5b954d48d43bfc1228afb97169516711703f6a07522895171496c5ec"
+      },
+      {
+        "working_path": "delivery/qa-plus30.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/qa-plus30.png",
+        "blob": "60db0d5993ed3c3a63eaa28d952382ccf7829112976faf541084293496ed02c6"
+      },
+      {
+        "working_path": "delivery/aurora-bear-foot-l.blend",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/aurora-bear-foot-l.blend",
+        "blob": "2e1bf258c4b1ba27f3af6f2a7d6376b2b5cd07da899109ccb213123efef0683a"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/verification.md",
+        "blob": "ee426f52dc343958489463905f40b13915162f6f6f3c5182ab3cb4b782992ac2"
+      },
+      {
+        "working_path": "delivery/qa-minus30.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/qa-minus30.png",
+        "blob": "f93cba2a0add1546df02db11fe0a7d0621f2a871ff7677ad8e7c2674d22d7f25"
+      },
+      {
+        "working_path": "delivery/validation-geometry.json",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validation-geometry.json",
+        "blob": "4a43b3d9837f92d1cf5719d28a922b2bfc2673838db678b920b24ae40b26a8c8"
+      },
+      {
+        "working_path": "delivery/angle-minus15.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/angle-minus15.png",
+        "blob": "05113718121a4505f65f4bab44d5cbcfd2e00364a89ec9633ed533e77dc94e04"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/metadata.md",
+        "blob": "618b5c8294fd5820230fa0320e01459e6b30b2cea60c658d206029d477d6428b"
+      },
+      {
+        "working_path": "delivery/validate_images.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validate_images.py",
+        "blob": "8d2611c1436336ffb2823bb5c3d71f67b60892420bd3e9c98f1c5c1def38b34e"
+      },
+      {
+        "working_path": "delivery/qa-neutral.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/qa-neutral.png",
+        "blob": "28e01f9dafb3ac7aae807e4304f1adb2ff64ab0662b20f3d6416d21070fee503"
+      },
+      {
+        "working_path": "delivery/validation-images.json",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validation-images.json",
+        "blob": "2333c07c131563fad4e41a7bb9922c96175def095321dd9e85dafb14843582c3"
+      },
+      {
+        "working_path": "delivery/front.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/front.png",
+        "blob": "dad1cf7b7bf625e52e01d8d65df2013c6b32b4de828bc227f395c9a7cd9c71a7"
+      },
+      {
+        "working_path": "delivery/validation-model.json",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validation-model.json",
+        "blob": "b03b76dee4d3b69d116a2adf46d44b9738993a46723cb400ea4741bfcd8d2626"
+      },
+      {
+        "working_path": "delivery/build.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/build.py",
+        "blob": "1c47b95b70a18626544739cef14c4e1277144677ad584ff69101aa97e1877ac8"
+      },
+      {
+        "working_path": "delivery/angle-plus15.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/angle-plus15.png",
+        "blob": "7042067df817091a95b99f9cd3b1678856dca9ebeb3cf01d874147e1e90d0077"
+      },
+      {
+        "working_path": "delivery/aurora-bear-foot-l.glb",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/aurora-bear-foot-l.glb",
+        "blob": "2445fe64c5094c7b57296d863b3d6f90c970ddc5bb8188eed756f05a82b6e5b4"
+      },
+      {
+        "working_path": "delivery/validate.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validate.py",
+        "blob": "ffe07039ea14e26f33ebe696ad9ff74ff3a47e4142d6950afa8074cf2fb1ca54"
+      }
+    ]
+  },
+  {
+    "workspace": "fore317",
+    "delivery_directory": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01",
+    "already_tracked": [
+      {
+        "working_path": "validate_images.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validate_images.py",
+        "blob": "8d2611c1436336ffb2823bb5c3d71f67b60892420bd3e9c98f1c5c1def38b34e"
+      },
+      {
+        "working_path": "delivery/custard-courier-forearm-l.blend",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/custard-courier-forearm-l.blend",
+        "blob": "5daeba9f575fbc535b42fe65d5d477b2279799452019b542880b3fb6318a34f6"
+      },
+      {
+        "working_path": "delivery/qa-plus30.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/qa-plus30.png",
+        "blob": "d9ba7caa1291cc955e9b8fd65673bb2d58267abf5b84cf705c4a4d323ae827dc"
+      },
+      {
+        "working_path": "delivery/custard-courier-forearm-l.glb",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/custard-courier-forearm-l.glb",
+        "blob": "10a62e609d4345ffda91b9550bc4b488d6b1cdcc37d7aab999ee5e3e103e039b"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/verification.md",
+        "blob": "fe28d92a196defb0e7dbf652a175aff52b4a1a3b1d9e192e832256a9b4c9d772"
+      },
+      {
+        "working_path": "delivery/qa-minus30.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/qa-minus30.png",
+        "blob": "fc09392b1cff25cee5b68c34b5935e541e584ee5475fba75daa68bbdad5c8c9b"
+      },
+      {
+        "working_path": "delivery/validation-geometry.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/validation-geometry.json",
+        "blob": "5e8f931933295d0b098429314f3173b5dbb5fc20f205dc1d1cb82099316d8a22"
+      },
+      {
+        "working_path": "delivery/angle-minus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/angle-minus15.png",
+        "blob": "70e0c74edd6b32f0292d72d5e037aaa32441ccae6d28aa3b5ea014eb0d647d40"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/metadata.md",
+        "blob": "4387df4b180bd2f95d1e221da64e7d626ae39b8c9c453ab6a4bf079cdc84021f"
+      },
+      {
+        "working_path": "delivery/qa-neutral.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/qa-neutral.png",
+        "blob": "f19d84f1214b464c727fda35cf29757bdeda1e48c2839fce286f7ad09ae9d1fc"
+      },
+      {
+        "working_path": "delivery/validation-images.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/validation-images.json",
+        "blob": "b09a7e6d42c56f5f3d47154d7f2482038135963e03db156cb4c92b54d03f7238"
+      },
+      {
+        "working_path": "delivery/front.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/front.png",
+        "blob": "043ac30adb72fb8ca7ab7251694c69d5b6918dd71624d6ae79d08c28bb2f66b1"
+      },
+      {
+        "working_path": "delivery/validation-model.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/validation-model.json",
+        "blob": "a9b3f8488168ad2ae9f4bf5347940faf3f6499f3cc20d98c9d2d498c990f9233"
+      },
+      {
+        "working_path": "delivery/angle-plus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/angle-plus15.png",
+        "blob": "44b41ea53c778ddfd5ab1e28555fa63f53fcf70f2dd2fa81eb4b531821f9718e"
+      }
+    ]
+  },
+  {
+    "workspace": "paw319",
+    "delivery_directory": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01",
+    "already_tracked": [
+      {
+        "working_path": "validate_images.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validate_images.py",
+        "blob": "8d2611c1436336ffb2823bb5c3d71f67b60892420bd3e9c98f1c5c1def38b34e"
+      },
+      {
+        "working_path": "delivery/custard-courier-paw-l.glb",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/custard-courier-paw-l.glb",
+        "blob": "a010b9757b75819c9aa05ca1641dafad34db5ce696b2f825c602dad2d62b9677"
+      },
+      {
+        "working_path": "delivery/custard-courier-paw-l.blend",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/custard-courier-paw-l.blend",
+        "blob": "c35e23b571479358afa7c67d5edfbdae2efd5fea28a26f4c0a849603c311f483"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/verification.md",
+        "blob": "52970e284dd6b73f2e43aecfd17aa602f7d0d7875e0f7a5a7108757288d4fe30"
+      },
+      {
+        "working_path": "delivery/validation-geometry.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/validation-geometry.json",
+        "blob": "2d3ef80ad1d6731b7713a71cf3e72246b8ca08b9591fcfa3bec55d9ed5f53683"
+      },
+      {
+        "working_path": "delivery/validation-chain.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/validation-chain.json",
+        "blob": "361f39d465924f45f5e0867bef9f01b0316a2b605b1541ce2d3efaed1f5c7dd6"
+      },
+      {
+        "working_path": "delivery/angle-minus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/angle-minus15.png",
+        "blob": "9f418c149995b769f162a45daafe79c2b40dc26ec7855c4e574a30a363a914ed"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/metadata.md",
+        "blob": "7f6daec7006af05650b3ba4513cda91ce932d5baf049f3d693ca33f4ce5de887"
+      },
+      {
+        "working_path": "delivery/qa-relaxed.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/qa-relaxed.png",
+        "blob": "9477968d3d00c866f63df9aae295e89f7b178a299d1a19480d82bea1af519485"
+      },
+      {
+        "working_path": "delivery/validation-images.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/validation-images.json",
+        "blob": "8781039d51d27d5d2da8eb93a1ed16e1528bad7b59210a74f097b7ad314680b6"
+      },
+      {
+        "working_path": "delivery/qa-open.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/qa-open.png",
+        "blob": "74e7e56f43899204f503fb4cd847562b53d8e7fb3f1594f7a866f65bc570dd9e"
+      },
+      {
+        "working_path": "delivery/front.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/front.png",
+        "blob": "652abbeefac981e95e21fd32fdcfda2184203f845102704d495bd603bdf91825"
+      },
+      {
+        "working_path": "delivery/validation-model.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/validation-model.json",
+        "blob": "4a1deb99f98b84f4af2722e7ab259cd3854b7a89dc5cbac4d0eee3e852239f47"
+      },
+      {
+        "working_path": "delivery/open-front.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/open-front.png",
+        "blob": "3ee8501aacabbca2f0058a3819fc60c1807fbb5e9c19ab53fdd0179ec9f406fa"
+      },
+      {
+        "working_path": "delivery/angle-plus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/angle-plus15.png",
+        "blob": "b97fb587d30d2c50c88988cfaa06d61fb1532f0744e791551da77bb9c74eb951"
+      }
+    ]
+  },
+  {
+    "workspace": "ear355",
+    "delivery_directory": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01",
+    "already_tracked": [
+      {
+        "working_path": "alpha.py",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/alpha.py",
+        "blob": "46868edd41b02fb3589d62cd37b3cf6cc78f7c3b82d5a1658cd439c898121680"
+      },
+      {
+        "working_path": "verify.py",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/verify.py",
+        "blob": "38a92194eed32de30a652658bb49da88e45cf1a31a1bbcd93b3775168bc8346d"
+      },
+      {
+        "working_path": "mirror.py",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/mirror.py",
+        "blob": "e966acfd6797d282b50adbd5b120d3fbec06f8b95264f6b9765b94a645c6951e"
+      },
+      {
+        "working_path": "build.py",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/build.py",
+        "blob": "30c7fa4e9f7ccfa292eb2690e041c8bdb6cd86ac560b761e79337d384b13c8fa"
+      },
+      {
+        "working_path": "delivery/alpha.py",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/alpha.py",
+        "blob": "46868edd41b02fb3589d62cd37b3cf6cc78f7c3b82d5a1658cd439c898121680"
+      },
+      {
+        "working_path": "delivery/qa-ear-tilt-minus.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/qa-ear-tilt-minus.png",
+        "blob": "ffb5a00d79615726a398b06ad3d6eed26653a18908c8eec68b0a5f30703719a7"
+      },
+      {
+        "working_path": "delivery/mirror-check.json",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/mirror-check.json",
+        "blob": "6c96522a3c9e918c1b8ae927b234fbb50471eecc16001b223a653de25764ef92"
+      },
+      {
+        "working_path": "delivery/ear-flip-back.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/ear-flip-back.png",
+        "blob": "dbde9337bf6d3f168a81a2b33d6a15a5d00ebff6d280acc37bc3328b9ffcdc82"
+      },
+      {
+        "working_path": "delivery/ear-tilt-minus.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/ear-tilt-minus.png",
+        "blob": "fc3824871e376cf65ee1cd23258e326f6ff430845d3b86ff80bff92d5fd50b12"
+      },
+      {
+        "working_path": "delivery/ear-flip-forward.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/ear-flip-forward.png",
+        "blob": "292607b1688a3433914004081bc307d631cc9e8c19560c0da58934c9283c6557"
+      },
+      {
+        "working_path": "delivery/qa-ear-tilt-plus.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/qa-ear-tilt-plus.png",
+        "blob": "5e8ea19b48fb211adc6be459c90666978dfe182e2d42d2ff295298e8f206767b"
+      },
+      {
+        "working_path": "delivery/ear-neutral.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/ear-neutral.png",
+        "blob": "222cab06b610e928610c5ce9a37ad58dc8bda858ebc212679f9ad38f5d874878"
+      },
+      {
+        "working_path": "delivery/ear-tilt-plus.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/ear-tilt-plus.png",
+        "blob": "831ad46f02cd15dd817ce5f3f27e84f87d62add63dbe1db276eae86d65f7ced4"
+      },
+      {
+        "working_path": "delivery/qa-ear-neutral.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/qa-ear-neutral.png",
+        "blob": "78776f3c7f5d9f52194456bb6e708caf151f5495f22b56327148d1cfce9725b4"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/verification.md",
+        "blob": "ce0268d6badbcfeb8b1f7746a64957e6e940e2cc5425830319c6cfc72d6259a0"
+      },
+      {
+        "working_path": "delivery/alpha-check.json",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/alpha-check.json",
+        "blob": "1302788a55f0e88744df6a597ef3fbb0812444f48c4ef7c4cb7163e26c5a79b2"
+      },
+      {
+        "working_path": "delivery/readback.json",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/readback.json",
+        "blob": "1c6f05dcc12acf1763786df2ff7812d21ce82d072c5f4233cb5556cdb488a749"
+      },
+      {
+        "working_path": "delivery/verify.py",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/verify.py",
+        "blob": "38a92194eed32de30a652658bb49da88e45cf1a31a1bbcd93b3775168bc8346d"
+      },
+      {
+        "working_path": "delivery/mirror.py",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/mirror.py",
+        "blob": "e966acfd6797d282b50adbd5b120d3fbec06f8b95264f6b9765b94a645c6951e"
+      },
+      {
+        "working_path": "delivery/ear-yaw-15.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/ear-yaw-15.png",
+        "blob": "a02e766de2fc832ebfaf05d4a038df1485121cc946e525dcb625fe44ffa1c48e"
+      },
+      {
+        "working_path": "delivery/bamboo-panda-ear-r.blend",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/bamboo-panda-ear-r.blend",
+        "blob": "f6ce8bce4041cc095cc396d9fcf7f07a1ea9b68936575400b88665987959e2c0"
+      },
+      {
+        "working_path": "delivery/ear-yaw--15.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/ear-yaw--15.png",
+        "blob": "7947951e48f6e13d72728cb41e9697896607df54ac7729c1873ec13496f70829"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/metadata.md",
+        "blob": "7beaef562fd7abc58f09df8898329a0f495b7f305fb017fe85934fbd8284e17c"
+      },
+      {
+        "working_path": "delivery/qa-ear-flip-back.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/qa-ear-flip-back.png",
+        "blob": "593bb886775478219f4947382e403b1b0048ad93af58563603146b81ec2f4f0b"
+      },
+      {
+        "working_path": "delivery/qa-ear-flip-forward.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/qa-ear-flip-forward.png",
+        "blob": "d69df9a6243bf4062bf61d1e1c419815c3288db086f4a7c6aa77700fecd78084"
+      },
+      {
+        "working_path": "delivery/build.py",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/build.py",
+        "blob": "30c7fa4e9f7ccfa292eb2690e041c8bdb6cd86ac560b761e79337d384b13c8fa"
+      },
+      {
+        "working_path": "delivery/bamboo-panda-ear-r.glb",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/bamboo-panda-ear-r.glb",
+        "blob": "5f9cd910e458cba2f7f3e12eaa44e60d7eced1de10439aa3b1f0a2c4cfac26dd"
+      }
+    ]
+  },
+  {
+    "workspace": "foot326",
+    "delivery_directory": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01",
+    "already_tracked": [
+      {
+        "working_path": "validate_images.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validate_images.py",
+        "blob": "8d2611c1436336ffb2823bb5c3d71f67b60892420bd3e9c98f1c5c1def38b34e"
+      },
+      {
+        "working_path": "delivery/validation-ground-chain.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/validation-ground-chain.json",
+        "blob": "903e44f0bb38f94484ded04aa2ec121e48c0b29e2567e802eba6b44d23252279"
+      },
+      {
+        "working_path": "delivery/qa-plus30.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/qa-plus30.png",
+        "blob": "86fe8917c932e93ae13c763138ee407cfb019a9d07614330daed3a81dd0b6281"
+      },
+      {
+        "working_path": "delivery/custard-courier-foot-l.blend",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/custard-courier-foot-l.blend",
+        "blob": "b97c7021369118bfbcfed1a26fa7e4c0b9b72019aa60824595f0b9c984c8912a"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/verification.md",
+        "blob": "c954527b77820137e690d1ac594926c194e9cfb2c1e9fadb081ba3b21fee2018"
+      },
+      {
+        "working_path": "delivery/qa-minus30.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/qa-minus30.png",
+        "blob": "0991ee9947dc79163884fdcdf4f858cd816e771c5af721d23c2318c70cc83bb6"
+      },
+      {
+        "working_path": "delivery/validation-geometry.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/validation-geometry.json",
+        "blob": "796051419c6e0e42301314a343667b3cfb22987fb9a8902054c2ad5846de4f68"
+      },
+      {
+        "working_path": "delivery/angle-minus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/angle-minus15.png",
+        "blob": "5a9e9d7becfa5d3cadcd23dda56f7d541984f236c4bb6c95a86e494967955e9d"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/metadata.md",
+        "blob": "c1bbb7fba6336b82e4b0da01e5756f33e0a5889f63327399b7dcb56ce8031016"
+      },
+      {
+        "working_path": "delivery/qa-neutral.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/qa-neutral.png",
+        "blob": "60919ab368a300d3de1d200492072dabefcd83d1219f0cbb78988db7cb932219"
+      },
+      {
+        "working_path": "delivery/validation-images.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/validation-images.json",
+        "blob": "de3942a99d1bc730ee2c64f0295e1d0baf269f1e228e94e20cf74ce6b61b9ca8"
+      },
+      {
+        "working_path": "delivery/front.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/front.png",
+        "blob": "438aba3aef3dc8ca8a7af4fffe627a1cb514bb40a3912f998f403c91bf4d8066"
+      },
+      {
+        "working_path": "delivery/validation-model.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/validation-model.json",
+        "blob": "6b8ca71e9e5f18ebe80265d3c1f05b5fd14bdf72e849fc902273453ad17d91a3"
+      },
+      {
+        "working_path": "delivery/angle-plus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/angle-plus15.png",
+        "blob": "603d6f690ef5db83812907f70d82a923e959ebd34189062c1f2f9b50224405b7"
+      },
+      {
+        "working_path": "delivery/custard-courier-foot-l.glb",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/custard-courier-foot-l.glb",
+        "blob": "f555402f9ef95df2b423407481d12961cf5072b3e986432e3d7de331124b3961"
+      }
+    ]
+  },
+  {
+    "workspace": "neck352",
+    "delivery_directory": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01",
+    "already_tracked": [
+      {
+        "working_path": "verify.py",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/verify.py",
+        "blob": "abd98eb76dce9f18d99c6cf90ef31784a6999e37e1fc8257c4e8379488d763ae"
+      },
+      {
+        "working_path": "validate_images.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-neck-joint/standard-poly/aurora-bear-l2d-neck-joint__Dot-2__20261225-151451__v01/validate_images.py",
+        "blob": "62570b0a51727e08aae65662e181a5ce781fdb94cc790a4622a7e8139cd811bb"
+      },
+      {
+        "working_path": "build.py",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/build.py",
+        "blob": "6540992c2e44f9745097224896df8c7b58212c4c61a01d6bd963b7def4d71f89"
+      },
+      {
+        "working_path": "delivery/qa-left.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/qa-left.png",
+        "blob": "d2dd3a90bf26abe748f712c93dbe5c012d6df0ac8a1845cf10d8e7d75c8bc98c"
+      },
+      {
+        "working_path": "delivery/bamboo-panda-neck.blend",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/bamboo-panda-neck.blend",
+        "blob": "51e0db3834083b3524015a058cc63ff7f58fd4390507a6ddb78da55901f4e048"
+      },
+      {
+        "working_path": "delivery/bamboo-panda-neck.glb",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/bamboo-panda-neck.glb",
+        "blob": "a8369277172009fc5afae41ff5eae349c0f023a2f434b4cf52eb975ef2baf2c2"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/verification.md",
+        "blob": "59f04a84316ee19d4fc841c38171daecd8f18c0b756438105c93123de1a5f87b"
+      },
+      {
+        "working_path": "delivery/readback.json",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/readback.json",
+        "blob": "23995ac41cf03f8fffa619bbc42cff7d37a2a2ea009626346952395d4a56fb19"
+      },
+      {
+        "working_path": "delivery/qa-right.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/qa-right.png",
+        "blob": "09e73ac699ffb050996e6213423bfc5497451b3ef68436c8d1d97a1b561459d8"
+      },
+      {
+        "working_path": "delivery/validation-geometry.json",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/validation-geometry.json",
+        "blob": "865f9108c7b02d49c70e8a37cd65a3b42e006b427833d5824a6f343a44c40ffe"
+      },
+      {
+        "working_path": "delivery/verify.py",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/verify.py",
+        "blob": "abd98eb76dce9f18d99c6cf90ef31784a6999e37e1fc8257c4e8379488d763ae"
+      },
+      {
+        "working_path": "delivery/angle-minus15.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/angle-minus15.png",
+        "blob": "6b45347c288934453446a55554a8a5cab9ab82dba797d40139e514aeced0e2ed"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/metadata.md",
+        "blob": "e607fd3f52250e132c853bcd00d29097508f80439e758dce18de943ede92bafd"
+      },
+      {
+        "working_path": "delivery/validate_images.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-neck-joint/standard-poly/aurora-bear-l2d-neck-joint__Dot-2__20261225-151451__v01/validate_images.py",
+        "blob": "62570b0a51727e08aae65662e181a5ce781fdb94cc790a4622a7e8139cd811bb"
+      },
+      {
+        "working_path": "delivery/qa-neutral.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/qa-neutral.png",
+        "blob": "d81b7afdfb0af1a2a0428dfef9e5ca7699f3b6b107458ba21942272f883d4371"
+      },
+      {
+        "working_path": "delivery/validation-images.json",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/validation-images.json",
+        "blob": "ebedd34439dd675da6b90d8ac22861177f11c011909837d93b8e2514e7fd17ba"
+      },
+      {
+        "working_path": "delivery/front.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/front.png",
+        "blob": "009a7fdfe3e72c893c7970300656b46b05afd60c2d06cdb24db748ba14b438b6"
+      },
+      {
+        "working_path": "delivery/build.py",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/build.py",
+        "blob": "6540992c2e44f9745097224896df8c7b58212c4c61a01d6bd963b7def4d71f89"
+      },
+      {
+        "working_path": "delivery/angle-plus15.png",
+        "repository_path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/angle-plus15.png",
+        "blob": "084a6b4469f4df9798dcc2b6cc13ecc9a5187836f9e3c2acfd4f09013e75c9d6"
+      }
+    ]
+  },
+  {
+    "workspace": "shin318",
+    "delivery_directory": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01",
+    "already_tracked": [
+      {
+        "working_path": "validate_images.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validate_images.py",
+        "blob": "8d2611c1436336ffb2823bb5c3d71f67b60892420bd3e9c98f1c5c1def38b34e"
+      },
+      {
+        "working_path": "delivery/qa-plus30.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/qa-plus30.png",
+        "blob": "3738cc0dfb2add9d782fbd1e0e02a9f46dac79704e3e36bfa83f538615d1575f"
+      },
+      {
+        "working_path": "delivery/custard-courier-shin-l.glb",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/custard-courier-shin-l.glb",
+        "blob": "e53c834344fc21a0265255e754e3cffb8b3e75b4a6c49bf0200f0989a06642db"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/verification.md",
+        "blob": "02341d3688eed16460b99e0893234912e731d7d7f4f17daab80184dfd6236cb0"
+      },
+      {
+        "working_path": "delivery/qa-minus30.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/qa-minus30.png",
+        "blob": "972a7cd6e21389363365fbec4c9a65440133a2b791e6d859996fc111d57a26a9"
+      },
+      {
+        "working_path": "delivery/custard-courier-shin-l.blend",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/custard-courier-shin-l.blend",
+        "blob": "51a6014e5537d5dfec9480ef27c44dc717ed1d4378ac00a27c2e323e931ce69f"
+      },
+      {
+        "working_path": "delivery/validation-geometry.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/validation-geometry.json",
+        "blob": "5bd145d4767ee3c822ba4113a0df7651f6099b206b479abe8aa5f050067cfb54"
+      },
+      {
+        "working_path": "delivery/validation-chain.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/validation-chain.json",
+        "blob": "8527a2c1d88cf07b916bbe30f531b0c7b0d72fb3f96dca480e190bcdbd1605f2"
+      },
+      {
+        "working_path": "delivery/angle-minus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/angle-minus15.png",
+        "blob": "b07b5fda975ce7af015dfa86f82e40087553ba41855dc27008a9246e24c52363"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/metadata.md",
+        "blob": "0c05c51c49cd043ebbf6478a00d2504743cff39a507d9592ff52cb93fde55af4"
+      },
+      {
+        "working_path": "delivery/qa-neutral.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/qa-neutral.png",
+        "blob": "a7ac99f5e92b745cbbe8c087f7aba643a8a11bf932970a2f53d9ad6eaffa159e"
+      },
+      {
+        "working_path": "delivery/validation-images.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/validation-images.json",
+        "blob": "4f8df9b0b1b0bcfe0b382bf1048013a4ae7de48e940653c59df7a159d3e3647e"
+      },
+      {
+        "working_path": "delivery/front.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/front.png",
+        "blob": "c438e31d76d0fc88473668aa2c3505f918a195042a8c64594f47283c4552646f"
+      },
+      {
+        "working_path": "delivery/validation-model.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/validation-model.json",
+        "blob": "3d36b8a45505e2b134823978dc43293e349f7ba7229d6ceaa8528fe6fe9a5172"
+      },
+      {
+        "working_path": "delivery/angle-plus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/angle-plus15.png",
+        "blob": "78d662d0101e2f60706ec826e557009872bc4d45873943f72324817dc476dbdf"
+      }
+    ]
+  },
+  {
+    "workspace": "cheek333",
+    "delivery_directory": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01",
+    "already_tracked": [
+      {
+        "working_path": "verify.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/verify.py",
+        "blob": "98cce44ce2b47ed4614324b547df472ed624acd84df0165ebc624e8d2a73bbb5"
+      },
+      {
+        "working_path": "validate_images.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/validate_images.py",
+        "blob": "3419eec2ad4b9f676306a3745503528441c0e6c164910533d13255bf28ffa3a0"
+      },
+      {
+        "working_path": "build.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/build.py",
+        "blob": "7f1654737e5f4429c0d89eb6a6bd0efdd6eb7b8e19d2c3bebf7ed6128a5ca438"
+      },
+      {
+        "working_path": "delivery/aurora-bear-cheeks.glb",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/aurora-bear-cheeks.glb",
+        "blob": "f247146831ccc697464acd2d0ad5a96a48f310375c8d624485516b1d4decc801"
+      },
+      {
+        "working_path": "delivery/qa-left-only.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/qa-left-only.png",
+        "blob": "c82753f850b8ca7ec483e1c2ed70abf7fadbec98ef1dce40f65619b3b813ad46"
+      },
+      {
+        "working_path": "delivery/front-right.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/front-right.png",
+        "blob": "7aa549c2da5c03f7a77103b8b1c4617040da092a1c4b7198205aedcc99f4d5a1"
+      },
+      {
+        "working_path": "delivery/front-both.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/front-both.png",
+        "blob": "ab3e94654a8eaaea493636c0fbbbe418afa16271c10ee3ff972128ff37ab8449"
+      },
+      {
+        "working_path": "delivery/qa-opacity-left-half-right-zero.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/qa-opacity-left-half-right-zero.png",
+        "blob": "c9984b1250209537b4a502cadfa1b7b64ccf26ae1d3ad3a00fd326615d63effb"
+      },
+      {
+        "working_path": "delivery/opacity-check.json",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/opacity-check.json",
+        "blob": "169e233f254d6c6df9a1a8b47b2dbdb46eb6b2ae15f612afc0264fa204da59dd"
+      },
+      {
+        "working_path": "delivery/front-left.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/front-left.png",
+        "blob": "975790714f76824e7f9f9341583ac837d9ce031f2b2f34cd61ca5c9e08589062"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/verification.md",
+        "blob": "63b69f5dfba69c3ca518dfd4dde0bdd8a90a20e7f250b1a7b84bde355698c33e"
+      },
+      {
+        "working_path": "delivery/geometry.json",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/geometry.json",
+        "blob": "2ba3207f640fbd72e1d77d66907872458763c9d30e07e74078040120f4edbf37"
+      },
+      {
+        "working_path": "delivery/qa-both.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/qa-both.png",
+        "blob": "a010cb8628174313acb23f9315a414b156a4715539c2ee21016d9f97fb3245dc"
+      },
+      {
+        "working_path": "delivery/aurora-bear-cheeks.blend",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/aurora-bear-cheeks.blend",
+        "blob": "74dd01b9ae7491152a680d16e0cf38e774dcc65b44b74f8293b470e3a331d6ac"
+      },
+      {
+        "working_path": "delivery/qa-both-plus15.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/qa-both-plus15.png",
+        "blob": "e04273f1d1107fa61db59812dccad563ac91937478c27b926297f25c2daffc1b"
+      },
+      {
+        "working_path": "delivery/readback.json",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/readback.json",
+        "blob": "b9899a0a5a43e27a6a889d96ea4e032398789d226c7aa81883a56cad9dedbab6"
+      },
+      {
+        "working_path": "delivery/verify.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/verify.py",
+        "blob": "98cce44ce2b47ed4614324b547df472ed624acd84df0165ebc624e8d2a73bbb5"
+      },
+      {
+        "working_path": "delivery/angle-minus15.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/angle-minus15.png",
+        "blob": "0e35567bb68852d409781ae926977a625d2305d781f2fc870fb38651e12b0886"
+      },
+      {
+        "working_path": "delivery/qa-no-blush.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/qa-no-blush.png",
+        "blob": "74f7917cf1eee179e78dfcc4f19881a28ea86c168265c5a78e846e4d3bda0931"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/metadata.md",
+        "blob": "460efc3487ab01c8592c7fde1c28be8e9fbe1e58dff912eb18de3fceec92541e"
+      },
+      {
+        "working_path": "delivery/validate_images.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/validate_images.py",
+        "blob": "3419eec2ad4b9f676306a3745503528441c0e6c164910533d13255bf28ffa3a0"
+      },
+      {
+        "working_path": "delivery/validation-images.json",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/validation-images.json",
+        "blob": "a3be17e6b5c5ccbf1cda0ae0f46f7d43b69ac56e619901628746eed086ceab7a"
+      },
+      {
+        "working_path": "delivery/build.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/build.py",
+        "blob": "7f1654737e5f4429c0d89eb6a6bd0efdd6eb7b8e19d2c3bebf7ed6128a5ca438"
+      },
+      {
+        "working_path": "delivery/qa-both-minus15.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/qa-both-minus15.png",
+        "blob": "d8dbc52fadfcde0cec1cf88541643eeeeb5a4cbf19c4925d6801191c787e6ea2"
+      },
+      {
+        "working_path": "delivery/angle-plus15.png",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/angle-plus15.png",
+        "blob": "193f91b1b87ac199271f93e8d47c51b62e463bbaa3009fffdea4ef0e842d8737"
+      }
+    ]
+  },
+  {
+    "workspace": "arm313",
+    "delivery_directory": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01",
+    "already_tracked": [
+      {
+        "working_path": "validate_images.py",
+        "repository_path": "whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01/validate_images.py",
+        "blob": "8d2611c1436336ffb2823bb5c3d71f67b60892420bd3e9c98f1c5c1def38b34e"
+      },
+      {
+        "working_path": "delivery/qa-plus30.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/qa-plus30.png",
+        "blob": "c83d9fc7111f7c518a68af05319a97b7db3134822314f2fcb8be2fd9d9f79c5f"
+      },
+      {
+        "working_path": "delivery/verification.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/verification.md",
+        "blob": "f38e83c8c691d01d55ee7325f25d69c1d63592fa5b4dd530441a10dbecb35e42"
+      },
+      {
+        "working_path": "delivery/qa-minus30.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/qa-minus30.png",
+        "blob": "4025fa6b283d739781b3b12489347e157d477d1240815eb5d668dfebe97b2d3f"
+      },
+      {
+        "working_path": "delivery/validation-geometry.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/validation-geometry.json",
+        "blob": "1ceb47e132d818ce2307d538b902d928b11a14ece0766cb48a105d9c8c0ce6ae"
+      },
+      {
+        "working_path": "delivery/custard-courier-upper-arm-l.glb",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/custard-courier-upper-arm-l.glb",
+        "blob": "8435e0951f2f8ef8378e48a207dfd1c058015d5574a300b7b2126ebfe5c847cf"
+      },
+      {
+        "working_path": "delivery/angle-minus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/angle-minus15.png",
+        "blob": "3a48fe4b03a60b90c606affeadb9f249abc297e0dd45ce7240274a273a7461ac"
+      },
+      {
+        "working_path": "delivery/metadata.md",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/metadata.md",
+        "blob": "06cf23d200a8100df2f6931bfe631d98a33c4cecc2f29068a3329c8ae3bdc24e"
+      },
+      {
+        "working_path": "delivery/qa-neutral.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/qa-neutral.png",
+        "blob": "62aacf9969314a6ac7a1365752fc02fd74627e183d2fb6cf255088812b32a405"
+      },
+      {
+        "working_path": "delivery/validation-images.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/validation-images.json",
+        "blob": "fedbfcf9076b6cd51a6db58f3fcdd36b3958ecb4be3a25fd25cdfd86ce20b3b1"
+      },
+      {
+        "working_path": "delivery/front.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/front.png",
+        "blob": "27cf71debc1d0ac5dc3a7cac7beaeb51dfa065b0ae4506336f39d338096f8eb8"
+      },
+      {
+        "working_path": "delivery/validation-model.json",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/validation-model.json",
+        "blob": "2cddec304b33c65501158c6091791217c750dc70185216fabc9756563ee70f55"
+      },
+      {
+        "working_path": "delivery/angle-plus15.png",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/angle-plus15.png",
+        "blob": "85e38375bb9e96faf05bb23d82aa0ce43e0da07b7f76ca95912c21effcc59011"
+      },
+      {
+        "working_path": "delivery/custard-courier-upper-arm-l.blend",
+        "repository_path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/custard-courier-upper-arm-l.blend",
+        "blob": "70aa31186102f744c3474a33a388f17e676da89f0343e0a726f70633205459d5"
+      }
+    ]
+  }
+]

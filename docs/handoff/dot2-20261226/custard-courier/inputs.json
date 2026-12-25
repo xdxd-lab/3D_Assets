@@ -1,0 +1,198 @@
+{
+  "repository": "xdxd-lab/3D_Assets",
+  "revision": "8ed19460842bb5a930572900a10be2ab1e1cd1c97580038b750eeb36d9868ee6",
+  "inputs": [
+    {
+      "issue": 302,
+      "file": "issue-302.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-head-base/standard-poly/custard-courier-l2d-head-base__Dot-3__20261225-002606__v01/custard-courier-head.glb",
+      "bytes": 23204,
+      "sha256": "6000c939dc0a705bf01257ce05b5b34b49d31ef8d684a0ffe9c5939717a69524",
+      "git_blob": "1d0088f53e3aaffa620eedae952a7a9f9da6417182840da7eb937e02f4d14466"
+    },
+    {
+      "issue": 303,
+      "file": "issue-303.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/custard-courier-ear-l.glb",
+      "bytes": 18744,
+      "sha256": "775f88d82aa25cca38070bb90f7c52bceba8d1464203e25d97c65e1bad665e15",
+      "git_blob": "de800749996bf45d3b60f6d5a94f43d1f191247cd1a6b8f8a66de782415f344b"
+    },
+    {
+      "issue": 304,
+      "file": "issue-304.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-torso-base/standard-poly/custard-courier-l2d-torso-base__Dot-3__20261225-005425__v01/custard-courier-torso.glb",
+      "bytes": 27840,
+      "sha256": "9524d0bed0e01fc0e8bde775dd45644aa7896a0215cb099efac9a333854f69d8",
+      "git_blob": "92c6cd3b19b5fd16475d812542390265fc926d90b1c259b5119607fb4af0d4e8"
+    },
+    {
+      "issue": 305,
+      "file": "issue-305.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-neck-joint/standard-poly/custard-courier-l2d-neck-joint__Dot-3__20261225-102558__v01/custard-courier-neck.glb",
+      "bytes": 33820,
+      "sha256": "7205fb7f4b8c9109d07b84dc3e6e9750763b96c53a99db45c86dc317a681d5cd",
+      "git_blob": "3de2a96d5aca2eea47546b449f8c1112e1737246b8600af029a21d97ac8dfdcc"
+    },
+    {
+      "issue": 306,
+      "file": "issue-306.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-eye-l/standard-poly/custard-courier-l2d-eye-l__Dot-3__20261225-012333__v01/custard-courier-eye-l.glb",
+      "bytes": 13152,
+      "sha256": "2a75967fe114ef2a2efbb262c2dcc6e305a1314031b3a5143a9cd1fc60d35b9c",
+      "git_blob": "e609e3794f4175d295c9cdef3f6a158b4be5823731efff02412ee1171488a050"
+    },
+    {
+      "issue": 307,
+      "file": "issue-307.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/custard-courier-ear-r.glb",
+      "bytes": 18748,
+      "sha256": "fa94fff8c71bb56c813ec85ad13084688c1ebaeac4808b6b73339de34c5b2d49",
+      "git_blob": "48dd06d615ca4f75a07f066595c75aa8d57e04e9e764a915867112324194dc52"
+    },
+    {
+      "issue": 308,
+      "file": "issue-308.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-brow-l/standard-poly/custard-courier-l2d-brow-l__Dot-3__20261225-105442__v01/custard-courier-brow-l.glb",
+      "bytes": 26012,
+      "sha256": "d7267b2ef0ab4b7ec7d08e96c65b7cb93f0e3252b421a4a69de935d152ea5a9b",
+      "git_blob": "155eed0fd728ad7c3b8cd029ede90661d039c8973faadd4c98a66727fc251b2e"
+    },
+    {
+      "issue": 309,
+      "file": "issue-309.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-brow-r/standard-poly/custard-courier-l2d-brow-r__Dot-3__20261225-112220__v01/custard-courier-brow-r.glb",
+      "bytes": 25876,
+      "sha256": "7c8e681d6d6e2540ddcd6c3e3222873511bc52128733d30c80f1a3e7372fa3bf",
+      "git_blob": "1c5ab4561a586e187d45ad2f18eec1b31303b54e87663a0501b6e1e72aa23685"
+    },
+    {
+      "issue": 310,
+      "file": "issue-310.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-eye-r/standard-poly/custard-courier-l2d-eye-r__Dot-3__20261225-015217__v01/custard-courier-eye-r.glb",
+      "bytes": 13152,
+      "sha256": "61d96f96bc02759540ec6bc94da3767e7983eb50ec9aa862f1a6383aa8675103",
+      "git_blob": "a177ba4941cec8302c8d3b3d879ba56ac87e2791a09e470a1f72d70a47c6a4ae"
+    },
+    {
+      "issue": 311,
+      "file": "issue-311.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-mouth-forms/standard-poly/custard-courier-l2d-mouth-forms__Dot-3__20261225-022633__v01/custard-courier-mouth.glb",
+      "bytes": 47752,
+      "sha256": "254db80b981f6a9e71e7f28e2672a0665d8a8804c0aabbc61c1415aa6974e19b",
+      "git_blob": "b49f7ce747172bcaa597faa929d61d6e39fb6cf7d7321160e7425c012e38caf4"
+    },
+    {
+      "issue": 312,
+      "file": "issue-312.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-muzzle/standard-poly/custard-courier-l2d-muzzle__Dot-3__20261225-115814__v01/custard-courier-muzzle.glb",
+      "bytes": 23436,
+      "sha256": "8de602568ce4b4d4f8a40e74ef5ddac7147f245fc9256d2f304b797a26aba4b4",
+      "git_blob": "018666ecf82a831f69d4110eb570ed586e2b3e39df4f336f89e0fb7457de9524"
+    },
+    {
+      "issue": 313,
+      "file": "issue-313.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/custard-courier-upper-arm-l.glb",
+      "bytes": 18776,
+      "sha256": "156d2fedeb392f551029ec508255efb0e0478282dce10962fa10ad3a64519413",
+      "git_blob": "8435e0951f2f8ef8378e48a207dfd1c058015d5574a300b7b2126ebfe5c847cf"
+    },
+    {
+      "issue": 314,
+      "file": "issue-314.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-cheek-overlay/standard-poly/custard-courier-l2d-cheek-overlay__Dot-3__20261225-122300__v01/custard-courier-cheeks.glb",
+      "bytes": 8656,
+      "sha256": "d463b30b0c25f71143f428caacb0ef094fb926f79c615cfa337952e19dcb63e4",
+      "git_blob": "edebe959e22c6150a5f4dd9b678a0f50a27b5cf9b6f19537e27c450991ff7d8e"
+    },
+    {
+      "issue": 315,
+      "file": "issue-315.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/custard-courier-upper-arm-r.glb",
+      "bytes": 18780,
+      "sha256": "babf137ce7a01236c419e772d1d928cf39824496bf7df344aa2cfdbfce02d8e4",
+      "git_blob": "d2e949c133ec21d8ae2d142e3dd0923315cf15b2a85ea7a9198a246b92204626"
+    },
+    {
+      "issue": 316,
+      "file": "issue-316.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-forearm-r/standard-poly/custard-courier-l2d-forearm-r__Dot-3__20261225-125314__v01/custard-courier-forearm-r.glb",
+      "bytes": 18784,
+      "sha256": "d3084960a3b046a285fc376b84cbed5d4c28c245a4e6da2985fe0d0dd20c2b6a",
+      "git_blob": "c78969d1e3654e74e96325feb2bdb982c17f66be5c0f282f54da34c5b77a39d4"
+    },
+    {
+      "issue": 317,
+      "file": "issue-317.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/custard-courier-forearm-l.glb",
+      "bytes": 18772,
+      "sha256": "b3556a58b924bdf106ca6dd78be14af88f1623d311523a51be27c1021b2cdbac",
+      "git_blob": "10a62e609d4345ffda91b9550bc4b488d6b1cdcc37d7aab999ee5e3e103e039b"
+    },
+    {
+      "issue": 318,
+      "file": "issue-318.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01/custard-courier-shin-l.glb",
+      "bytes": 18768,
+      "sha256": "b7a9d04f28ce411f16f986ea3acafb951104cdb0cf2c3d4f630c0fd7e32f563e",
+      "git_blob": "e53c834344fc21a0265255e754e3cffb8b3e75b4a6c49bf0200f0989a06642db"
+    },
+    {
+      "issue": 319,
+      "file": "issue-319.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/custard-courier-paw-l.glb",
+      "bytes": 27056,
+      "sha256": "c9a29616cd37741163f2cbbe1ffe5e70e302b43c177b61ec077393ca2899f93f",
+      "git_blob": "a010b9757b75819c9aa05ca1641dafad34db5ce696b2f825c602dad2d62b9677"
+    },
+    {
+      "issue": 320,
+      "file": "issue-320.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-thigh-r/standard-poly/custard-courier-l2d-thigh-r__Dot-3__20261225-135351__v01/custard-courier-thigh-r.glb",
+      "bytes": 18756,
+      "sha256": "e8676ece127ba96a11d6b3f42f8856151254f97a0fee6c736692449a9b1e0c64",
+      "git_blob": "7b2bcefa430e82abeca708ebb81e0efd23d7ab7e7151137c36a5aacf7f519d52"
+    },
+    {
+      "issue": 321,
+      "file": "issue-321.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-hand-r/standard-poly/custard-courier-l2d-hand-r__Dot-3__20261225-132407__v01/custard-courier-paw-r.glb",
+      "bytes": 27044,
+      "sha256": "946161c9d1e07d6be253d24372f8e6f5b5a231b638bd8658e7a2c487ae8c9866",
+      "git_blob": "69597df754dc432333cbad6a3859924966281df822458e0fdc115eabc54ab42e"
+    },
+    {
+      "issue": 322,
+      "file": "issue-322.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01/custard-courier-thigh-l.glb",
+      "bytes": 18768,
+      "sha256": "9422503c0318eae253c50c81be7caaf1f56b4056c569b7dcb1e4a33cf520ff7b",
+      "git_blob": "acad98c8864426be7129de4432acbc16a6529fece3746af8504f7b7d8fea6e1a"
+    },
+    {
+      "issue": 323,
+      "file": "issue-323.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-shin-r/standard-poly/custard-courier-l2d-shin-r__Dot-3__20261225-142450__v01/custard-courier-shin-r.glb",
+      "bytes": 18756,
+      "sha256": "9c2344358ccc71266567fff6c9309e6d884b6adb6e54149dd27ee0c2fe95c957",
+      "git_blob": "8c18b22516f119db393ac44448e38d4d5106a3e1a2da3e36d040610f699368ea"
+    },
+    {
+      "issue": 325,
+      "file": "issue-325.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-foot-r/standard-poly/custard-courier-l2d-foot-r__Dot-3__20261225-145450__v01/custard-courier-foot-r.glb",
+      "bytes": 17032,
+      "sha256": "12bb63e2c1e7b0010a81990204b7150ed5d138c8795086f65f9e49eacc712cd3",
+      "git_blob": "c010de15130f16a19d77791669aa23e8af9e277c9b9c20d5b597b99abe9dc95c"
+    },
+    {
+      "issue": 326,
+      "file": "issue-326.glb",
+      "path": "plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01/custard-courier-foot-l.glb",
+      "bytes": 17052,
+      "sha256": "dcfd1a67d4140e1194986c5d417a8e798470c43288c4bda58af2998198f65050",
+      "git_blob": "f555402f9ef95df2b423407481d12961cf5072b3e986432e3d7de331124b3961"
+    }
+  ]
+}
