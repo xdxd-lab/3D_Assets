@@ -1,0 +1,130 @@
+{
+  "brow-inward.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      826,
+      430,
+      910,
+      456
+    ],
+    "nonzero_alpha": 960,
+    "partial_alpha": 338,
+    "transparent_border": true,
+    "components": 1
+  },
+  "brow-neutral.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      820,
+      434,
+      897,
+      450
+    ],
+    "nonzero_alpha": 898,
+    "partial_alpha": 323,
+    "transparent_border": true,
+    "components": 1
+  },
+  "brow-raised.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      819,
+      396,
+      897,
+      414
+    ],
+    "nonzero_alpha": 907,
+    "partial_alpha": 311,
+    "transparent_border": true,
+    "components": 1
+  },
+  "brow-yaw--15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      286,
+      162,
+      313,
+      169
+    ],
+    "nonzero_alpha": 136,
+    "partial_alpha": 87,
+    "transparent_border": true,
+    "components": 1
+  },
+  "brow-yaw-15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      332,
+      162,
+      364,
+      169
+    ],
+    "nonzero_alpha": 164,
+    "partial_alpha": 104,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-head-brow-inward.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      223,
+      88,
+      544,
+      545
+    ],
+    "nonzero_alpha": 106619,
+    "partial_alpha": 2397,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-head-brow-neutral.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      223,
+      88,
+      544,
+      545
+    ],
+    "nonzero_alpha": 106619,
+    "partial_alpha": 2397,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-head-brow-raised.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      223,
+      88,
+      544,
+      545
+    ],
+    "nonzero_alpha": 106619,
+    "partial_alpha": 2397,
+    "transparent_border": true,
+    "components": 1
+  }
+}

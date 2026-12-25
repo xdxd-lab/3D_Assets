@@ -1,0 +1,53 @@
+{
+  "poses": [
+    {
+      "weights": [
+        0,
+        0
+      ],
+      "xz_mirror_error_m": 0.0,
+      "xyz_mirror_error_m": 7.349252700805664e-05
+    },
+    {
+      "weights": [
+        1,
+        0
+      ],
+      "xz_mirror_error_m": 0.0,
+      "xyz_mirror_error_m": 5.352497100830078e-05
+    },
+    {
+      "weights": [
+        0,
+        1
+      ],
+      "xz_mirror_error_m": 0.0,
+      "xyz_mirror_error_m": 7.861852645874023e-05
+    },
+    {
+      "weights": [
+        0.5,
+        0
+      ],
+      "xz_mirror_error_m": 0.0,
+      "xyz_mirror_error_m": 6.03795051574707e-05
+    },
+    {
+      "weights": [
+        0,
+        0.5
+      ],
+      "xz_mirror_error_m": 0.0,
+      "xyz_mirror_error_m": 6.461143493652344e-05
+    },
+    {
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "xz_mirror_error_m": 0.0,
+      "xyz_mirror_error_m": 5.081295967102051e-05
+    }
+  ],
+  "left_independent": true
+}
