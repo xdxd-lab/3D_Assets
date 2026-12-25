@@ -1,0 +1,7 @@
+# 雲階小象｜右耳可動層 v001
+- [工作單 #382](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/382)（L2D-120-077），Dot#2，2026-12-26台北時間。依原創左耳精確鏡射的右側可動扇耳，霧藍外耳 #91ACBF、暖粉凹內耳 #D7A9A3，圓潤布偶軟邊，單閉合網格、雙材質。未提取第三方模型、圖片或貼圖，不更改任何既有資產；原創協作素材公開入庫，不另授第三方重用權。
+- Blender 4.3.2，m、+Z 上/+Y 前，GLB Y-up。右側角色 X>0，耳根獨立 pivot (.22,0,.78)，局部中心 (.067,0,.005)，世界中心(.287,0,.785)，畫布左上原點 pivot (663.552,565.248) px。中性 W×D×H=210×50.150×280mm。354頂點、320四邊面＋64三角面＝704 tris（≤900），GLB拆點386，雙材質。BLEND 含 X±35°翻動與鏡像 Y±25°側傾姿態示例；GLB中性。
+- 建議 ArtMesh CE_Ear_R、ParamEarFlipR、ParamEarTiltR；耳根隱藏搭接置於頭後；轉頭時依表情調整前後遮擋次序。右耳可獨立控制，不與左耳鎖定。
+- 五張2048² RGBA（中性、翻前後、傾轉兩側）與兩張±15°768²預覽，全畫布不裁切；相機(0,3,.5)看(0,0,.5)，ortho1.25，三柔光、世界環境、Standard/None、exposure0/gamma1與 #375/#374 一致。
+- 參照固定版 [#374 左耳](https://github.com/xdxd-lab/3D_Assets/tree/f46ba2bed49a2b2d51c9d5f7a70cf644ac114eeae3a496414df470b09945412d/beast_fighter/characters/cloud-elephant-l2d-ear-l/standard-poly/cloud-elephant-l2d-ear-l__Dot-3__20261226-015233__v01) 的原創程序模型；鏡射X並反轉面繞序。不改左耳。固定版 [#375 頭部](https://github.com/xdxd-lab/3D_Assets/tree/e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f/beast_fighter/characters/cloud-elephant-l2d-head-base/standard-poly/cloud-elephant-l2d-head-base__Dot-3__20261225-075208__v01) 僅用於 QA，不包含在獨立耳朵輸出。
+- 重跑：同目錄下載上述兩件 GLB 為 cloud-elephant-ear-l.glb / cloud-elephant-head.glb，Blender background --python build.py、verify.py、mirror-check.py，Python alpha.py。未驗完整頭部五官、Cubism、遊戲或實機。

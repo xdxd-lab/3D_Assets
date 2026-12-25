@@ -1,0 +1,334 @@
+{
+  "blend": {
+    "dimensions": [
+      0.20999997854232788,
+      0.05014999955892563,
+      0.2799999713897705
+    ],
+    "verts": 354,
+    "tris": 704,
+    "pivot": [
+      0.2199999988079071,
+      0.0,
+      0.7799999713897705
+    ],
+    "pose_checks": [
+      {
+        "flip_x_deg": -35,
+        "tilt_y_deg": -25,
+        "rays": 49,
+        "min_overlap_m": 0.05264670910764835
+      },
+      {
+        "flip_x_deg": -35,
+        "tilt_y_deg": -12.5,
+        "rays": 49,
+        "min_overlap_m": 0.05055601723870495
+      },
+      {
+        "flip_x_deg": -35,
+        "tilt_y_deg": 0,
+        "rays": 49,
+        "min_overlap_m": 0.04896432221721625
+      },
+      {
+        "flip_x_deg": -35,
+        "tilt_y_deg": 12.5,
+        "rays": 49,
+        "min_overlap_m": 0.04834394936187891
+      },
+      {
+        "flip_x_deg": -35,
+        "tilt_y_deg": 25,
+        "rays": 49,
+        "min_overlap_m": 0.04794125621265266
+      },
+      {
+        "flip_x_deg": -17.5,
+        "tilt_y_deg": -25,
+        "rays": 49,
+        "min_overlap_m": 0.05189922600675345
+      },
+      {
+        "flip_x_deg": -17.5,
+        "tilt_y_deg": -12.5,
+        "rays": 49,
+        "min_overlap_m": 0.05005537859688047
+      },
+      {
+        "flip_x_deg": -17.5,
+        "tilt_y_deg": 0,
+        "rays": 49,
+        "min_overlap_m": 0.04880144987237145
+      },
+      {
+        "flip_x_deg": -17.5,
+        "tilt_y_deg": 12.5,
+        "rays": 49,
+        "min_overlap_m": 0.04832122430252639
+      },
+      {
+        "flip_x_deg": -17.5,
+        "tilt_y_deg": 25,
+        "rays": 49,
+        "min_overlap_m": 0.048150785934012674
+      },
+      {
+        "flip_x_deg": 0,
+        "tilt_y_deg": -25,
+        "rays": 49,
+        "min_overlap_m": 0.051211344078183174
+      },
+      {
+        "flip_x_deg": 0,
+        "tilt_y_deg": -12.5,
+        "rays": 49,
+        "min_overlap_m": 0.04954274347983301
+      },
+      {
+        "flip_x_deg": 0,
+        "tilt_y_deg": 0,
+        "rays": 49,
+        "min_overlap_m": 0.048693142605770845
+      },
+      {
+        "flip_x_deg": 0,
+        "tilt_y_deg": 12.5,
+        "rays": 49,
+        "min_overlap_m": 0.048272844578605145
+      },
+      {
+        "flip_x_deg": 0,
+        "tilt_y_deg": 25,
+        "rays": 49,
+        "min_overlap_m": 0.048482838086783886
+      },
+      {
+        "flip_x_deg": 17.5,
+        "tilt_y_deg": -25,
+        "rays": 49,
+        "min_overlap_m": 0.05058122926402575
+      },
+      {
+        "flip_x_deg": 17.5,
+        "tilt_y_deg": -12.5,
+        "rays": 49,
+        "min_overlap_m": 0.049070129498431925
+      },
+      {
+        "flip_x_deg": 17.5,
+        "tilt_y_deg": 0,
+        "rays": 49,
+        "min_overlap_m": 0.04855806531941198
+      },
+      {
+        "flip_x_deg": 17.5,
+        "tilt_y_deg": 12.5,
+        "rays": 49,
+        "min_overlap_m": 0.04828964767057187
+      },
+      {
+        "flip_x_deg": 17.5,
+        "tilt_y_deg": 25,
+        "rays": 49,
+        "min_overlap_m": 0.048907692064858566
+      },
+      {
+        "flip_x_deg": 35,
+        "tilt_y_deg": -25,
+        "rays": 49,
+        "min_overlap_m": 0.04971103451316594
+      },
+      {
+        "flip_x_deg": 35,
+        "tilt_y_deg": -12.5,
+        "rays": 49,
+        "min_overlap_m": 0.04868043302849401
+      },
+      {
+        "flip_x_deg": 35,
+        "tilt_y_deg": 0,
+        "rays": 49,
+        "min_overlap_m": 0.048232793022179976
+      },
+      {
+        "flip_x_deg": 35,
+        "tilt_y_deg": 12.5,
+        "rays": 49,
+        "min_overlap_m": 0.04837041235441575
+      },
+      {
+        "flip_x_deg": 35,
+        "tilt_y_deg": 25,
+        "rays": 49,
+        "min_overlap_m": 0.049387317540094955
+      }
+    ]
+  },
+  "glb": {
+    "dimensions": [
+      0.20999997854232788,
+      0.05014999955892563,
+      0.2799999713897705
+    ],
+    "verts": 386,
+    "tris": 704,
+    "pivot": [
+      0.2199999988079071,
+      0.0,
+      0.7799999713897705
+    ],
+    "pose_checks": [
+      {
+        "flip_x_deg": -35,
+        "tilt_y_deg": -25,
+        "rays": 49,
+        "min_overlap_m": 0.05264657607403933
+      },
+      {
+        "flip_x_deg": -35,
+        "tilt_y_deg": -12.5,
+        "rays": 49,
+        "min_overlap_m": 0.05055607311805943
+      },
+      {
+        "flip_x_deg": -35,
+        "tilt_y_deg": 0,
+        "rays": 49,
+        "min_overlap_m": 0.04896432221721625
+      },
+      {
+        "flip_x_deg": -35,
+        "tilt_y_deg": 12.5,
+        "rays": 49,
+        "min_overlap_m": 0.04834406702866545
+      },
+      {
+        "flip_x_deg": -35,
+        "tilt_y_deg": 25,
+        "rays": 49,
+        "min_overlap_m": 0.0479411228770914
+      },
+      {
+        "flip_x_deg": -17.5,
+        "tilt_y_deg": -25,
+        "rays": 49,
+        "min_overlap_m": 0.05189922600675345
+      },
+      {
+        "flip_x_deg": -17.5,
+        "tilt_y_deg": -12.5,
+        "rays": 49,
+        "min_overlap_m": 0.05005537859688047
+      },
+      {
+        "flip_x_deg": -17.5,
+        "tilt_y_deg": 0,
+        "rays": 49,
+        "min_overlap_m": 0.04880144987237145
+      },
+      {
+        "flip_x_deg": -17.5,
+        "tilt_y_deg": 12.5,
+        "rays": 49,
+        "min_overlap_m": 0.04832122430252639
+      },
+      {
+        "flip_x_deg": -17.5,
+        "tilt_y_deg": 25,
+        "rays": 49,
+        "min_overlap_m": 0.048150785934012674
+      },
+      {
+        "flip_x_deg": 0,
+        "tilt_y_deg": -25,
+        "rays": 49,
+        "min_overlap_m": 0.051211344078183174
+      },
+      {
+        "flip_x_deg": 0,
+        "tilt_y_deg": -12.5,
+        "rays": 49,
+        "min_overlap_m": 0.04954274347983301
+      },
+      {
+        "flip_x_deg": 0,
+        "tilt_y_deg": 0,
+        "rays": 49,
+        "min_overlap_m": 0.048693142605770845
+      },
+      {
+        "flip_x_deg": 0,
+        "tilt_y_deg": 12.5,
+        "rays": 49,
+        "min_overlap_m": 0.048272844578605145
+      },
+      {
+        "flip_x_deg": 0,
+        "tilt_y_deg": 25,
+        "rays": 49,
+        "min_overlap_m": 0.048482838086783886
+      },
+      {
+        "flip_x_deg": 17.5,
+        "tilt_y_deg": -25,
+        "rays": 49,
+        "min_overlap_m": 0.050581148197125
+      },
+      {
+        "flip_x_deg": 17.5,
+        "tilt_y_deg": -12.5,
+        "rays": 49,
+        "min_overlap_m": 0.049070129498431925
+      },
+      {
+        "flip_x_deg": 17.5,
+        "tilt_y_deg": 0,
+        "rays": 49,
+        "min_overlap_m": 0.048558184612375044
+      },
+      {
+        "flip_x_deg": 17.5,
+        "tilt_y_deg": 12.5,
+        "rays": 49,
+        "min_overlap_m": 0.04828964767057187
+      },
+      {
+        "flip_x_deg": 17.5,
+        "tilt_y_deg": 25,
+        "rays": 49,
+        "min_overlap_m": 0.048907825094829604
+      },
+      {
+        "flip_x_deg": 35,
+        "tilt_y_deg": -25,
+        "rays": 49,
+        "min_overlap_m": 0.04971103451316594
+      },
+      {
+        "flip_x_deg": 35,
+        "tilt_y_deg": -12.5,
+        "rays": 49,
+        "min_overlap_m": 0.04868043302849401
+      },
+      {
+        "flip_x_deg": 35,
+        "tilt_y_deg": 0,
+        "rays": 49,
+        "min_overlap_m": 0.048232793022179976
+      },
+      {
+        "flip_x_deg": 35,
+        "tilt_y_deg": 12.5,
+        "rays": 49,
+        "min_overlap_m": 0.04837029282862204
+      },
+      {
+        "flip_x_deg": 35,
+        "tilt_y_deg": 25,
+        "rays": 49,
+        "min_overlap_m": 0.049387317540094955
+      }
+    ]
+  }
+}
