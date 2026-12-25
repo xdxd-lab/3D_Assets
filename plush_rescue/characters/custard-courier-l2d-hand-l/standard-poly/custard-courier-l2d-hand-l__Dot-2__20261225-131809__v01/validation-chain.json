@@ -1,0 +1,203 @@
+{
+  "relative_hierarchy": "shoulder\u2192elbow\u2192wrist; both mesh poses use same parent frame",
+  "samples": [
+    {
+      "shoulder_deg": -30,
+      "elbow_deg": -30,
+      "open": 0,
+      "wrist_world": [
+        -0.028887808322906494,
+        0.0,
+        0.32228535413742065
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": -30,
+      "elbow_deg": -30,
+      "open": 1,
+      "wrist_world": [
+        -0.028887808322906494,
+        0.0,
+        0.32228535413742065
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": -30,
+      "elbow_deg": 0,
+      "open": 0,
+      "wrist_world": [
+        -0.0819614976644516,
+        0.0,
+        0.28019243478775024
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": -30,
+      "elbow_deg": 0,
+      "open": 1,
+      "wrist_world": [
+        -0.0819614976644516,
+        0.0,
+        0.28019243478775024
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": -30,
+      "elbow_deg": 30,
+      "open": 0,
+      "wrist_world": [
+        -0.14897112548351288,
+        0.0,
+        0.27027571201324463
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": -30,
+      "elbow_deg": 30,
+      "open": 1,
+      "wrist_world": [
+        -0.14897112548351288,
+        0.0,
+        0.27027571201324463
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": 0,
+      "elbow_deg": -30,
+      "open": 0,
+      "wrist_world": [
+        -0.1729903668165207,
+        0.0,
+        0.2799167037010193
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": 0,
+      "elbow_deg": -30,
+      "open": 1,
+      "wrist_world": [
+        -0.1729903668165207,
+        0.0,
+        0.2799167037010193
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": 0,
+      "elbow_deg": 0,
+      "open": 0,
+      "wrist_world": [
+        -0.23999999463558197,
+        0.0,
+        0.27000001072883606
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": 0,
+      "elbow_deg": 0,
+      "open": 1,
+      "wrist_world": [
+        -0.23999999463558197,
+        0.0,
+        0.27000001072883606
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": 0,
+      "elbow_deg": 30,
+      "open": 0,
+      "wrist_world": [
+        -0.3029903769493103,
+        0.0,
+        0.29491671919822693
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": 0,
+      "elbow_deg": 30,
+      "open": 1,
+      "wrist_world": [
+        -0.3029903769493103,
+        0.0,
+        0.29491671919822693
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": 30,
+      "elbow_deg": -30,
+      "open": 0,
+      "wrist_world": [
+        -0.3189711570739746,
+        0.0,
+        0.3152756989002228
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": 30,
+      "elbow_deg": -30,
+      "open": 1,
+      "wrist_world": [
+        -0.3189711570739746,
+        0.0,
+        0.3152756989002228
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": 30,
+      "elbow_deg": 0,
+      "open": 0,
+      "wrist_world": [
+        -0.38196155428886414,
+        0.0,
+        0.34019240736961365
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": 30,
+      "elbow_deg": 0,
+      "open": 1,
+      "wrist_world": [
+        -0.38196155428886414,
+        0.0,
+        0.34019240736961365
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": 30,
+      "elbow_deg": 30,
+      "open": 0,
+      "wrist_world": [
+        -0.42405447363853455,
+        0.0,
+        0.39326611161231995
+      ],
+      "forearm_overlap": 118
+    },
+    {
+      "shoulder_deg": 30,
+      "elbow_deg": 30,
+      "open": 1,
+      "wrist_world": [
+        -0.42405447363853455,
+        0.0,
+        0.39326611161231995
+      ],
+      "forearm_overlap": 118
+    }
+  ]
+}
