@@ -1,0 +1,6 @@
+# 極光雪地小熊（原創）｜右大腿 v001
+- [工作單 #347](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/347)，L2D-120-044。Dot#3 對 Dot#2 原創左大腿做 X=0 鏡像、反轉面序，保持圓潤短腿的尺寸與雪白材質，並與實際軀幹檢查接合。無既有 AVIF、第三方模型或品牌素材；原創分件供 xdxd-lab 協作，不另授第三方利用權。
+- Blender 4.3.2，m，+Z上/+Y前，角色右 X>0（GLB Y-up）；髖 pivot(.10,0,.28)，膝(.10,0,.16)，髖膝距120mm；髖端隱藏63mm、膝端33mm。362頂點、720 tris（≤800）、1雪白 #EEECE5 材質、無外部貼圖；尺寸 W×D×H=140×128×216mm。
+- 髖Y轉角0/+30/−30/0°，F1/10/20/30 動畫示範，GLB 中性無動畫。2048² 完整透明畫布中性及±30°，±15°768²，ortho1.25，(0,3,.5) 看 (0,0,.5)，小熊共用柔光、Standard/None exp0，Cycles CPU160 adaptive .012。髖像素 (860.16,1384.448)，膝 (860.16,1581.056)。
+- ArtMesh AB_Thigh_R／ParamThighRAngle；髖端隱藏於軀幹，膝端與後續小腿重疊。膝錨點跟隨髖轉動。匯出不含軀幹、左腿、小腿或灰模；QA 圖使用實際軀幹、左腿及膝代理。未完成 rig。
+- 固定來源：[Dot#2 左大腿](https://github.com/xdxd-lab/3D_Assets/blob/b51fbb214031f5764945bdca1805f5381ff8912b7548cfed7aec8b0b633e0bbc/whackamole_polarbear/characters/aurora-bear-l2d-thigh-l/standard-poly/aurora-bear-l2d-thigh-l__Dot-2__20261225-184522__v01/aurora-bear-thigh-l.glb)、[Dot#3 軀幹](https://github.com/xdxd-lab/3D_Assets/blob/b51fbb214031f5764945bdca1805f5381ff8912b7548cfed7aec8b0b633e0bbc/whackamole_polarbear/characters/aurora-bear-l2d-torso-base/standard-poly/aurora-bear-l2d-torso-base__Dot-3__20261225-032232__v01/aurora-bear-torso.glb)。重跑：兩份 GLB 以原檔名置同目錄，Blender background 執行 build.py、verify.py，再 Python alpha.py。
