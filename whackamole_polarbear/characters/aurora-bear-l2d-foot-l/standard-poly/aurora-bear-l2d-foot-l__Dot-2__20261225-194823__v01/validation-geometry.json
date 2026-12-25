@@ -1,0 +1,181 @@
+{
+  "triangles": 648,
+  "vertices": 326,
+  "faces": 342,
+  "edges": 666,
+  "pivot": [
+    -0.10000000149011612,
+    0.0,
+    0.05000000074505806
+  ],
+  "pivot_px_top_left": [
+    1187.840087890625,
+    1761.2803649902344
+  ],
+  "dimensions_m": [
+    0.12576471269130707,
+    0.1386362910270691,
+    0.0820000022649765
+  ],
+  "neutral_sole_vertices": 19,
+  "neutral_ground_z_m": 0.0,
+  "poses": [
+    {
+      "axis": "X",
+      "angle_deg": -30,
+      "actual_shin_overlap_vertices": 91,
+      "min_z_m": -0.03370022401213646
+    },
+    {
+      "axis": "X",
+      "angle_deg": -25,
+      "actual_shin_overlap_vertices": 91,
+      "min_z_m": -0.02869303897023201
+    },
+    {
+      "axis": "X",
+      "angle_deg": -20,
+      "actual_shin_overlap_vertices": 91,
+      "min_z_m": -0.023289063945412636
+    },
+    {
+      "axis": "X",
+      "angle_deg": -15,
+      "actual_shin_overlap_vertices": 95,
+      "min_z_m": -0.017752114683389664
+    },
+    {
+      "axis": "X",
+      "angle_deg": -10,
+      "actual_shin_overlap_vertices": 93,
+      "min_z_m": -0.012126683257520199
+    },
+    {
+      "axis": "X",
+      "angle_deg": -5,
+      "actual_shin_overlap_vertices": 95,
+      "min_z_m": -0.006277493666857481
+    },
+    {
+      "axis": "X",
+      "angle_deg": 0,
+      "actual_shin_overlap_vertices": 89,
+      "min_z_m": 0.0
+    },
+    {
+      "axis": "X",
+      "angle_deg": 5,
+      "actual_shin_overlap_vertices": 89,
+      "min_z_m": -0.002268398180603981
+    },
+    {
+      "axis": "X",
+      "angle_deg": 10,
+      "actual_shin_overlap_vertices": 87,
+      "min_z_m": -0.004139002878218889
+    },
+    {
+      "axis": "X",
+      "angle_deg": 15,
+      "actual_shin_overlap_vertices": 83,
+      "min_z_m": -0.0055975764989852905
+    },
+    {
+      "axis": "X",
+      "angle_deg": 20,
+      "actual_shin_overlap_vertices": 87,
+      "min_z_m": -0.006751809269189835
+    },
+    {
+      "axis": "X",
+      "angle_deg": 25,
+      "actual_shin_overlap_vertices": 87,
+      "min_z_m": -0.007833928801119328
+    },
+    {
+      "axis": "X",
+      "angle_deg": 30,
+      "actual_shin_overlap_vertices": 83,
+      "min_z_m": -0.0084758959710598
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -30,
+      "actual_shin_overlap_vertices": 87,
+      "min_z_m": -0.017098216339945793
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -25,
+      "actual_shin_overlap_vertices": 91,
+      "min_z_m": -0.014660414308309555
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -20,
+      "actual_shin_overlap_vertices": 92,
+      "min_z_m": -0.012246284633874893
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -15,
+      "actual_shin_overlap_vertices": 88,
+      "min_z_m": -0.009425509721040726
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -10,
+      "actual_shin_overlap_vertices": 91,
+      "min_z_m": -0.006707258988171816
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -5,
+      "actual_shin_overlap_vertices": 92,
+      "min_z_m": -0.0035574312787503004
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 0,
+      "actual_shin_overlap_vertices": 89,
+      "min_z_m": 0.0
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 5,
+      "actual_shin_overlap_vertices": 92,
+      "min_z_m": -0.0035574312787503004
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 10,
+      "actual_shin_overlap_vertices": 91,
+      "min_z_m": -0.006707258988171816
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 15,
+      "actual_shin_overlap_vertices": 88,
+      "min_z_m": -0.009425509721040726
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 20,
+      "actual_shin_overlap_vertices": 92,
+      "min_z_m": -0.012246284633874893
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 25,
+      "actual_shin_overlap_vertices": 91,
+      "min_z_m": -0.014660414308309555
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 30,
+      "actual_shin_overlap_vertices": 87,
+      "min_z_m": -0.017098216339945793
+    }
+  ],
+  "actual_shin_copy_max_vertex_error_m": 0.0
+}
