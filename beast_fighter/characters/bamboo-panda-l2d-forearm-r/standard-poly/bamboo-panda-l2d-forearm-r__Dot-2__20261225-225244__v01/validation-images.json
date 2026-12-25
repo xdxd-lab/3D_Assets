@@ -1,0 +1,130 @@
+{
+  "forearm-minus30.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      438,
+      1117,
+      700,
+      1415
+    ],
+    "nonzero_alpha": 45665,
+    "partial_alpha": 1615,
+    "transparent_border": true,
+    "components": 1
+  },
+  "forearm-neutral.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      533,
+      1125,
+      706,
+      1454
+    ],
+    "nonzero_alpha": 45643,
+    "partial_alpha": 1575,
+    "transparent_border": true,
+    "components": 1
+  },
+  "forearm-plus30.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      542,
+      1122,
+      767,
+      1439
+    ],
+    "nonzero_alpha": 45646,
+    "partial_alpha": 1604,
+    "transparent_border": true,
+    "components": 1
+  },
+  "forearm-yaw--15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      205,
+      421,
+      270,
+      546
+    ],
+    "nonzero_alpha": 6523,
+    "partial_alpha": 531,
+    "transparent_border": true,
+    "components": 1
+  },
+  "forearm-yaw-15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      205,
+      421,
+      270,
+      546
+    ],
+    "nonzero_alpha": 6523,
+    "partial_alpha": 531,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-forearm-minus30.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      201,
+      110,
+      758,
+      733
+    ],
+    "nonzero_alpha": 258255,
+    "partial_alpha": 4691,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-forearm-neutral.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      265,
+      110,
+      758,
+      760
+    ],
+    "nonzero_alpha": 258259,
+    "partial_alpha": 4675,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-forearm-plus30.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      269,
+      110,
+      758,
+      749
+    ],
+    "nonzero_alpha": 257634,
+    "partial_alpha": 4429,
+    "transparent_border": true,
+    "components": 1
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "neutral_bidirectional_max_m": 0.0,
+  "poses": [
+    {
+      "angle_y_deg": -30,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.32299038767814636,
+        0.0,
+        0.29491671919822693
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -28,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.31927552819252014,
+        0.0,
+        0.2922588884830475
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -26,
+      "mirror_err_m": 2.9802322387695312e-08,
+      "wrist_world": [
+        0.3154701590538025,
+        0.0,
+        0.2897323668003082
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -24,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.3115789294242859,
+        0.0,
+        0.2873401641845703
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -22,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.30760660767555237,
+        0.0,
+        0.28508520126342773
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -20,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.30355799198150635,
+        0.0,
+        0.28297027945518494
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -18,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.2994380593299866,
+        0.0,
+        0.2809979021549225
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -16,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.2952517867088318,
+        0.0,
+        0.27917054295539856
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -14,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.2910043001174927,
+        0.0,
+        0.27749040722846985
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -12,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.2867007255554199,
+        0.0,
+        0.27595949172973633
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -10,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.28234636783599854,
+        0.0,
+        0.2745797336101532
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -8,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.2779465317726135,
+        0.0,
+        0.2733527421951294
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -6,
+      "mirror_err_m": 3.332000986233652e-08,
+      "wrist_world": [
+        0.2735065519809723,
+        0.0,
+        0.27228009700775146
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -4,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.269031822681427,
+        0.0,
+        0.2713630199432373
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -2,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.2645277976989746,
+        0.0,
+        0.2706027030944824
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 0,
+      "mirror_err_m": 0.0,
+      "wrist_world": [
+        0.25999999046325684,
+        0.0,
+        0.27000001072883606
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 2,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.2554539144039154,
+        0.0,
+        0.2695556879043579
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 4,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.25089511275291443,
+        0.0,
+        0.2692703604698181
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 6,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.24632911384105682,
+        0.0,
+        0.2691442370414734
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 8,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.24176153540611267,
+        0.0,
+        0.26917755603790283
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 10,
+      "mirror_err_m": 3.332000986233652e-08,
+      "wrist_world": [
+        0.2371978610754013,
+        0.0,
+        0.26937028765678406
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 12,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.23264369368553162,
+        0.0,
+        0.2697221338748932
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 14,
+      "mirror_err_m": 2.9802322387695312e-08,
+      "wrist_world": [
+        0.2281045913696289,
+        0.0,
+        0.2702327370643616
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 16,
+      "mirror_err_m": 3.332000986233652e-08,
+      "wrist_world": [
+        0.2235860675573349,
+        0.0,
+        0.2709014415740967
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 18,
+      "mirror_err_m": 3.332000986233652e-08,
+      "wrist_world": [
+        0.21909365057945251,
+        0.0,
+        0.27172738313674927
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 20,
+      "mirror_err_m": 2.9802322387695312e-08,
+      "wrist_world": [
+        0.2146327793598175,
+        0.0,
+        0.2727096676826477
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 22,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.21020890772342682,
+        0.0,
+        0.2738470137119293
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 24,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.20582742989063263,
+        0.0,
+        0.2751380503177643
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 26,
+      "mirror_err_m": 2.9802322387695312e-08,
+      "wrist_world": [
+        0.20149366557598114,
+        0.0,
+        0.2765812277793884
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 28,
+      "mirror_err_m": 4.214684778958144e-08,
+      "wrist_world": [
+        0.19721290469169617,
+        0.0,
+        0.2781747579574585
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 30,
+      "mirror_err_m": 3.332000986233652e-08,
+      "wrist_world": [
+        0.19299036264419556,
+        0.0,
+        0.2799167037010193
+      ],
+      "left_unchanged": true
+    }
+  ]
+}
