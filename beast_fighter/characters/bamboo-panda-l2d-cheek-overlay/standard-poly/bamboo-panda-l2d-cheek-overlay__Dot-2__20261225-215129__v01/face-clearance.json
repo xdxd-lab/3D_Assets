@@ -1,0 +1,254 @@
+[
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Eye_L",
+    "conservative_gap_m": 0.015500009059906006
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Eye_R",
+    "conservative_gap_m": 0.21236922658253526
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Brow_L",
+    "conservative_gap_m": 0.0952075719833374
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Brow_R",
+    "conservative_gap_m": 0.2013035166444735
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Mouth_Forms",
+    "conservative_gap_m": 0.07857803898537757
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Muzzle_Base",
+    "conservative_gap_m": 0.05129595041648347
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Nose",
+    "conservative_gap_m": 0.10754469040742178
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Eye_L",
+    "conservative_gap_m": 0.20719169360577303
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Eye_R",
+    "conservative_gap_m": 0.015500009059906006
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Brow_L",
+    "conservative_gap_m": 0.20273192807688376
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Brow_R",
+    "conservative_gap_m": 0.0952075719833374
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Mouth_Forms",
+    "conservative_gap_m": 0.07547644266804379
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Muzzle_Base",
+    "conservative_gap_m": 0.050252124139455734
+  },
+  {
+    "angle": -15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Nose",
+    "conservative_gap_m": 0.10031662873923268
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Eye_L",
+    "conservative_gap_m": 0.015500009059906006
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Eye_R",
+    "conservative_gap_m": 0.21739999949932098
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Brow_L",
+    "conservative_gap_m": 0.0952075719833374
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Brow_R",
+    "conservative_gap_m": 0.2094000056385994
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Mouth_Forms",
+    "conservative_gap_m": 0.08000000193715096
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Muzzle_Base",
+    "conservative_gap_m": 0.05300000309944153
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Nose",
+    "conservative_gap_m": 0.1080000028014183
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Eye_L",
+    "conservative_gap_m": 0.21739999949932098
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Eye_R",
+    "conservative_gap_m": 0.015500009059906006
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Brow_L",
+    "conservative_gap_m": 0.2094000056385994
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Brow_R",
+    "conservative_gap_m": 0.0952075719833374
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Mouth_Forms",
+    "conservative_gap_m": 0.08000000193715096
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Muzzle_Base",
+    "conservative_gap_m": 0.05300000309944153
+  },
+  {
+    "angle": 0,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Nose",
+    "conservative_gap_m": 0.1080000028014183
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Eye_L",
+    "conservative_gap_m": 0.015500009059906006
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Eye_R",
+    "conservative_gap_m": 0.20720121195201285
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Brow_L",
+    "conservative_gap_m": 0.0952075719833374
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Brow_R",
+    "conservative_gap_m": 0.2027344735017291
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Mouth_Forms",
+    "conservative_gap_m": 0.07547834016656488
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Muzzle_Base",
+    "conservative_gap_m": 0.05025466956430108
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_L",
+    "face": "BP_Nose",
+    "conservative_gap_m": 0.10031883477409864
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Eye_L",
+    "conservative_gap_m": 0.2123787449287751
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Eye_R",
+    "conservative_gap_m": 0.015500009059906006
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Brow_L",
+    "conservative_gap_m": 0.20130606206931884
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Brow_R",
+    "conservative_gap_m": 0.0952075719833374
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Mouth_Forms",
+    "conservative_gap_m": 0.07857993648389866
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Muzzle_Base",
+    "conservative_gap_m": 0.051297400537304465
+  },
+  {
+    "angle": 15,
+    "cheek": "BP_Cheek_R",
+    "face": "BP_Nose",
+    "conservative_gap_m": 0.10754689644228774
+  }
+]
