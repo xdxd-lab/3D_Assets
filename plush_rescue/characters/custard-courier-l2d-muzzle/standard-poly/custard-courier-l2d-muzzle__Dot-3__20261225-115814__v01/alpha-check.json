@@ -1,0 +1,110 @@
+{
+  "muzzle-base-layer.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 37746,
+    "edge": 1339,
+    "before_p99": 3.1410196078431336,
+    "decontaminated_pixels": 0,
+    "white_lift_p99": 3.1410196078431336,
+    "white_lift_max": 5.670588235294118,
+    "bbox": [
+      893,
+      585,
+      1155,
+      778
+    ]
+  },
+  "muzzle-front.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 37746,
+    "edge": 1339,
+    "before_p99": 40.422980392156454,
+    "decontaminated_pixels": 30,
+    "white_lift_p99": 3.7868235294117127,
+    "white_lift_max": 10.494117647058824,
+    "bbox": [
+      893,
+      585,
+      1155,
+      778
+    ]
+  },
+  "muzzle-sniff.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 37746,
+    "edge": 1339,
+    "before_p99": 40.15552941176435,
+    "decontaminated_pixels": 30,
+    "white_lift_p99": 3.457411764705873,
+    "white_lift_max": 9.619607843137254,
+    "bbox": [
+      893,
+      585,
+      1155,
+      778
+    ]
+  },
+  "muzzle-yaw--15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "opaque": 4976,
+    "edge": 493,
+    "before_p99": 73.35999999999999,
+    "decontaminated_pixels": 22,
+    "white_lift_p99": 6.5839999999999845,
+    "white_lift_max": 11.952941176470588,
+    "bbox": [
+      308,
+      219,
+      405,
+      292
+    ]
+  },
+  "muzzle-yaw-15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "opaque": 4981,
+    "edge": 492,
+    "before_p99": 74.34784313725487,
+    "decontaminated_pixels": 22,
+    "white_lift_p99": 6.501529411764645,
+    "white_lift_max": 10.784313725490197,
+    "bbox": [
+      363,
+      219,
+      460,
+      292
+    ]
+  },
+  "nose-layer.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 1675,
+    "edge": 300,
+    "before_p99": 4.649607843137253,
+    "decontaminated_pixels": 0,
+    "white_lift_p99": 4.649607843137253,
+    "white_lift_max": 4.96078431372549,
+    "bbox": [
+      990,
+      587,
+      1058,
+      625
+    ]
+  }
+}

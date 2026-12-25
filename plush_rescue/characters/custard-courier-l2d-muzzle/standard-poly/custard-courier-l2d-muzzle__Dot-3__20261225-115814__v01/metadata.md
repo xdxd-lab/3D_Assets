@@ -1,0 +1,17 @@
+# 奶油色垂耳郵差犬（原創）｜短口鼻動態底層 L2D-120-010
+- [工作單 #312](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/312)，Dot#3，2026-12-25 台北時間。原創奶白口鼻底板＋咖啡圓鼻，沒有嘴線。以 [plush_rescue 角色語彙](https://github.com/xdxd-lab/plush_rescue/blob/872d72b74e895ac5ec4308f8591d38682e14de88/characters.js) 為概念參考；未複製模型、圖包、品牌特徵或第三方素材。公開入庫供 xdxd-lab 協作，不額外授予第三方重用權。
+- Blender 4.3.2，m，+Z 上、+Y 前；GLB 原生 Y-up。2 個可獨立編輯 mesh、2 種材質：奶白 #F6E6C4（316 tris；160 頂點），深咖 #694B37（256 tris；130 頂點）；合計 **572 tris/850 預算**，無外部貼圖。總 W×D×H 158.000×48.527×116.000mm（D 包含頭曲面深差）；鼻面寬40mm、高22mm，凸起約13mm。
+- 口鼻底板裁切實際頭殼的既有三角面，前面偏移 +0.32mm、隱藏背面 -2.5mm，封閉填充，前面光滑法線。這是短鼻的 2.5D 底層，不是厚重口罩；保留 #311 已驗七態嘴線的幾何空間。鼻獨立 morph Sniff 0–1，前端增量3mm、邊緣固定。無嘴部圖案。
+- 底板 pivot (0,.179630682,.70)，像素(1024,696.32)；鼻 pivot=(0,.18946135,.755)，像素(1024,606.208)。以左上為原點；與 #302 共用相機 (0,3,.5)→(0,0,.5)，ortho1.25，Standard/None、曝光0、Gamma1、同柔光設定，Cycles CPU 160 samples，無 OIDN。
+- 正面 2048² RGBA 完整畫布：muzzle-front（合併預覽）、muzzle-sniff（嗅聞）、muzzle-base-layer（底板單獨）、nose-layer（鼻單獨）；±15° 768² 預覽。建議 ArtMesh CC_Muzzle_Base／CC_Nose，ParamNoseSniff 自訂 0–1；順序為頭殼→底板→嘴線與鼻。七種 qa-face-* 是當前已完成頭、雙耳、眼、眉及嘴的實際組合驗證，不是主分層 PNG 或正式遊戲產物。
+- 本套未建立 PSD、正式 Cubism .moc3、整件模型、遊戲整合。鼻及底板獨立可編輯；現有其他零件不更改。
+## 固定參考版本
+重跑 build.py／verify.py 需下載下列 GLB（原檔名）放同目錄；參考純驗證不重新入庫。
+- [custard-courier-brow-l.glb](https://github.com/xdxd-lab/3D_Assets/blob/1054c5610c34b2fca5d72cd20dfaf0fa7ccc221ded36b540ce8645ed042181fb/plush_rescue/characters/custard-courier-l2d-brow-l/standard-poly/custard-courier-l2d-brow-l__Dot-3__20261225-105442__v01/custard-courier-brow-l.glb)
+- [custard-courier-brow-r.glb](https://github.com/xdxd-lab/3D_Assets/blob/1054c5610c34b2fca5d72cd20dfaf0fa7ccc221ded36b540ce8645ed042181fb/plush_rescue/characters/custard-courier-l2d-brow-r/standard-poly/custard-courier-l2d-brow-r__Dot-3__20261225-112220__v01/custard-courier-brow-r.glb)
+- [custard-courier-ear-l.glb](https://github.com/xdxd-lab/3D_Assets/blob/1054c5610c34b2fca5d72cd20dfaf0fa7ccc221ded36b540ce8645ed042181fb/plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/custard-courier-ear-l.glb)
+- [custard-courier-ear-r.glb](https://github.com/xdxd-lab/3D_Assets/blob/1054c5610c34b2fca5d72cd20dfaf0fa7ccc221ded36b540ce8645ed042181fb/plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01/custard-courier-ear-r.glb)
+- [custard-courier-eye-l.glb](https://github.com/xdxd-lab/3D_Assets/blob/1054c5610c34b2fca5d72cd20dfaf0fa7ccc221ded36b540ce8645ed042181fb/plush_rescue/characters/custard-courier-l2d-eye-l/standard-poly/custard-courier-l2d-eye-l__Dot-3__20261225-012333__v01/custard-courier-eye-l.glb)
+- [custard-courier-eye-r.glb](https://github.com/xdxd-lab/3D_Assets/blob/1054c5610c34b2fca5d72cd20dfaf0fa7ccc221ded36b540ce8645ed042181fb/plush_rescue/characters/custard-courier-l2d-eye-r/standard-poly/custard-courier-l2d-eye-r__Dot-3__20261225-015217__v01/custard-courier-eye-r.glb)
+- [custard-courier-head.glb](https://github.com/xdxd-lab/3D_Assets/blob/1054c5610c34b2fca5d72cd20dfaf0fa7ccc221ded36b540ce8645ed042181fb/plush_rescue/characters/custard-courier-l2d-head-base/standard-poly/custard-courier-l2d-head-base__Dot-3__20261225-002606__v01/custard-courier-head.glb)
+- [custard-courier-mouth.glb](https://github.com/xdxd-lab/3D_Assets/blob/1054c5610c34b2fca5d72cd20dfaf0fa7ccc221ded36b540ce8645ed042181fb/plush_rescue/characters/custard-courier-l2d-mouth-forms/standard-poly/custard-courier-l2d-mouth-forms__Dot-3__20261225-022633__v01/custard-courier-mouth.glb)
