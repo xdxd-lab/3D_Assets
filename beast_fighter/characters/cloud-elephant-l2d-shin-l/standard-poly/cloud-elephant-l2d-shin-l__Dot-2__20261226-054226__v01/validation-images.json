@@ -1,0 +1,130 @@
+{
+  "angle-minus15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      411,
+      571,
+      476,
+      679
+    ],
+    "nonzero_alpha": 5882,
+    "partial_alpha": 502,
+    "transparent_border": true,
+    "components": 1
+  },
+  "angle-plus15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      411,
+      571,
+      476,
+      679
+    ],
+    "nonzero_alpha": 5882,
+    "partial_alpha": 502,
+    "transparent_border": true,
+    "components": 1
+  },
+  "front.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      1103,
+      1523,
+      1273,
+      1808
+    ],
+    "nonzero_alpha": 40984,
+    "partial_alpha": 1444,
+    "transparent_border": true,
+    "components": 1
+  },
+  "minus30.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      1033,
+      1518,
+      1264,
+      1786
+    ],
+    "nonzero_alpha": 40972,
+    "partial_alpha": 1435,
+    "transparent_border": true,
+    "components": 1
+  },
+  "plus30.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      1112,
+      1518,
+      1343,
+      1786
+    ],
+    "nonzero_alpha": 40970,
+    "partial_alpha": 1436,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-minus30.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      505,
+      640,
+      657,
+      912
+    ],
+    "nonzero_alpha": 25477,
+    "partial_alpha": 1173,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-neutral.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      531,
+      640,
+      657,
+      922
+    ],
+    "nonzero_alpha": 25537,
+    "partial_alpha": 1173,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-plus30.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      531,
+      640,
+      682,
+      912
+    ],
+    "nonzero_alpha": 25459,
+    "partial_alpha": 1156,
+    "transparent_border": true,
+    "components": 1
+  }
+}
