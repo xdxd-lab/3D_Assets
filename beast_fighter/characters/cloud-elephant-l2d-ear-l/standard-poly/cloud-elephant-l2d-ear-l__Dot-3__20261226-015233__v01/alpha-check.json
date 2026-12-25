@@ -1,0 +1,128 @@
+{
+  "ear-flip-back.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 101556,
+    "edge": 2132,
+    "initial_p99": 5.672235294117651,
+    "corrected": 0,
+    "white_lift_p99": 5.672235294117651,
+    "white_lift_max": 11.529411764705882,
+    "bbox": [
+      1321,
+      371,
+      1668,
+      756
+    ]
+  },
+  "ear-flip-forward.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 101621,
+    "edge": 2133,
+    "initial_p99": 2.9046274509803913,
+    "corrected": 0,
+    "white_lift_p99": 2.9046274509803913,
+    "white_lift_max": 4.392156862745098,
+    "bbox": [
+      1321,
+      361,
+      1668,
+      746
+    ]
+  },
+  "ear-neutral.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 121809,
+    "edge": 2375,
+    "initial_p99": 4.664941176470583,
+    "corrected": 0,
+    "white_lift_p99": 4.664941176470583,
+    "white_lift_max": 7.9372549019607845,
+    "bbox": [
+      1321,
+      326,
+      1668,
+      787
+    ]
+  },
+  "ear-tilt-minus.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 121783,
+    "edge": 2384,
+    "initial_p99": 4.510117647058831,
+    "corrected": 0,
+    "white_lift_p99": 4.510117647058831,
+    "white_lift_max": 7.9372549019607845,
+    "bbox": [
+      1309,
+      381,
+      1679,
+      823
+    ]
+  },
+  "ear-tilt-plus.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 121796,
+    "edge": 2388,
+    "initial_p99": 4.282156862745104,
+    "corrected": 0,
+    "white_lift_p99": 4.282156862745104,
+    "white_lift_max": 7.905882352941177,
+    "bbox": [
+      1289,
+      288,
+      1659,
+      730
+    ]
+  },
+  "ear-yaw--15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "opaque": 16289,
+    "edge": 877,
+    "initial_p99": 7.722352941176472,
+    "corrected": 1,
+    "white_lift_p99": 7.61364705882353,
+    "white_lift_max": 11.87843137254902,
+    "bbox": [
+      490,
+      121,
+      618,
+      296
+    ]
+  },
+  "ear-yaw-15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "opaque": 16278,
+    "edge": 881,
+    "initial_p99": 7.91294117647059,
+    "corrected": 0,
+    "white_lift_p99": 7.91294117647059,
+    "white_lift_max": 11.48235294117647,
+    "bbox": [
+      491,
+      122,
+      619,
+      296
+    ]
+  }
+}
