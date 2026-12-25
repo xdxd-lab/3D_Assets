@@ -1,0 +1,92 @@
+{
+  "qa-flipped.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      309,
+      106,
+      810,
+      460
+    ],
+    "nonzero_alpha": 119327,
+    "partial_alpha": 2573,
+    "transparent_border": true,
+    "white_edge_pixels": 23,
+    "opaque_pixels": 116754
+  },
+  "angle-minus15.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      1323,
+      535,
+      1509,
+      877
+    ],
+    "nonzero_alpha": 35666,
+    "partial_alpha": 1499,
+    "transparent_border": true,
+    "white_edge_pixels": 1,
+    "opaque_pixels": 34167
+  },
+  "qa-neutral.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      306,
+      106,
+      766,
+      460
+    ],
+    "nonzero_alpha": 120890,
+    "partial_alpha": 2519,
+    "transparent_border": true,
+    "white_edge_pixels": 26,
+    "opaque_pixels": 118371
+  },
+  "front.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      1335,
+      535,
+      1531,
+      877
+    ],
+    "nonzero_alpha": 36732,
+    "partial_alpha": 1540,
+    "transparent_border": true,
+    "white_edge_pixels": 3,
+    "opaque_pixels": 35192
+  },
+  "angle-plus15.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      1323,
+      535,
+      1518,
+      877
+    ],
+    "nonzero_alpha": 35676,
+    "partial_alpha": 1516,
+    "transparent_border": true,
+    "white_edge_pixels": 0,
+    "opaque_pixels": 34160
+  }
+}
