@@ -1,0 +1,8 @@
+# 糖霜櫥櫃玻璃門 / Cream cupboard glass
+L2D-120-098 / Workspace #402 / Dot#3 v001.
+Original cream rounded frame, cool mint translucent glass, icing mullions and honey brass handles/hinge leaves. Reference: [pudding_little_kitchen README](https://github.com/xdxd-lab/pudding_little_kitchen/blob/399bce90191b38f51fd444febdbf37c83107e559/README.md), project palette and movable furniture only; no third-party mesh, texture or character IP copied. Original team asset eligible for public intake.
+
+- Closed dimensions XYZ 420 × 50 × 620 mm; pivot Hinge_Z at (0,0,0) on hinge-side front edge and mid-height. Closed bounds X [0,.420], Y [-.050,0], Z [-.310,.310] m; +Z up/+Y front. Frame opening .332×.520 m (rounded), glass inset overlaps frame; pane thickness 6 mm.
+- 7 separate solid meshes, 504 source vertices / 984 triangles, 647 GLB readback vertices (normals split), 3 material instances. No textures. GLB material alphaMode BLEND and baseColorFactor alpha .18 for glass; approximate inexpensive transparency, not physically simulated optical refraction.
+- Root action 24fps frames 1/25/49 closed/+90° around Z/closed; hinge leaves decorative, pivot virtual; attach runtime hinge or rotate root directly. Frame and glass stay rigid. Cabinet fit proxy front at Y=-.055, door thickness begins at -.050, nominal 5 mm clearance. Opening .426×.626 m, cabinet and proxy ceramics not in exported files.
+- Transparent 840² PNG front, three-quarter, rear; 900² fixture closed/open. Original editable source, only cloud Blender 4.3.2. No game or existing asset changed; Unity/browser blend ordering and collision not validated.

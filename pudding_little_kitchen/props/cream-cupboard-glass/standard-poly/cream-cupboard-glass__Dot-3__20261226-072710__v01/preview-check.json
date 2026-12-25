@@ -1,0 +1,72 @@
+{
+  "qa-open-90.png": {
+    "size": [
+      900,
+      900
+    ],
+    "opaque": 373678,
+    "partial": 30348,
+    "alpha_bbox": [
+      130,
+      43,
+      780,
+      803
+    ]
+  },
+  "qa-closed.png": {
+    "size": [
+      900,
+      900
+    ],
+    "opaque": 334222,
+    "partial": 3510,
+    "alpha_bbox": [
+      130,
+      43,
+      651,
+      768
+    ]
+  },
+  "back-side.png": {
+    "size": [
+      840,
+      840
+    ],
+    "opaque": 107855,
+    "partial": 138115,
+    "alpha_bbox": [
+      215,
+      94,
+      616,
+      750
+    ]
+  },
+  "front.png": {
+    "size": [
+      840,
+      840
+    ],
+    "opaque": 97856,
+    "partial": 169044,
+    "alpha_bbox": [
+      206,
+      105,
+      634,
+      735
+    ]
+  },
+  "preview.png": {
+    "size": [
+      840,
+      840
+    ],
+    "opaque": 107954,
+    "partial": 146858,
+    "alpha_bbox": [
+      208,
+      95,
+      625,
+      740
+    ]
+  }
+}
