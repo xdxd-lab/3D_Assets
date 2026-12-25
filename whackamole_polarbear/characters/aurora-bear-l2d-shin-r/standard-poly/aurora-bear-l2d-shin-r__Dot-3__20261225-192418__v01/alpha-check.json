@@ -1,0 +1,92 @@
+{
+  "shin-minus30.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 32936,
+    "edge": 1292,
+    "initial_p99": 6.274352941176456,
+    "corrected": 0,
+    "white_lift_p99": 6.274352941176456,
+    "white_lift_max": 7.811764705882353,
+    "bbox": [
+      779,
+      1523,
+      942,
+      1784
+    ]
+  },
+  "shin-neutral.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 35816,
+    "edge": 1397,
+    "initial_p99": 3.7301960784313684,
+    "corrected": 0,
+    "white_lift_p99": 3.7301960784313684,
+    "white_lift_max": 4.96078431372549,
+    "bbox": [
+      779,
+      1523,
+      942,
+      1808
+    ]
+  },
+  "shin-plus30.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 32934,
+    "edge": 1294,
+    "initial_p99": 3.7450196078431337,
+    "corrected": 0,
+    "white_lift_p99": 3.7450196078431337,
+    "white_lift_max": 6.176470588235294,
+    "bbox": [
+      779,
+      1523,
+      942,
+      1784
+    ]
+  },
+  "shin-yaw--15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "opaque": 4818,
+    "edge": 505,
+    "initial_p99": 2.976470588235294,
+    "corrected": 0,
+    "white_lift_p99": 2.976470588235294,
+    "white_lift_max": 4.588235294117647,
+    "bbox": [
+      293,
+      570,
+      356,
+      679
+    ]
+  },
+  "shin-yaw-15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "opaque": 4818,
+    "edge": 505,
+    "initial_p99": 3.2458039215686267,
+    "corrected": 0,
+    "white_lift_p99": 3.2458039215686267,
+    "white_lift_max": 7.905882352941177,
+    "bbox": [
+      293,
+      570,
+      356,
+      679
+    ]
+  }
+}
