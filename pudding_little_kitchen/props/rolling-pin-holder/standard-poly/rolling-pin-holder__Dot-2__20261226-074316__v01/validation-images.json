@@ -1,0 +1,77 @@
+{
+  "front.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      120,
+      401,
+      904,
+      648
+    ],
+    "opaque": 187104,
+    "partial": 3878,
+    "transparent_border": true
+  },
+  "qa-seated.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      139,
+      311,
+      861,
+      699
+    ],
+    "opaque": 164130,
+    "partial": 3433,
+    "transparent_border": true
+  },
+  "qa-side.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      340,
+      179,
+      843,
+      901
+    ],
+    "opaque": 206327,
+    "partial": 5360,
+    "transparent_border": true
+  },
+  "side.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      353,
+      209,
+      834,
+      872
+    ],
+    "opaque": 116614,
+    "partial": 5074,
+    "transparent_border": true
+  },
+  "three-quarter.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      131,
+      326,
+      851,
+      686
+    ],
+    "opaque": 168231,
+    "partial": 3434,
+    "transparent_border": true
+  }
+}

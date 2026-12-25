@@ -1,0 +1,184 @@
+{
+  "blend": {
+    "meshes": 7,
+    "triangles": 532,
+    "materials": 3,
+    "dims": [
+      0.3199999928474426,
+      0.0829010084271431,
+      0.10000000149011612
+    ],
+    "width": 0.3199999928474426,
+    "rear_wall_y": 0.0,
+    "swept_perimeter_checks": 65880,
+    "min_gap_m": 0.00036875714431516826,
+    "mouth_width_m": 0.05149393957456166,
+    "plate_overlap_m": [
+      0.002901006989181042,
+      0.002901006989181042
+    ],
+    "objects": [
+      {
+        "name": "Wall_Plate",
+        "triangles": 92,
+        "vertices": 48,
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Saddle_Left",
+        "triangles": 132,
+        "vertices": 68,
+        "location": [
+          -0.10499999672174454,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Saddle_Right",
+        "triangles": 132,
+        "vertices": 68,
+        "location": [
+          0.10499999672174454,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Mount_Screw",
+        "triangles": 44,
+        "vertices": 24,
+        "location": [
+          -0.14300000667572021,
+          0.014999999664723873,
+          0.023000000044703484
+        ]
+      },
+      {
+        "name": "Mount_Screw.001",
+        "triangles": 44,
+        "vertices": 24,
+        "location": [
+          -0.14300000667572021,
+          0.014999999664723873,
+          0.07699999958276749
+        ]
+      },
+      {
+        "name": "Mount_Screw.002",
+        "triangles": 44,
+        "vertices": 24,
+        "location": [
+          0.14300000667572021,
+          0.014999999664723873,
+          0.023000000044703484
+        ]
+      },
+      {
+        "name": "Mount_Screw.003",
+        "triangles": 44,
+        "vertices": 24,
+        "location": [
+          0.14300000667572021,
+          0.014999999664723873,
+          0.07699999958276749
+        ]
+      }
+    ]
+  },
+  "glb": {
+    "meshes": 7,
+    "triangles": 532,
+    "materials": 3,
+    "dims": [
+      0.3199999928474426,
+      0.0829010084271431,
+      0.10000000149011612
+    ],
+    "width": 0.3199999928474426,
+    "rear_wall_y": 0.0,
+    "swept_perimeter_checks": 65880,
+    "min_gap_m": 0.00036875714431516826,
+    "mouth_width_m": 0.05149393957456166,
+    "plate_overlap_m": [
+      0.002901006989181042,
+      0.002901006989181042
+    ],
+    "objects": [
+      {
+        "name": "Wall_Plate",
+        "triangles": 92,
+        "vertices": 144,
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Saddle_Left",
+        "triangles": 132,
+        "vertices": 204,
+        "location": [
+          -0.10499999672174454,
+          -0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Saddle_Right",
+        "triangles": 132,
+        "vertices": 204,
+        "location": [
+          0.10499999672174454,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Mount_Screw",
+        "triangles": 44,
+        "vertices": 50,
+        "location": [
+          -0.14300000667572021,
+          0.014999999664723873,
+          0.023000000044703484
+        ]
+      },
+      {
+        "name": "Mount_Screw.001",
+        "triangles": 44,
+        "vertices": 50,
+        "location": [
+          -0.14300000667572021,
+          0.014999999664723873,
+          0.07699999958276749
+        ]
+      },
+      {
+        "name": "Mount_Screw.002",
+        "triangles": 44,
+        "vertices": 50,
+        "location": [
+          0.14300000667572021,
+          0.014999999664723873,
+          0.023000000044703484
+        ]
+      },
+      {
+        "name": "Mount_Screw.003",
+        "triangles": 44,
+        "vertices": 50,
+        "location": [
+          0.14300000667572021,
+          0.014999999664723873,
+          0.07699999958276749
+        ]
+      }
+    ]
+  }
+}
