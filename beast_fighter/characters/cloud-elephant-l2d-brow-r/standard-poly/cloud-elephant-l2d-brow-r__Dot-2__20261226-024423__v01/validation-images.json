@@ -1,0 +1,130 @@
+{
+  "brow-inward.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      819,
+      417,
+      903,
+      443
+    ],
+    "nonzero_alpha": 977,
+    "partial_alpha": 349,
+    "transparent_border": true,
+    "components": 1
+  },
+  "brow-neutral.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      813,
+      421,
+      890,
+      437
+    ],
+    "nonzero_alpha": 895,
+    "partial_alpha": 317,
+    "transparent_border": true,
+    "components": 1
+  },
+  "brow-raised.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      812,
+      383,
+      889,
+      401
+    ],
+    "nonzero_alpha": 909,
+    "partial_alpha": 317,
+    "transparent_border": true,
+    "components": 1
+  },
+  "brow-yaw--15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      283,
+      157,
+      309,
+      165
+    ],
+    "nonzero_alpha": 138,
+    "partial_alpha": 86,
+    "transparent_border": true,
+    "components": 1
+  },
+  "brow-yaw-15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      331,
+      157,
+      362,
+      164
+    ],
+    "nonzero_alpha": 164,
+    "partial_alpha": 98,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-head-brow-inward.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      236,
+      79,
+      532,
+      345
+    ],
+    "nonzero_alpha": 61010,
+    "partial_alpha": 1498,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-head-brow-neutral.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      236,
+      79,
+      532,
+      345
+    ],
+    "nonzero_alpha": 61010,
+    "partial_alpha": 1498,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-head-brow-raised.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      236,
+      79,
+      532,
+      345
+    ],
+    "nonzero_alpha": 61010,
+    "partial_alpha": 1498,
+    "transparent_border": true,
+    "components": 1
+  }
+}
