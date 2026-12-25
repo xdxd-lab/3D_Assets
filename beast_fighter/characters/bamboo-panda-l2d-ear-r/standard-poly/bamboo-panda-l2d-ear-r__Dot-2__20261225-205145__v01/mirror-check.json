@@ -1,0 +1,156 @@
+{
+  "poses": [
+    {
+      "x": -35,
+      "left_y": -25,
+      "right_y": 25,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": -35,
+      "left_y": -12.5,
+      "right_y": 12.5,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": -35,
+      "left_y": 0,
+      "right_y": 0,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": -35,
+      "left_y": 12.5,
+      "right_y": -12.5,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": -35,
+      "left_y": 25,
+      "right_y": -25,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": -17.5,
+      "left_y": -25,
+      "right_y": 25,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": -17.5,
+      "left_y": -12.5,
+      "right_y": 12.5,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": -17.5,
+      "left_y": 0,
+      "right_y": 0,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": -17.5,
+      "left_y": 12.5,
+      "right_y": -12.5,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": -17.5,
+      "left_y": 25,
+      "right_y": -25,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 0,
+      "left_y": -25,
+      "right_y": 25,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 0,
+      "left_y": -12.5,
+      "right_y": 12.5,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 0,
+      "left_y": 0,
+      "right_y": 0,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 0,
+      "left_y": 12.5,
+      "right_y": -12.5,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 0,
+      "left_y": 25,
+      "right_y": -25,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 17.5,
+      "left_y": -25,
+      "right_y": 25,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 17.5,
+      "left_y": -12.5,
+      "right_y": 12.5,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 17.5,
+      "left_y": 0,
+      "right_y": 0,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 17.5,
+      "left_y": 12.5,
+      "right_y": -12.5,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 17.5,
+      "left_y": 25,
+      "right_y": -25,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 35,
+      "left_y": -25,
+      "right_y": 25,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 35,
+      "left_y": -12.5,
+      "right_y": 12.5,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 35,
+      "left_y": 0,
+      "right_y": 0,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 35,
+      "left_y": 12.5,
+      "right_y": -12.5,
+      "mirror_error_m": 0.0
+    },
+    {
+      "x": 35,
+      "left_y": 25,
+      "right_y": -25,
+      "mirror_error_m": 0.0
+    }
+  ],
+  "max_error_m": 0.0,
+  "left_independent_drift_m": 0.0
+}

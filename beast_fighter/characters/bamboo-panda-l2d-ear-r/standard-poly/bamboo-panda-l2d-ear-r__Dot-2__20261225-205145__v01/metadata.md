@@ -1,0 +1,6 @@
+# 竹影小熊貓（新分件版）｜右耳可動層 v001
+- [工作單 #355](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/355)，L2D-120-053。Dot#2 依同批 [#353 左軟圓耳](https://github.com/xdxd-lab/3D_Assets/tree/4ba2bb7978341cd7bb8a974440df45a69ec261c0b117ae286847143f116c7dcb/beast_fighter/characters/bamboo-panda-l2d-ear-l/standard-poly/bamboo-panda-l2d-ear-l__Dot-3__20261225-202449__v01) 鏡像幾何與雙材質；不修改源檔或既有遊戲單耳。原創炭灰杯形耳，無 AVIF、第三方模型或素材抽取。素材公開供 xdxd-lab 協作，未另授第三方使用權。
+- Blender 4.3.2，m、+Z上/+Y前，角色右 X>0（GLB Y-up）；耳根 pivot(.20,0,.87)，圓耳中心(.23,0,.914)，130×69.727×130mm；354頂點、320四角面＋64三角面，704 tris（≤900），外耳#37383B、內耳#626468，2材質、無貼圖。
+- 對應左側鏡像：同 X翻轉、Y傾角相反，右獨立控制不改左耳。ArtMesh BP_Ear_R／ParamEarRFlip、ParamEarRTilt；耳根藏於頭後，內外耳同時轉動（同網格、不同材質）；F1/10/20/30/40/50=中性、X±35°、Y±25°、中性；GLB中性無動畫。耳根像素(696.32,417.792)。
+- 2048²透明 RGBA 完整畫布5姿態，±15°768²；共同正交1.25m，相機(0,3,.5)→(0,0,.5)，小熊貓固定88/48/58W三柔光，Standard/None exposure0 gamma1；Cycles CPU160 adaptive .012。引用頭部僅 QA。
+- 重跑：下載 [#351 固定頭部 GLB](https://github.com/xdxd-lab/3D_Assets/tree/25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c/beast_fighter/characters/bamboo-panda-l2d-head-base/standard-poly/bamboo-panda-l2d-head-base__Dot-3__20261225-052354__v01) 命名 bamboo-panda-head.glb，#353 GLB 命名 reference-left.glb，與 build.py、verify.py、mirror.py、alpha.py 同目錄。Blender background 依次執行前三 script，Python 執行 alpha.py。未驗 Cubism 或遊戲。
