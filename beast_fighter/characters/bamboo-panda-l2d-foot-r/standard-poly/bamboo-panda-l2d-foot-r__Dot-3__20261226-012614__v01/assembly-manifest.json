@@ -1,0 +1,144 @@
+{
+  "reference_commit": "d87a9fed465723f79c406239939382d7f074b641f7078ac628feda80ecdd76d9",
+  "reference_assets": [
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-brow-l/standard-poly/bamboo-panda-l2d-brow-l__Dot-3__20261225-205432__v01/bamboo-panda-brow-l.glb",
+      "sha": "3d46a32da65845316b979a3f6782011287e7322844abe53368c5490f53a65b1c",
+      "size": 26024,
+      "filename": "bamboo-panda-brow-l.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-brow-r/standard-poly/bamboo-panda-l2d-brow-r__Dot-2__20261225-212202__v01/bamboo-panda-brow-r.glb",
+      "sha": "022daee1a7a7aeb4aca932e58d74c33be205dd9778a85686af642c2a69a42c69",
+      "size": 26176,
+      "filename": "bamboo-panda-brow-r.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-cheek-overlay/standard-poly/bamboo-panda-l2d-cheek-overlay__Dot-2__20261225-215129__v01/bamboo-panda-cheeks.glb",
+      "sha": "41c042fe55111fa79e512a848f85e7e54c1c4a522c1f942b55757e6e06047183",
+      "size": 18152,
+      "filename": "bamboo-panda-cheeks.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-ear-l/standard-poly/bamboo-panda-l2d-ear-l__Dot-3__20261225-202449__v01/bamboo-panda-ear-l.glb",
+      "sha": "087963fadbcab5a1c1873e36241b07c3cc1a427c81319f076eb339235821b1cc",
+      "size": 15688,
+      "filename": "bamboo-panda-ear-l.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01/bamboo-panda-ear-r.glb",
+      "sha": "5f9cd910e458cba2f7f3e12eaa44e60d7eced1de10439aa3b1f0a2c4cfac26dd",
+      "size": 15688,
+      "filename": "bamboo-panda-ear-r.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-eye-l/standard-poly/bamboo-panda-l2d-eye-l__Dot-3__20261225-062431__v01/bamboo-panda-eye-l.glb",
+      "sha": "badd7e4935e3d17899240b610afadff54d67679a53a4592b03497d9609c4cf8f",
+      "size": 13164,
+      "filename": "bamboo-panda-eye-l.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-eye-r/standard-poly/bamboo-panda-l2d-eye-r__Dot-3__20261225-065354__v01/bamboo-panda-eye-r.glb",
+      "sha": "2878b3c35855e9a5045cd746dec6fc690b54c6a98864430169cefd94e762b320",
+      "size": 13164,
+      "filename": "bamboo-panda-eye-r.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-foot-l/standard-poly/bamboo-panda-l2d-foot-l__Dot-3__20261226-005341__v01/bamboo-panda-foot-l.glb",
+      "sha": "7947c3c5f3144c27d1ea5730bc717e2838b6d66b82335a4316b10be2fece6a8d",
+      "size": 17028,
+      "filename": "bamboo-panda-foot-l.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-forearm-l/standard-poly/bamboo-panda-l2d-forearm-l__Dot-3__20261225-222421__v01/bamboo-panda-forearm-l.glb",
+      "sha": "cd407e52e834dfead0a54b8c2a6c7eb7d96b31d09b079cd112ec0973bd3dd4a5",
+      "size": 14316,
+      "filename": "bamboo-panda-forearm-l.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-forearm-r/standard-poly/bamboo-panda-l2d-forearm-r__Dot-2__20261225-225244__v01/bamboo-panda-forearm-r.glb",
+      "sha": "ec7fc074b83ea3924257f8c787cf22b83c64e2763e099f11bef487e1a1ac01d9",
+      "size": 14320,
+      "filename": "bamboo-panda-forearm-r.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-hand-l/standard-poly/bamboo-panda-l2d-hand-l__Dot-3__20261225-225201__v01/bamboo-panda-paw-l.glb",
+      "sha": "6c53b8c64a85e356ac0c7008a0fcafe98766c6c80fc6ebe49c7a0a2fa9f124fb",
+      "size": 26744,
+      "filename": "bamboo-panda-paw-l.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-hand-r/standard-poly/bamboo-panda-l2d-hand-r__Dot-2__20261225-231707__v01/bamboo-panda-paw-r.glb",
+      "sha": "8d21fabe3f0959076fe3d3fd153274cb9c7752447058319465e55f420fded320",
+      "size": 26732,
+      "filename": "bamboo-panda-paw-r.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-head-base/standard-poly/bamboo-panda-l2d-head-base__Dot-3__20261225-052354__v01/bamboo-panda-head.glb",
+      "sha": "126387d46d38cd6a51fb15b8a18ade97f96725e7cd754c28a07411a34fc5aaf5",
+      "size": 23228,
+      "filename": "bamboo-panda-head.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-mouth-forms/standard-poly/bamboo-panda-l2d-mouth-forms__Dot-3__20261225-072420__v01/bamboo-panda-mouth.glb",
+      "sha": "83e923fa367c5fbae262c350b7561558b449f7e9d8781686fb33e3bafdc62d87",
+      "size": 47768,
+      "filename": "bamboo-panda-mouth.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-muzzle/standard-poly/bamboo-panda-l2d-muzzle__Dot-3__20261225-212418__v01/bamboo-panda-muzzle.glb",
+      "sha": "8ca3240b2c4689e7ae6d33720e3915a2b7a018fd6c091c67b4892be6e08f23f2",
+      "size": 23616,
+      "filename": "bamboo-panda-muzzle.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01/bamboo-panda-neck.glb",
+      "sha": "a8369277172009fc5afae41ff5eae349c0f023a2f434b4cf52eb975ef2baf2c2",
+      "size": 39964,
+      "filename": "bamboo-panda-neck.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-shin-l/standard-poly/bamboo-panda-l2d-shin-l__Dot-3__20261225-235251__v01/bamboo-panda-shin-l.glb",
+      "sha": "57d74cf078bad95f54b30d9cab14788493dc58da1cbb34207d519e7c6298f70d",
+      "size": 14316,
+      "filename": "bamboo-panda-shin-l.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-shin-r/standard-poly/bamboo-panda-l2d-shin-r__Dot-3__20261226-002337__v01/bamboo-panda-shin-r.glb",
+      "sha": "36580587b6ce8afa113edcbdbdfb725b83ecf757f22fe1dfa050540ccda1e2f6",
+      "size": 14316,
+      "filename": "bamboo-panda-shin-r.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-thigh-l/standard-poly/bamboo-panda-l2d-thigh-l__Dot-3__20261225-232308__v01/bamboo-panda-thigh-l.glb",
+      "sha": "d0c3b82d1905928fc1e8304829a47c4d1feaea6ed57a38e0ff3b0a8374ef97a1",
+      "size": 14316,
+      "filename": "bamboo-panda-thigh-l.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-thigh-r/standard-poly/bamboo-panda-l2d-thigh-r__Dot-2__20261225-234636__v01/bamboo-panda-thigh-r.glb",
+      "sha": "6bc7188f96433133f3daa6586d62964eb6d9bf7a6177dc6bc5fe97ef1bbd4b3c",
+      "size": 14316,
+      "filename": "bamboo-panda-thigh-r.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-torso-base/standard-poly/bamboo-panda-l2d-torso-base__Dot-3__20261225-055254__v01/bamboo-panda-torso.glb",
+      "sha": "c36fe1acbc929404e0d479369e932590dbf80fc753d895098614f9ebdcda76c3",
+      "size": 27840,
+      "filename": "bamboo-panda-torso.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-upper-arm-l/standard-poly/bamboo-panda-l2d-upper-arm-l__Dot-3__20261225-215413__v01/bamboo-panda-upper-arm-l.glb",
+      "sha": "f02746ab485a62cf0e9f4c413060ac8a9656c733c47e31e06a5070d3249f3dbb",
+      "size": 14320,
+      "filename": "bamboo-panda-upper-arm-l.glb"
+    },
+    {
+      "path": "beast_fighter/characters/bamboo-panda-l2d-upper-arm-r/standard-poly/bamboo-panda-l2d-upper-arm-r__Dot-2__20261225-221636__v01/bamboo-panda-upper-arm-r.glb",
+      "sha": "4e7dd305cf9b6e569d0f8ca105820415695ad8f0291aef121afa80fa01c49702",
+      "size": 14320,
+      "filename": "bamboo-panda-upper-arm-r.glb"
+    }
+  ],
+  "notes": "24 work-order pieces; eye-surround markings are not included in this batch. No assembled rig."
+}
