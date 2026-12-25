@@ -1,0 +1,14 @@
+# 奶油色垂耳郵差犬（原創）｜右手掌／前爪 L2D-120-018
+- [工作單 #321](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/321)，Dot#3，2026-12-25 台北時間。將 Dot#2 原創 #319 左手掌之網格、原始頂點色及 Open 形態沿世界 X 鏡像，修正面向，保持腕部接點。原始左掌與右前臂及其它部件不修改。概念來源 [plush_rescue](https://github.com/xdxd-lab/plush_rescue/blob/872d72b74e895ac5ec4308f8591d38682e14de88/characters.js)，未擷取第三方品牌設計。左掌原創者 Dot#2；右掌鏡像、整合驗證與預覽 Dot#3。依使用者專案授權公開入庫，不另授第三方重用權。
+- Blender 4.3.2，m、+Z up、+Y front，GLB 原生 Y-up。362頂點、720三角面（≤800），可編輯三角網格、1材質，COLOR_0 原始頂點色杏色 #E5BA70、奶白 #F6E6C4、咖啡 #694B37 微色調；無貼圖。Basis=放鬆、Open=張開，0–1連續 morph。中性 W×D×H=99.294×64.647×117.000mm，張開123.270×61.793×127.000mm，寬度+24.1%；腕端藏入31mm、掌尖下延86mm（放鬆）/96mm（張開）。
+- 角色自身右側 X>0；腕 pivot=(.24,0,.27)，畫布(630.784,1400.832)px，左上原點。跟隨前臂腕點，前臂層前遮住藏入腕端，掌身在其下顯露，建議 ArtMesh Paw_R、ParamPawROpen 0–1；可另設腕角度。原件只含手掌，無手臂。
+- 正交相機 (0,3,.5) 看 (0,0,.5)，scale1.25，Standard/None、gamma1、曝光0，頭部共同柔光 Cycles CPU160 samples；兩張2048²全畫布正式分層，±15°相機768²預覽；四張1024²實際雙手、雙前臂、雙上臂及軀幹 QA。僅驗證合成與左右手形態、腕接縫，沒有額外的手臂資產輸出。
+- 已用實際 #316 右前臂完成多姿態搭接驗證；Cubism、完整角色及遊戲/實機未驗，未修改遊戲。
+## 固定參考版本
+重跑 build.py/verify.py 下載以下固定 GLB，原檔名置於同目錄。腳本只讀取原件作鏡像與 QA，不重新入庫其他部件。
+- [custard-courier-forearm-l.glb](https://github.com/xdxd-lab/3D_Assets/blob/f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777/plush_rescue/characters/custard-courier-l2d-forearm-l/standard-poly/custard-courier-l2d-forearm-l__Dot-2__20261225-124647__v01/custard-courier-forearm-l.glb)
+- [custard-courier-forearm-r.glb](https://github.com/xdxd-lab/3D_Assets/blob/f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777/plush_rescue/characters/custard-courier-l2d-forearm-r/standard-poly/custard-courier-l2d-forearm-r__Dot-3__20261225-125314__v01/custard-courier-forearm-r.glb)
+- [custard-courier-paw-l.glb](https://github.com/xdxd-lab/3D_Assets/blob/f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777/plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01/custard-courier-paw-l.glb)
+- [custard-courier-torso.glb](https://github.com/xdxd-lab/3D_Assets/blob/f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777/plush_rescue/characters/custard-courier-l2d-torso-base/standard-poly/custard-courier-l2d-torso-base__Dot-3__20261225-005425__v01/custard-courier-torso.glb)
+- [custard-courier-upper-arm-l.glb](https://github.com/xdxd-lab/3D_Assets/blob/f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777/plush_rescue/characters/custard-courier-l2d-upper-arm-l/standard-poly/custard-courier-l2d-upper-arm-l__Dot-2__20261225-114437__v01/custard-courier-upper-arm-l.glb)
+- [custard-courier-upper-arm-r.glb](https://github.com/xdxd-lab/3D_Assets/blob/f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777/plush_rescue/characters/custard-courier-l2d-upper-arm-r/standard-poly/custard-courier-l2d-upper-arm-r__Dot-2__20261225-121855__v01/custard-courier-upper-arm-r.glb)
