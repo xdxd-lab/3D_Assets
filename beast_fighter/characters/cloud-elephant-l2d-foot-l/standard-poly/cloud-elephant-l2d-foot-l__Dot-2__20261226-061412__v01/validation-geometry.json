@@ -1,0 +1,180 @@
+{
+  "triangles": 648,
+  "vertices": 326,
+  "faces": 342,
+  "edges": 666,
+  "pivot": [
+    -0.10000000149011612,
+    0.0,
+    0.05000000074505806
+  ],
+  "pivot_px_top_left": [
+    1187.840087890625,
+    1761.2803649902344
+  ],
+  "dimensions_m": [
+    0.12576471269130707,
+    0.1406647264957428,
+    0.0820000022649765
+  ],
+  "neutral_sole_vertices": 19,
+  "neutral_ground_z_m": 0.0,
+  "poses": [
+    {
+      "axis": "X",
+      "angle_deg": -30,
+      "actual_shin_overlap_vertices": 115,
+      "min_z_m": -0.0337933748960495
+    },
+    {
+      "axis": "X",
+      "angle_deg": -25,
+      "actual_shin_overlap_vertices": 117,
+      "min_z_m": -0.028771772980690002
+    },
+    {
+      "axis": "X",
+      "angle_deg": -20,
+      "actual_shin_overlap_vertices": 117,
+      "min_z_m": -0.023573782294988632
+    },
+    {
+      "axis": "X",
+      "angle_deg": -15,
+      "actual_shin_overlap_vertices": 115,
+      "min_z_m": -0.018020687624812126
+    },
+    {
+      "axis": "X",
+      "angle_deg": -10,
+      "actual_shin_overlap_vertices": 115,
+      "min_z_m": -0.012473979033529758
+    },
+    {
+      "axis": "X",
+      "angle_deg": -5,
+      "actual_shin_overlap_vertices": 113,
+      "min_z_m": -0.006451805122196674
+    },
+    {
+      "axis": "X",
+      "angle_deg": 0,
+      "actual_shin_overlap_vertices": 117,
+      "min_z_m": 0.0
+    },
+    {
+      "axis": "X",
+      "angle_deg": 5,
+      "actual_shin_overlap_vertices": 115,
+      "min_z_m": -0.0020940867252647877
+    },
+    {
+      "axis": "X",
+      "angle_deg": 10,
+      "actual_shin_overlap_vertices": 111,
+      "min_z_m": -0.0037917066365480423
+    },
+    {
+      "axis": "X",
+      "angle_deg": 15,
+      "actual_shin_overlap_vertices": 109,
+      "min_z_m": -0.005079938564449549
+    },
+    {
+      "axis": "X",
+      "angle_deg": 20,
+      "actual_shin_overlap_vertices": 107,
+      "min_z_m": -0.006070826202630997
+    },
+    {
+      "axis": "X",
+      "angle_deg": 25,
+      "actual_shin_overlap_vertices": 109,
+      "min_z_m": -0.0069924695417284966
+    },
+    {
+      "axis": "X",
+      "angle_deg": 30,
+      "actual_shin_overlap_vertices": 107,
+      "min_z_m": -0.007480364292860031
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -30,
+      "actual_shin_overlap_vertices": 113,
+      "min_z_m": -0.017509981989860535
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -25,
+      "actual_shin_overlap_vertices": 113,
+      "min_z_m": -0.015219831839203835
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -20,
+      "actual_shin_overlap_vertices": 112,
+      "min_z_m": -0.012729136273264885
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -15,
+      "actual_shin_overlap_vertices": 112,
+      "min_z_m": -0.009943148121237755
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -10,
+      "actual_shin_overlap_vertices": 112,
+      "min_z_m": -0.007054555229842663
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -5,
+      "actual_shin_overlap_vertices": 116,
+      "min_z_m": -0.0037317429669201374
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 0,
+      "actual_shin_overlap_vertices": 117,
+      "min_z_m": 0.0
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 5,
+      "actual_shin_overlap_vertices": 116,
+      "min_z_m": -0.0037317429669201374
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 10,
+      "actual_shin_overlap_vertices": 112,
+      "min_z_m": -0.007054555229842663
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 15,
+      "actual_shin_overlap_vertices": 112,
+      "min_z_m": -0.009943148121237755
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 20,
+      "actual_shin_overlap_vertices": 112,
+      "min_z_m": -0.012729136273264885
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 25,
+      "actual_shin_overlap_vertices": 113,
+      "min_z_m": -0.015219831839203835
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 30,
+      "actual_shin_overlap_vertices": 113,
+      "min_z_m": -0.017509981989860535
+    }
+  ]
+}

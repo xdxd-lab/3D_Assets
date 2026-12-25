@@ -1,0 +1,2592 @@
+{
+  "blend": {
+    "triangles": 648,
+    "dimensions_m": [
+      0.12576471269130707,
+      0.1406647339463234,
+      0.0820000022649765
+    ],
+    "pivot": [
+      -0.10000000149011612,
+      0.0,
+      0.05000000074505806
+    ],
+    "fixed_ground": [
+      {
+        "yaw_deg": 0,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 15,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 30,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 45,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 60,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 75,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 90,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 105,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 120,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 135,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 150,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 165,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 180,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 195,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 210,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 225,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 240,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 255,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 270,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 285,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 300,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 315,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 330,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 345,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      }
+    ],
+    "ankle_poses": [
+      {
+        "axis": "X",
+        "deg": -30,
+        "overlap": 0.0562593936920166,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -28,
+        "overlap": 0.05620408058166504,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -26,
+        "overlap": 0.05618923902511597,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -24,
+        "overlap": 0.05621391534805298,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -22,
+        "overlap": 0.05627703666687012,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -20,
+        "overlap": 0.05637800693511963,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -18,
+        "overlap": 0.056516289710998535,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -16,
+        "overlap": 0.05669194459915161,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -14,
+        "overlap": 0.05673891305923462,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -12,
+        "overlap": 0.05658233165740967,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -10,
+        "overlap": 0.05641913414001465,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -8,
+        "overlap": 0.0563008189201355,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -6,
+        "overlap": 0.05622541904449463,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -4,
+        "overlap": 0.056191444396972656,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -2,
+        "overlap": 0.05619722604751587,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 0,
+        "overlap": 0.05624204874038696,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 2,
+        "overlap": 0.05619722604751587,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 4,
+        "overlap": 0.056191444396972656,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 6,
+        "overlap": 0.05622541904449463,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 8,
+        "overlap": 0.0563008189201355,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 10,
+        "overlap": 0.05641913414001465,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 12,
+        "overlap": 0.05658233165740967,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 14,
+        "overlap": 0.05673891305923462,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 16,
+        "overlap": 0.05669194459915161,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 18,
+        "overlap": 0.056516289710998535,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 20,
+        "overlap": 0.05637800693511963,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 22,
+        "overlap": 0.05627703666687012,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 24,
+        "overlap": 0.05621391534805298,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 26,
+        "overlap": 0.05618923902511597,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 28,
+        "overlap": 0.05620408058166504,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 30,
+        "overlap": 0.0562593936920166,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -30,
+        "overlap": 0.056526899337768555,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -28,
+        "overlap": 0.05645251274108887,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -26,
+        "overlap": 0.0564194917678833,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -24,
+        "overlap": 0.0564265251159668,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -22,
+        "overlap": 0.05647248029708862,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -20,
+        "overlap": 0.0565565824508667,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -18,
+        "overlap": 0.0566784143447876,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -16,
+        "overlap": 0.056693315505981445,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -14,
+        "overlap": 0.05662506818771362,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -12,
+        "overlap": 0.05651193857192993,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -10,
+        "overlap": 0.05643683671951294,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -8,
+        "overlap": 0.05636042356491089,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -6,
+        "overlap": 0.056299567222595215,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -4,
+        "overlap": 0.05627596378326416,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -2,
+        "overlap": 0.05626040697097778,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 0,
+        "overlap": 0.05624204874038696,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 2,
+        "overlap": 0.05626040697097778,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 4,
+        "overlap": 0.05627596378326416,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 6,
+        "overlap": 0.056299567222595215,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 8,
+        "overlap": 0.05636042356491089,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 10,
+        "overlap": 0.05643683671951294,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 12,
+        "overlap": 0.05651193857192993,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 14,
+        "overlap": 0.05662506818771362,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 16,
+        "overlap": 0.056693315505981445,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 18,
+        "overlap": 0.0566784143447876,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 20,
+        "overlap": 0.0565565824508667,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 22,
+        "overlap": 0.05647248029708862,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 24,
+        "overlap": 0.0564265251159668,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 26,
+        "overlap": 0.0564194917678833,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 28,
+        "overlap": 0.05645251274108887,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 30,
+        "overlap": 0.056526899337768555,
+        "rays": 49
+      }
+    ],
+    "chain_poses": [
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625939881429076,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637779226526618,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641909083351493,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056241854559630156,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641909083351493,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056377710308879614,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625939881429076,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0565269342623651,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655660247430205,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564368343912065,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056241854559630156,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564368343912065,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056556500028818846,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056526831816881895,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0562593147624284,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056377871660515666,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641903239302337,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624199588783085,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641903239302337,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637792753987014,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0562593147624284,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056526925414800644,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056556480238214135,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643686139956117,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624199588783085,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643679527565837,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655648233368993,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05652692564763129,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625942850019783,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637787684099749,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641903087962419,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056241997866891325,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641903087962419,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637787684099749,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056259308592416346,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05652700527571142,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655653844587505,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643682391382754,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056241997866891325,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643682391382754,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655684822704643,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05652707192348316,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0562593936920166,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637800693511963,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564190149307251,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624204874038696,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564190149307251,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637800693511963,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0562593936920166,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056526899337768555,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0565565824508667,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643683671951294,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624204874038696,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643683671951294,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0565565824508667,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056526899337768555,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625925346976146,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0563778217183426,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564189757569693,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624194274423644,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564189757569693,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0563778217183426,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625937337754294,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05652707064291462,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655666667735204,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643676879117265,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624194274423644,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643676879117265,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056556415918748826,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056526882806792855,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056259248638525605,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056377739645540714,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056418966269120574,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624194000847638,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056418966269120574,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056377739645540714,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056259248638525605,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056526925414800644,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056556736351922154,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643672915175557,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624194000847638,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643672915175557,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655648047104478,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05652692564763129,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0562595478259027,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056378140579909086,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641923984512687,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056242003571242094,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641923984512687,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056378140579909086,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625948077067733,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0565269491635263,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655661737546325,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643698340281844,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056242003571242094,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564368492923677,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655661737546325,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0565269491635263,
+        "rays": 49
+      }
+    ]
+  },
+  "glb": {
+    "triangles": 648,
+    "dimensions_m": [
+      0.12576471269130707,
+      0.1406647339463234,
+      0.0820000022649765
+    ],
+    "pivot": [
+      -0.10000000149011612,
+      0.0,
+      0.05000000074505806
+    ],
+    "fixed_ground": [
+      {
+        "yaw_deg": 0,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 15,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 30,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 45,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 60,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 75,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 90,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 105,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 120,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 135,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 150,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 165,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 180,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 195,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 210,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 225,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 240,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 255,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 270,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 285,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 300,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 315,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 330,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      },
+      {
+        "yaw_deg": 345,
+        "ground_z_m": 0.0,
+        "contact_vertices": 19
+      }
+    ],
+    "ankle_poses": [
+      {
+        "axis": "X",
+        "deg": -30,
+        "overlap": 0.0562593936920166,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -28,
+        "overlap": 0.05620408058166504,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -26,
+        "overlap": 0.05618929862976074,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -24,
+        "overlap": 0.056213974952697754,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -22,
+        "overlap": 0.05627709627151489,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -20,
+        "overlap": 0.05637800693511963,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -18,
+        "overlap": 0.056516289710998535,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -16,
+        "overlap": 0.05669194459915161,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -14,
+        "overlap": 0.05673891305923462,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -12,
+        "overlap": 0.05658227205276489,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -10,
+        "overlap": 0.05641913414001465,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -8,
+        "overlap": 0.0563008189201355,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -6,
+        "overlap": 0.05622541904449463,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -4,
+        "overlap": 0.056191444396972656,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": -2,
+        "overlap": 0.05619722604751587,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 0,
+        "overlap": 0.05624204874038696,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 2,
+        "overlap": 0.05619722604751587,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 4,
+        "overlap": 0.056191444396972656,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 6,
+        "overlap": 0.05622541904449463,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 8,
+        "overlap": 0.0563008189201355,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 10,
+        "overlap": 0.05641913414001465,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 12,
+        "overlap": 0.05658227205276489,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 14,
+        "overlap": 0.05673891305923462,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 16,
+        "overlap": 0.05669194459915161,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 18,
+        "overlap": 0.056516289710998535,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 20,
+        "overlap": 0.05637800693511963,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 22,
+        "overlap": 0.05627709627151489,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 24,
+        "overlap": 0.056213974952697754,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 26,
+        "overlap": 0.05618929862976074,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 28,
+        "overlap": 0.05620408058166504,
+        "rays": 49
+      },
+      {
+        "axis": "X",
+        "deg": 30,
+        "overlap": 0.0562593936920166,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -30,
+        "overlap": 0.056526899337768555,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -28,
+        "overlap": 0.05645251274108887,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -26,
+        "overlap": 0.0564194917678833,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -24,
+        "overlap": 0.0564265251159668,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -22,
+        "overlap": 0.05647236108779907,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -20,
+        "overlap": 0.0565565824508667,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -18,
+        "overlap": 0.0566784143447876,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -16,
+        "overlap": 0.056693315505981445,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -14,
+        "overlap": 0.05662506818771362,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -12,
+        "overlap": 0.056511878967285156,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -10,
+        "overlap": 0.05643683671951294,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -8,
+        "overlap": 0.05636042356491089,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -6,
+        "overlap": 0.056299567222595215,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -4,
+        "overlap": 0.05627596378326416,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": -2,
+        "overlap": 0.05626040697097778,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 0,
+        "overlap": 0.05624204874038696,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 2,
+        "overlap": 0.05626040697097778,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 4,
+        "overlap": 0.05627596378326416,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 6,
+        "overlap": 0.056299567222595215,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 8,
+        "overlap": 0.05636042356491089,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 10,
+        "overlap": 0.05643683671951294,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 12,
+        "overlap": 0.056511878967285156,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 14,
+        "overlap": 0.05662506818771362,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 16,
+        "overlap": 0.056693315505981445,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 18,
+        "overlap": 0.0566784143447876,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 20,
+        "overlap": 0.0565565824508667,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 22,
+        "overlap": 0.05647236108779907,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 24,
+        "overlap": 0.0564265251159668,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 26,
+        "overlap": 0.0564194917678833,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 28,
+        "overlap": 0.05645251274108887,
+        "rays": 49
+      },
+      {
+        "axis": "Y",
+        "deg": 30,
+        "overlap": 0.056526899337768555,
+        "rays": 49
+      }
+    ],
+    "chain_poses": [
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625933175906539,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056377924513071775,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641909083351493,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056241854559630156,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641909083351493,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056377924513071775,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625933175906539,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0565269342623651,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655660247430205,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564368343912065,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056241854559630156,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643676733598113,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056556500028818846,
+        "rays": 49
+      },
+      {
+        "knee": -30,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056526831816881895,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0562593147624284,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637792753987014,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641903239302337,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624199588783085,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641903239302337,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056377871660515666,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056259258883073926,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05652699153870344,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056556480238214135,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643686139956117,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624199588783085,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643679527565837,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655648233368993,
+        "rays": 49
+      },
+      {
+        "knee": -20,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05652692564763129,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625942850019783,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637787684099749,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641903087962419,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056241997866891325,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641903087962419,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637787684099749,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056259308592416346,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05652700527571142,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655672057764605,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643682391382754,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056241997866891325,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643682391382754,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655684822704643,
+        "rays": 49
+      },
+      {
+        "knee": -10,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05652707192348316,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0562593936920166,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637800693511963,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564190149307251,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624204874038696,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564190149307251,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637800693511963,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0562593936920166,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056526899337768555,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0565565824508667,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643683671951294,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624204874038696,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643683671951294,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0565565824508667,
+        "rays": 49
+      },
+      {
+        "knee": 0,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056526899337768555,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625925346976146,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0563778217183426,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564189757569693,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624194274423644,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564189757569693,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0563778217183426,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625937337754294,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05652707064291462,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655666667735204,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643676879117265,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624194274423644,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643676879117265,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056556415918748826,
+        "rays": 49
+      },
+      {
+        "knee": 10,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056526882806792855,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625931639224291,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637780553661287,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056418966269120574,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624194000847638,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056418966269120574,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05637780553661287,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625931639224291,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056526925414800644,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056556736351922154,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643672915175557,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05624194000847638,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643672915175557,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655648047104478,
+        "rays": 49
+      },
+      {
+        "knee": 20,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05652692564763129,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0562595478259027,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056378140579909086,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641923984512687,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056242003571242094,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05641923984512687,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056378140579909086,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "X",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05625948077067733,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": -30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0565269491635263,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": -20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655661737546325,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": -10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05643698340281844,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": 0,
+        "anchor_error_m": 0.0,
+        "overlap": 0.056242003571242094,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": 10,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0564368492923677,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": 20,
+        "anchor_error_m": 0.0,
+        "overlap": 0.05655661737546325,
+        "rays": 49
+      },
+      {
+        "knee": 30,
+        "axis": "Y",
+        "ankle": 30,
+        "anchor_error_m": 0.0,
+        "overlap": 0.0565269491635263,
+        "rays": 49
+      }
+    ]
+  }
+}
