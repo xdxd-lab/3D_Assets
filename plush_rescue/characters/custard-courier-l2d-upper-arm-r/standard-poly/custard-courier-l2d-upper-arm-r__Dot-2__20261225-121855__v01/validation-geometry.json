@@ -1,0 +1,163 @@
+{
+  "triangles": 720,
+  "vertices": 362,
+  "faces": 380,
+  "material_count": 1,
+  "dimensions_m": [
+    0.14002114534378052,
+    0.09776470810174942,
+    0.22956609725952148
+  ],
+  "shoulder_m": [
+    0.18000000715255737,
+    0.0,
+    0.5699999928474426
+  ],
+  "elbow_m": [
+    0.22499999403953552,
+    0.0,
+    0.4000000059604645
+  ],
+  "joint_distance_m": 0.1758550383085207,
+  "shoulder_px": [
+    729.0879516601562,
+    909.3125
+  ],
+  "elbow_px": [
+    655.3600463867188,
+    1187.8404541015625
+  ],
+  "manifold_edges": 740,
+  "pose_overlap": [
+    {
+      "angle_y_deg": -30,
+      "torso_overlap_vertices": 37,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.30397114157676697,
+        0.0,
+        0.4452756643295288
+      ]
+    },
+    {
+      "angle_y_deg": -25,
+      "torso_overlap_vertices": 42,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.2926289439201355,
+        0.0,
+        0.4349455237388611
+      ]
+    },
+    {
+      "angle_y_deg": -20,
+      "torso_overlap_vertices": 42,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.28042957186698914,
+        0.0,
+        0.4256431460380554
+      ]
+    },
+    {
+      "angle_y_deg": -15,
+      "torso_overlap_vertices": 47,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.26746588945388794,
+        0.0,
+        0.4174394905567169
+      ]
+    },
+    {
+      "angle_y_deg": -10,
+      "torso_overlap_vertices": 49,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.2538365423679352,
+        0.0,
+        0.41039684414863586
+      ]
+    },
+    {
+      "angle_y_deg": -5,
+      "torso_overlap_vertices": 56,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.23964522778987885,
+        0.0,
+        0.4045689105987549
+      ]
+    },
+    {
+      "angle_y_deg": 0,
+      "torso_overlap_vertices": 64,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.22499999403953552,
+        0.0,
+        0.4000000059604645
+      ]
+    },
+    {
+      "angle_y_deg": 5,
+      "torso_overlap_vertices": 75,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.210012286901474,
+        0.0,
+        0.3967249095439911
+      ]
+    },
+    {
+      "angle_y_deg": 10,
+      "torso_overlap_vertices": 89,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.19479615986347198,
+        0.0,
+        0.39476853609085083
+      ]
+    },
+    {
+      "angle_y_deg": 15,
+      "torso_overlap_vertices": 113,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.17946742475032806,
+        0.0,
+        0.39414575695991516
+      ]
+    },
+    {
+      "angle_y_deg": 20,
+      "torso_overlap_vertices": 140,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.16414274275302887,
+        0.0,
+        0.3948613703250885
+      ]
+    },
+    {
+      "angle_y_deg": 25,
+      "torso_overlap_vertices": 174,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.14893874526023865,
+        0.0,
+        0.3969098627567291
+      ]
+    },
+    {
+      "angle_y_deg": 30,
+      "torso_overlap_vertices": 198,
+      "forearm_overlap_vertices": 61,
+      "elbow_world": [
+        0.13397113978862762,
+        0.0,
+        0.40027570724487305
+      ]
+    }
+  ]
+}

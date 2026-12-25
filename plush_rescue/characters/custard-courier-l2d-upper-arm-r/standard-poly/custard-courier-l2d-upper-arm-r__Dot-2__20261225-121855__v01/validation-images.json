@@ -1,0 +1,128 @@
+{
+  "angle-minus15.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      601,
+      858,
+      829,
+      1237
+    ],
+    "nonzero_alpha": 59680,
+    "partial_alpha": 1759,
+    "opaque_pixels": 57921,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  },
+  "angle-plus15.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      601,
+      858,
+      829,
+      1237
+    ],
+    "nonzero_alpha": 59680,
+    "partial_alpha": 1759,
+    "opaque_pixels": 57921,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  },
+  "front.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      588,
+      858,
+      820,
+      1236
+    ],
+    "nonzero_alpha": 60493,
+    "partial_alpha": 1749,
+    "opaque_pixels": 58744,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  },
+  "qa-minus30.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      185,
+      372,
+      660,
+      717
+    ],
+    "nonzero_alpha": 99694,
+    "partial_alpha": 2354,
+    "opaque_pixels": 97340,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  },
+  "qa-neutral.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      286,
+      372,
+      660,
+      717
+    ],
+    "nonzero_alpha": 97670,
+    "partial_alpha": 2151,
+    "opaque_pixels": 95519,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  },
+  "qa-pair.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      294,
+      372,
+      730,
+      717
+    ],
+    "nonzero_alpha": 104182,
+    "partial_alpha": 2169,
+    "opaque_pixels": 102013,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  },
+  "qa-plus30.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      319,
+      372,
+      660,
+      717
+    ],
+    "nonzero_alpha": 86567,
+    "partial_alpha": 1709,
+    "opaque_pixels": 84858,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  }
+}
