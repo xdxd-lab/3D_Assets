@@ -1,0 +1,130 @@
+{
+  "arm-minus30.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      431,
+      794,
+      812,
+      1176
+    ],
+    "nonzero_alpha": 81600,
+    "partial_alpha": 2193,
+    "transparent_border": true,
+    "components": 1
+  },
+  "arm-neutral.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      546,
+      812,
+      828,
+      1243
+    ],
+    "nonzero_alpha": 81600,
+    "partial_alpha": 2183,
+    "transparent_border": true,
+    "components": 1
+  },
+  "arm-plus30.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      565,
+      812,
+      849,
+      1243
+    ],
+    "nonzero_alpha": 81594,
+    "partial_alpha": 2180,
+    "transparent_border": true,
+    "components": 1
+  },
+  "arm-yaw--15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      209,
+      304,
+      314,
+      467
+    ],
+    "nonzero_alpha": 11538,
+    "partial_alpha": 723,
+    "transparent_border": true,
+    "components": 1
+  },
+  "arm-yaw-15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      209,
+      304,
+      314,
+      467
+    ],
+    "nonzero_alpha": 11538,
+    "partial_alpha": 723,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-arm-minus30.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      188,
+      110,
+      755,
+      722
+    ],
+    "nonzero_alpha": 245120,
+    "partial_alpha": 4235,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-arm-neutral.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      268,
+      110,
+      755,
+      722
+    ],
+    "nonzero_alpha": 243220,
+    "partial_alpha": 4028,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-arm-plus30.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      269,
+      110,
+      755,
+      722
+    ],
+    "nonzero_alpha": 233972,
+    "partial_alpha": 3744,
+    "transparent_border": true,
+    "components": 1
+  }
+}
