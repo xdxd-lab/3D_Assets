@@ -1,0 +1,35 @@
+{
+  "blend_triangles": 720,
+  "blend_materials": 1,
+  "blend_dimensions": [
+    0.11705882102251053,
+    0.10964705795049667,
+    0.2070000022649765
+  ],
+  "blend_pivot": [
+    -0.10000000149011612,
+    0.0,
+    0.2800000011920929
+  ],
+  "pose_range": [
+    -30,
+    30
+  ],
+  "actual_torso_overlap_min": 101,
+  "knee_proxy_overlap_min": 81,
+  "glb_triangles": 720,
+  "glb_materials": 1,
+  "glb_dimensions": [
+    0.11705882102251053,
+    0.10964705795049667,
+    0.2070000022649765
+  ],
+  "glb_pivot": [
+    -0.10000000149011612,
+    -0.0,
+    0.2800000011920929
+  ],
+  "glb_meshes": 1,
+  "glb_color": true,
+  "glb_version": 2
+}

@@ -1,0 +1,164 @@
+{
+  "triangles": 720,
+  "vertices": 362,
+  "faces": 380,
+  "material_count": 1,
+  "dimensions_m": [
+    0.11705882102251053,
+    0.10964705795049667,
+    0.2070000022649765
+  ],
+  "hip_m": [
+    -0.10000000149011612,
+    0.0,
+    0.2800000011920929
+  ],
+  "knee_m": [
+    -0.10000000149011612,
+    0.0,
+    0.1599999964237213
+  ],
+  "joint_distance_m": 0.12000000284984705,
+  "hip_px": [
+    1187.840087890625,
+    1384.4483642578125
+  ],
+  "knee_px": [
+    1187.840087890625,
+    1581.0563354492188
+  ],
+  "manifold_edges": 740,
+  "pose_overlap": [
+    {
+      "angle_y_deg": -30,
+      "torso_overlap_vertices": 109,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.03999999910593033,
+        0.0,
+        0.1760769486427307
+      ]
+    },
+    {
+      "angle_y_deg": -25,
+      "torso_overlap_vertices": 108,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.049285806715488434,
+        0.0,
+        0.1712430715560913
+      ]
+    },
+    {
+      "angle_y_deg": -20,
+      "torso_overlap_vertices": 108,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.05895758420228958,
+        0.0,
+        0.16723687946796417
+      ]
+    },
+    {
+      "angle_y_deg": -15,
+      "torso_overlap_vertices": 104,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.06894171237945557,
+        0.0,
+        0.1640889048576355
+      ]
+    },
+    {
+      "angle_y_deg": -10,
+      "torso_overlap_vertices": 104,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.07916221767663956,
+        0.0,
+        0.1618230640888214
+      ]
+    },
+    {
+      "angle_y_deg": -5,
+      "torso_overlap_vertices": 103,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.08954131603240967,
+        0.0,
+        0.16045662760734558
+      ]
+    },
+    {
+      "angle_y_deg": 0,
+      "torso_overlap_vertices": 106,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.10000000149011612,
+        0.0,
+        0.1599999964237213
+      ]
+    },
+    {
+      "angle_y_deg": 5,
+      "torso_overlap_vertices": 103,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.11045868694782257,
+        0.0,
+        0.16045662760734558
+      ]
+    },
+    {
+      "angle_y_deg": 10,
+      "torso_overlap_vertices": 108,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.12083778530359268,
+        0.0,
+        0.1618230640888214
+      ]
+    },
+    {
+      "angle_y_deg": 15,
+      "torso_overlap_vertices": 103,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.13105829060077667,
+        0.0,
+        0.1640889048576355
+      ]
+    },
+    {
+      "angle_y_deg": 20,
+      "torso_overlap_vertices": 103,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.14104241132736206,
+        0.0,
+        0.16723687946796417
+      ]
+    },
+    {
+      "angle_y_deg": 25,
+      "torso_overlap_vertices": 108,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.1507141888141632,
+        0.0,
+        0.1712430715560913
+      ]
+    },
+    {
+      "angle_y_deg": 30,
+      "torso_overlap_vertices": 101,
+      "knee_proxy_overlap_vertices": 81,
+      "knee_world": [
+        -0.1599999964237213,
+        0.0,
+        0.1760769486427307
+      ]
+    }
+  ],
+  "torso_copy_max_vertex_error_m": 0.0
+}
