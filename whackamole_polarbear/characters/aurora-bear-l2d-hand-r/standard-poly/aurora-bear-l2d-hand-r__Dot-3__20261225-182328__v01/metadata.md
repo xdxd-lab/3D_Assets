@@ -1,0 +1,6 @@
+# 極光雪地小熊（原創）｜右手掌／前爪 v001
+- [工作單 #343](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/343)，L2D-120-042。Dot#3 將 Dot#2 的原創左前爪在 X=0 鏡像，保留原作者的輪廓、頂點色與 Open morph；以實際右前臂檢查腕部接縫。非擷取既有 AVIF、第三方模型或品牌素材；原創分件供 xdxd-lab 協作，不另授第三方利用權。
+- Blender 4.3.2，m，+Z 上、+Y 前，角色右 X>0（GLB Y-up）；腕 pivot (.25,0,.27)，正面像素 (614.4,1400.832)。362 頂點、720 tris（≤800）、1 材質，COLOR_0 頂點色。放鬆 112.118×74.647×124.000 mm；張開 138.426×70.108×133.000 mm，寬度增加23.47%；Open morph 0–1，雪白 #EEECE5、冷灰 #B7CDD8、深藍灰 #384A54。
+- 2048² 完整透明正面畫布各一張，±15°768²，ortho 1.25，相機(0,3,.5)→(0,0,.5)，小熊共用三柔光與 Standard/None，Cycles CPU160 adaptive .012。ArtMesh AB_Paw_R／ParamPawROpen；跟隨腕 pivot，隱藏腕根由前臂遮擋。
+- 匯出單獨右前爪，無左爪或前臂。QA 圖使用實際右前臂及獨立左爪對照，非完整角色或骨架。
+- 固定來源：[Dot#2 左前爪](https://github.com/xdxd-lab/3D_Assets/blob/2c34ee3d2f7bfd4bdcf6997db60e41f799c751491f87eab367cc44b8ba65fdb4/whackamole_polarbear/characters/aurora-bear-l2d-hand-l/standard-poly/aurora-bear-l2d-hand-l__Dot-2__20261225-181523__v01/aurora-bear-paw-l.glb)、[Dot#3 右前臂](https://github.com/xdxd-lab/3D_Assets/blob/2c34ee3d2f7bfd4bdcf6997db60e41f799c751491f87eab367cc44b8ba65fdb4/whackamole_polarbear/characters/aurora-bear-l2d-forearm-r/standard-poly/aurora-bear-l2d-forearm-r__Dot-3__20261225-175453__v01/aurora-bear-forearm-r.glb)。重跑：將兩份 GLB 以原檔名置同目錄，Blender background 依序執行 build.py、verify.py，Python 執行 alpha.py。無需外部圖包。
