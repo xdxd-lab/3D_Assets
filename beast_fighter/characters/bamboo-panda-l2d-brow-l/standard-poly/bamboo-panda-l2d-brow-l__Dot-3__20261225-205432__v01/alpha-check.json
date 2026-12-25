@@ -1,0 +1,77 @@
+{
+  "brow-inward.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque_pixels": 621,
+    "partial_alpha_pixels": 310,
+    "white_edge_pixels": 0,
+    "bbox": [
+      1159,
+      417,
+      1244,
+      443
+    ]
+  },
+  "brow-neutral.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque_pixels": 579,
+    "partial_alpha_pixels": 283,
+    "white_edge_pixels": 0,
+    "bbox": [
+      1173,
+      421,
+      1250,
+      437
+    ]
+  },
+  "brow-raised.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque_pixels": 589,
+    "partial_alpha_pixels": 293,
+    "white_edge_pixels": 0,
+    "bbox": [
+      1173,
+      383,
+      1250,
+      401
+    ]
+  },
+  "brow-yaw--15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "opaque_pixels": 50,
+    "partial_alpha_pixels": 113,
+    "white_edge_pixels": 0,
+    "bbox": [
+      412,
+      157,
+      443,
+      165
+    ]
+  },
+  "brow-yaw-15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "opaque_pixels": 42,
+    "partial_alpha_pixels": 93,
+    "white_edge_pixels": 0,
+    "bbox": [
+      463,
+      157,
+      490,
+      165
+    ]
+  }
+}
