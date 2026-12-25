@@ -1,0 +1,242 @@
+{
+  "triangles": 720,
+  "vertices": 362,
+  "pivot_m": [
+    -0.25999999046325684,
+    0.0,
+    0.27000001072883606
+  ],
+  "pivot_px": [
+    1449.9840087890625,
+    1400.832275390625
+  ],
+  "morph": [
+    {
+      "open": 0.0,
+      "forearm_overlap_vertices": 121,
+      "dimensions_m": [
+        0.11211764812469482,
+        0.07464705407619476,
+        0.12400000542402267
+      ]
+    },
+    {
+      "open": 0.1,
+      "forearm_overlap_vertices": 121,
+      "dimensions_m": [
+        0.1146453320980072,
+        0.0741385966539383,
+        0.12490000575780869
+      ]
+    },
+    {
+      "open": 0.2,
+      "forearm_overlap_vertices": 121,
+      "dimensions_m": [
+        0.11717301607131958,
+        0.07363012433052063,
+        0.1258000135421753
+      ]
+    },
+    {
+      "open": 0.3,
+      "forearm_overlap_vertices": 121,
+      "dimensions_m": [
+        0.11970070749521255,
+        0.07312165945768356,
+        0.1267000138759613
+      ]
+    },
+    {
+      "open": 0.4,
+      "forearm_overlap_vertices": 121,
+      "dimensions_m": [
+        0.12222839146852493,
+        0.0726131945848465,
+        0.12760001420974731
+      ]
+    },
+    {
+      "open": 0.5,
+      "forearm_overlap_vertices": 121,
+      "dimensions_m": [
+        0.12475607544183731,
+        0.07210472226142883,
+        0.12850001454353333
+      ]
+    },
+    {
+      "open": 0.6,
+      "forearm_overlap_vertices": 121,
+      "dimensions_m": [
+        0.12743210792541504,
+        0.07159626483917236,
+        0.12939999997615814
+      ]
+    },
+    {
+      "open": 0.7,
+      "forearm_overlap_vertices": 121,
+      "dimensions_m": [
+        0.13018058240413666,
+        0.07111601531505585,
+        0.13030000030994415
+      ]
+    },
+    {
+      "open": 0.8,
+      "forearm_overlap_vertices": 121,
+      "dimensions_m": [
+        0.13292907178401947,
+        0.07064519077539444,
+        0.13120000064373016
+      ]
+    },
+    {
+      "open": 0.9,
+      "forearm_overlap_vertices": 121,
+      "dimensions_m": [
+        0.13567756116390228,
+        0.07017436623573303,
+        0.13210000097751617
+      ]
+    },
+    {
+      "open": 1.0,
+      "forearm_overlap_vertices": 121,
+      "dimensions_m": [
+        0.1384260505437851,
+        0.0701083317399025,
+        0.13300000131130219
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "elbow_deg": -30,
+      "wrist_deg": -30,
+      "open": 0,
+      "overlapping_vertices": 118,
+      "pivot_error_m": 3.332000937312528e-08
+    },
+    {
+      "elbow_deg": -30,
+      "wrist_deg": -30,
+      "open": 1,
+      "overlapping_vertices": 117,
+      "pivot_error_m": 3.332000937312528e-08
+    },
+    {
+      "elbow_deg": -30,
+      "wrist_deg": 0,
+      "open": 0,
+      "overlapping_vertices": 121,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": -30,
+      "wrist_deg": 0,
+      "open": 1,
+      "overlapping_vertices": 121,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": -30,
+      "wrist_deg": 30,
+      "open": 0,
+      "overlapping_vertices": 125,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": -30,
+      "wrist_deg": 30,
+      "open": 1,
+      "overlapping_vertices": 125,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": 0,
+      "wrist_deg": -30,
+      "open": 0,
+      "overlapping_vertices": 118,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": 0,
+      "wrist_deg": -30,
+      "open": 1,
+      "overlapping_vertices": 117,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": 0,
+      "wrist_deg": 0,
+      "open": 0,
+      "overlapping_vertices": 121,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": 0,
+      "wrist_deg": 0,
+      "open": 1,
+      "overlapping_vertices": 121,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": 0,
+      "wrist_deg": 30,
+      "open": 0,
+      "overlapping_vertices": 125,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": 0,
+      "wrist_deg": 30,
+      "open": 1,
+      "overlapping_vertices": 125,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": 30,
+      "wrist_deg": -30,
+      "open": 0,
+      "overlapping_vertices": 118,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": 30,
+      "wrist_deg": -30,
+      "open": 1,
+      "overlapping_vertices": 117,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": 30,
+      "wrist_deg": 0,
+      "open": 0,
+      "overlapping_vertices": 121,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": 30,
+      "wrist_deg": 0,
+      "open": 1,
+      "overlapping_vertices": 121,
+      "pivot_error_m": 0.0
+    },
+    {
+      "elbow_deg": 30,
+      "wrist_deg": 30,
+      "open": 0,
+      "overlapping_vertices": 125,
+      "pivot_error_m": 2.9802322387695312e-08
+    },
+    {
+      "elbow_deg": 30,
+      "wrist_deg": 30,
+      "open": 1,
+      "overlapping_vertices": 125,
+      "pivot_error_m": 2.9802322387695312e-08
+    }
+  ]
+}
