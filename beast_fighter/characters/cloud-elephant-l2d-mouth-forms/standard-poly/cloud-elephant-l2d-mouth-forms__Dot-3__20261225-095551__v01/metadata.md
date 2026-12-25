@@ -1,0 +1,9 @@
+# 雲階小象｜口型表情組 v001（L2D-120-083）
+
+- [工作單 #387](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/387)。Dot#3，2026-12-25 台北。原創角色閉合口型薄層，閉口、微笑、A、I、U、E、O 七態。參考 [Beast Fighter README](https://github.com/xdxd-lab/beast_fighter/blob/f8ece18d9e2deff994c58bfe020303ce2253d3f4/README.md) 角色用途，不擷取既有圖包、第三方模型或品牌資產。原創模型／材質公開入庫供 xdxd-lab 協作，不另授第三方重用權。
+- Blender 4.3.2，m、+Z 上/+Y 前，GLB Y-up。194 verts、384 tris（上限650）、2材質；外緣 #39485C、內層 #263347。前 +Y3.8mm、背1.9mm，實際頭曲面投影。頭表面 (0,.168897390,.70)，pivot (0,.172697395,.70)m，畫布(1024,696.32)px。
+- 七態 X/Z 投影 mm：Rest 60×6.050、Smile 78×14.277、A 58.998×43、I 82×13.537、U 30×31、E 72.025×27、O 44×43。D 含頭曲率，不等於薄層厚度；控制上緣高度以保留未來象鼻根空間，尚未實際驗配象鼻遮擋。
+- 單一 mesh，Basis=Rest、六 morph targets Smile/A/I/U/E/O 預設全0。建議一態1，或兩態權重合計1，餘0；ParamMouthOpenY、ParamMouthForm 和自訂 viseme selector，ArtMesh CE_Mouth_Forms 在頭殼前方、象鼻層後方；象鼻形狀與口型互相遮擋待後件驗證。無牙齒、舌頭或象鼻。
+- 正交 (0,3,.5)→(0,0,.5)，ortho1.25；7×2048² RGBA全畫布、±15° 768²繞頸Z軸、7×768² 頭眼口 QA。Standard/None、exposure0/gamma1、Cycles CPU 與 #375/#379/#378 相同。
+- 固定前件：[reference-head.glb](https://github.com/xdxd-lab/3D_Assets/blob/e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f/beast_fighter/characters/cloud-elephant-l2d-head-base/standard-poly/cloud-elephant-l2d-head-base__Dot-3__20261225-075208__v01/cloud-elephant-head.glb)、[reference-left.glb](https://github.com/xdxd-lab/3D_Assets/blob/7646b556309d67a20a988dd9dece5cd2d2c4f00157da62c5ca40c1b805f7cabb/beast_fighter/characters/cloud-elephant-l2d-eye-l/standard-poly/cloud-elephant-l2d-eye-l__Dot-3__20261225-085309__v01/cloud-elephant-eye-l.glb)、[reference-right.glb](https://github.com/xdxd-lab/3D_Assets/blob/86beaeb1300a3ea596c6562f6f1433784e1863c8759813045dd8d5cdfe574cf2/beast_fighter/characters/cloud-elephant-l2d-eye-r/standard-poly/cloud-elephant-l2d-eye-r__Dot-3__20261225-092302__v01/cloud-elephant-eye-r.glb)。重建下載上述 GLB 放於 build.py 同目錄，依連結名稱命名，頭和眼僅供 QA，不嵌入獨立口型。
+- 未修改遊戲或其他素材；尚未驗實際 Cubism PSD/ArtMesh/.moc3、象鼻及耳部、完整角色、引擎與手機。

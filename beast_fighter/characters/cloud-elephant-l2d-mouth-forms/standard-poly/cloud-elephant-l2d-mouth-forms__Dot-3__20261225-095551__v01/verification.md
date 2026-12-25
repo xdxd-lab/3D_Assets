@@ -1,0 +1,5 @@
+# Verification — L2D-120-083 / #387
+PASS Blender 4.3.2 source reopen and GLB readback, 1 mouth mesh, 194 source vertices/384 tris <=650, 2 materials (288 outer/back/96 interior triangles), six morph targets all default zero. Seven explicit states source/import bounds/pivot within10µm; no nonfinite or degenerate triangles, closed manifold, signed volume 5.3376878e-7 m³. No head or eyes in standalone export.
+PASS fixed #375 head SHA e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f, 21 pair paths ×5 weights=105 sampled morphs ×1730 points=181,650. Min +Y clearance1.275942mm, max3.809124mm, zero anchor drift and sampled degenerate triangles. Arbitrary weights not tested.
+PASS 7×2048² RGBA full-canvas states, 2×768² yaw, 7 head/eye QA renders unchanged #375/#379/#378. All 16 transparent corners with opaque/antialias contours; nine standalone dark-ink PNGs zero near-white partial samples (alpha8..254, min RGB>225). QA smile, A, O visually inspected.
+Not tested: real Cubism/PSD/ArtMesh/.moc3, future trunk/muzzle occlusion, full articulated character, game/physical device. No external textures.

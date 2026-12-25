@@ -1,0 +1,258 @@
+{
+  "mouth-a.png": {
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 5240,
+    "partial_edge": 499,
+    "near_white_edge": 0,
+    "edge_note": "dark ink fringe"
+  },
+  "mouth-e.png": {
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 4193,
+    "partial_edge": 492,
+    "near_white_edge": 0,
+    "edge_note": "dark ink fringe"
+  },
+  "mouth-i.png": {
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 2239,
+    "partial_edge": 503,
+    "near_white_edge": 0,
+    "edge_note": "dark ink fringe"
+  },
+  "mouth-o.png": {
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 3742,
+    "partial_edge": 404,
+    "near_white_edge": 0,
+    "edge_note": "dark ink fringe"
+  },
+  "mouth-rest.png": {
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 570,
+    "partial_edge": 316,
+    "near_white_edge": 0,
+    "edge_note": "dark ink fringe"
+  },
+  "mouth-smile.png": {
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 1208,
+    "partial_edge": 489,
+    "near_white_edge": 0,
+    "edge_note": "dark ink fringe"
+  },
+  "mouth-u.png": {
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 1803,
+    "partial_edge": 274,
+    "near_white_edge": 0,
+    "edge_note": "dark ink fringe"
+  },
+  "mouth-yaw-minus15.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 116,
+    "partial_edge": 169,
+    "near_white_edge": 0,
+    "edge_note": "dark ink fringe"
+  },
+  "mouth-yaw-plus15.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 108,
+    "partial_edge": 169,
+    "near_white_edge": 0,
+    "edge_note": "dark ink fringe"
+  },
+  "qa-face-a.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 59332,
+    "partial_edge": 1632,
+    "near_white_edge": 0,
+    "edge_note": "mist-blue head naturally lighter; QA composite not subjected to dark-ink fringe threshold"
+  },
+  "qa-face-e.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 59332,
+    "partial_edge": 1632,
+    "near_white_edge": 0,
+    "edge_note": "mist-blue head naturally lighter; QA composite not subjected to dark-ink fringe threshold"
+  },
+  "qa-face-i.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 59332,
+    "partial_edge": 1632,
+    "near_white_edge": 0,
+    "edge_note": "mist-blue head naturally lighter; QA composite not subjected to dark-ink fringe threshold"
+  },
+  "qa-face-o.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 59332,
+    "partial_edge": 1632,
+    "near_white_edge": 0,
+    "edge_note": "mist-blue head naturally lighter; QA composite not subjected to dark-ink fringe threshold"
+  },
+  "qa-face-rest.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 59332,
+    "partial_edge": 1632,
+    "near_white_edge": 0,
+    "edge_note": "mist-blue head naturally lighter; QA composite not subjected to dark-ink fringe threshold"
+  },
+  "qa-face-smile.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 59332,
+    "partial_edge": 1632,
+    "near_white_edge": 0,
+    "edge_note": "mist-blue head naturally lighter; QA composite not subjected to dark-ink fringe threshold"
+  },
+  "qa-face-u.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 59332,
+    "partial_edge": 1632,
+    "near_white_edge": 0,
+    "edge_note": "mist-blue head naturally lighter; QA composite not subjected to dark-ink fringe threshold"
+  }
+}
