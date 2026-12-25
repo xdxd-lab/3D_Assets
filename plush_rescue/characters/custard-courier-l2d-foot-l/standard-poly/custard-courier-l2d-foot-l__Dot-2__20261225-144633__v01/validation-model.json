@@ -1,0 +1,33 @@
+{
+  "blend_triangles": 648,
+  "blend_materials": 1,
+  "blend_dimensions": [
+    0.10388235002756119,
+    0.13261158764362335,
+    0.0820000022649765
+  ],
+  "blend_pivot": [
+    -0.1,
+    0,
+    0.05
+  ],
+  "actual_shin_overlap_min": 77,
+  "fixed_ground_trials": 24,
+  "parented_trials": 18,
+  "glb_triangles": 648,
+  "glb_materials": 1,
+  "glb_dimensions": [
+    0.10388235002756119,
+    0.13261158764362335,
+    0.0820000022649765
+  ],
+  "glb_pivot": [
+    -0.10000000149011612,
+    -0.0,
+    0.05000000074505806
+  ],
+  "glb_meshes": 1,
+  "glb_color": true,
+  "glb_version": 2,
+  "glb_ground_z_m": 0.0
+}

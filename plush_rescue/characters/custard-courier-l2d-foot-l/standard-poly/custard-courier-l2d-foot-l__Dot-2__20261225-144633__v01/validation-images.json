@@ -1,0 +1,110 @@
+{
+  "angle-minus15.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      1082,
+      1708,
+      1258,
+      1845
+    ],
+    "nonzero_alpha": 18132,
+    "partial_alpha": 920,
+    "opaque_pixels": 17212,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  },
+  "angle-plus15.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      1107,
+      1708,
+      1282,
+      1845
+    ],
+    "nonzero_alpha": 18128,
+    "partial_alpha": 918,
+    "opaque_pixels": 17210,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  },
+  "front.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      1102,
+      1708,
+      1274,
+      1845
+    ],
+    "nonzero_alpha": 17900,
+    "partial_alpha": 916,
+    "opaque_pixels": 16984,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  },
+  "qa-minus30.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      542,
+      765,
+      631,
+      948
+    ],
+    "nonzero_alpha": 11839,
+    "partial_alpha": 728,
+    "opaque_pixels": 11111,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  },
+  "qa-neutral.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      551,
+      765,
+      637,
+      923
+    ],
+    "nonzero_alpha": 10460,
+    "partial_alpha": 653,
+    "opaque_pixels": 9807,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  },
+  "qa-plus30.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      547,
+      765,
+      644,
+      928
+    ],
+    "nonzero_alpha": 10949,
+    "partial_alpha": 701,
+    "opaque_pixels": 10248,
+    "transparent_border": true,
+    "connected_components_gt20_at_alpha128": 1
+  }
+}
