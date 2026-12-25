@@ -1,0 +1,650 @@
+[
+  {
+    "shoulder": -30,
+    "elbow": -30,
+    "wrist": -15,
+    "open": 0,
+    "gap_m": 0.054502129554748535,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": -30,
+    "wrist": -15,
+    "open": 0.5,
+    "gap_m": 0.054502129554748535,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": -30,
+    "wrist": -15,
+    "open": 1,
+    "gap_m": 0.054502129554748535,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": -30,
+    "wrist": 0,
+    "open": 0,
+    "gap_m": 0.05479329824447632,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": -30,
+    "wrist": 0,
+    "open": 0.5,
+    "gap_m": 0.05479329824447632,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": -30,
+    "wrist": 0,
+    "open": 1,
+    "gap_m": 0.05479329824447632,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": -30,
+    "wrist": 15,
+    "open": 0,
+    "gap_m": 0.054886579513549805,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": -30,
+    "wrist": 15,
+    "open": 0.5,
+    "gap_m": 0.054886579513549805,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": -30,
+    "wrist": 15,
+    "open": 1,
+    "gap_m": 0.054886579513549805,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 0,
+    "wrist": -15,
+    "open": 0,
+    "gap_m": 0.05488663911819458,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 0,
+    "wrist": -15,
+    "open": 0.5,
+    "gap_m": 0.05488663911819458,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 0,
+    "wrist": -15,
+    "open": 1,
+    "gap_m": 0.05488663911819458,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 0,
+    "wrist": 0,
+    "open": 0,
+    "gap_m": 0.055007994174957275,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 0,
+    "wrist": 0,
+    "open": 0.5,
+    "gap_m": 0.055007994174957275,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 0,
+    "wrist": 0,
+    "open": 1,
+    "gap_m": 0.055007994174957275,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 0,
+    "wrist": 15,
+    "open": 0,
+    "gap_m": 0.05483180284500122,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 0,
+    "wrist": 15,
+    "open": 0.5,
+    "gap_m": 0.05483180284500122,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 0,
+    "wrist": 15,
+    "open": 1,
+    "gap_m": 0.05483180284500122,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 30,
+    "wrist": -15,
+    "open": 0,
+    "gap_m": 0.05483192205429077,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 30,
+    "wrist": -15,
+    "open": 0.5,
+    "gap_m": 0.05483192205429077,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 30,
+    "wrist": -15,
+    "open": 1,
+    "gap_m": 0.05483192205429077,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 30,
+    "wrist": 0,
+    "open": 0,
+    "gap_m": 0.0551685094833374,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 30,
+    "wrist": 0,
+    "open": 0.5,
+    "gap_m": 0.0551685094833374,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 30,
+    "wrist": 0,
+    "open": 1,
+    "gap_m": 0.0551685094833374,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 30,
+    "wrist": 15,
+    "open": 0,
+    "gap_m": 0.054502129554748535,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 30,
+    "wrist": 15,
+    "open": 0.5,
+    "gap_m": 0.054502129554748535,
+    "samples": 149
+  },
+  {
+    "shoulder": -30,
+    "elbow": 30,
+    "wrist": 15,
+    "open": 1,
+    "gap_m": 0.054502129554748535,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": -30,
+    "wrist": -15,
+    "open": 0,
+    "gap_m": 0.05488663911819458,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": -30,
+    "wrist": -15,
+    "open": 0.5,
+    "gap_m": 0.05488663911819458,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": -30,
+    "wrist": -15,
+    "open": 1,
+    "gap_m": 0.05488663911819458,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": -30,
+    "wrist": 0,
+    "open": 0,
+    "gap_m": 0.055007994174957275,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": -30,
+    "wrist": 0,
+    "open": 0.5,
+    "gap_m": 0.055007994174957275,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": -30,
+    "wrist": 0,
+    "open": 1,
+    "gap_m": 0.055007994174957275,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": -30,
+    "wrist": 15,
+    "open": 0,
+    "gap_m": 0.05483180284500122,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": -30,
+    "wrist": 15,
+    "open": 0.5,
+    "gap_m": 0.05483180284500122,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": -30,
+    "wrist": 15,
+    "open": 1,
+    "gap_m": 0.05483180284500122,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 0,
+    "wrist": -15,
+    "open": 0,
+    "gap_m": 0.05483192205429077,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 0,
+    "wrist": -15,
+    "open": 0.5,
+    "gap_m": 0.05483192205429077,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 0,
+    "wrist": -15,
+    "open": 1,
+    "gap_m": 0.05483192205429077,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 0,
+    "wrist": 0,
+    "open": 0,
+    "gap_m": 0.0551685094833374,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 0,
+    "wrist": 0,
+    "open": 0.5,
+    "gap_m": 0.0551685094833374,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 0,
+    "wrist": 0,
+    "open": 1,
+    "gap_m": 0.0551685094833374,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 0,
+    "wrist": 15,
+    "open": 0,
+    "gap_m": 0.054502129554748535,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 0,
+    "wrist": 15,
+    "open": 0.5,
+    "gap_m": 0.054502129554748535,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 0,
+    "wrist": 15,
+    "open": 1,
+    "gap_m": 0.054502129554748535,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 30,
+    "wrist": -15,
+    "open": 0,
+    "gap_m": 0.054502010345458984,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 30,
+    "wrist": -15,
+    "open": 0.5,
+    "gap_m": 0.054502010345458984,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 30,
+    "wrist": -15,
+    "open": 1,
+    "gap_m": 0.054502010345458984,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 30,
+    "wrist": 0,
+    "open": 0,
+    "gap_m": 0.05479329824447632,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 30,
+    "wrist": 0,
+    "open": 0.5,
+    "gap_m": 0.05479329824447632,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 30,
+    "wrist": 0,
+    "open": 1,
+    "gap_m": 0.05479329824447632,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 30,
+    "wrist": 15,
+    "open": 0,
+    "gap_m": 0.054886579513549805,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 30,
+    "wrist": 15,
+    "open": 0.5,
+    "gap_m": 0.054886579513549805,
+    "samples": 149
+  },
+  {
+    "shoulder": 0,
+    "elbow": 30,
+    "wrist": 15,
+    "open": 1,
+    "gap_m": 0.054886579513549805,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": -30,
+    "wrist": -15,
+    "open": 0,
+    "gap_m": 0.054831862449645996,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": -30,
+    "wrist": -15,
+    "open": 0.5,
+    "gap_m": 0.054831862449645996,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": -30,
+    "wrist": -15,
+    "open": 1,
+    "gap_m": 0.054831862449645996,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": -30,
+    "wrist": 0,
+    "open": 0,
+    "gap_m": 0.0551685094833374,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": -30,
+    "wrist": 0,
+    "open": 0.5,
+    "gap_m": 0.0551685094833374,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": -30,
+    "wrist": 0,
+    "open": 1,
+    "gap_m": 0.0551685094833374,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": -30,
+    "wrist": 15,
+    "open": 0,
+    "gap_m": 0.05450206995010376,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": -30,
+    "wrist": 15,
+    "open": 0.5,
+    "gap_m": 0.05450206995010376,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": -30,
+    "wrist": 15,
+    "open": 1,
+    "gap_m": 0.05450206995010376,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 0,
+    "wrist": -15,
+    "open": 0,
+    "gap_m": 0.054502129554748535,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 0,
+    "wrist": -15,
+    "open": 0.5,
+    "gap_m": 0.054502129554748535,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 0,
+    "wrist": -15,
+    "open": 1,
+    "gap_m": 0.054502129554748535,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 0,
+    "wrist": 0,
+    "open": 0,
+    "gap_m": 0.05479311943054199,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 0,
+    "wrist": 0,
+    "open": 0.5,
+    "gap_m": 0.05479311943054199,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 0,
+    "wrist": 0,
+    "open": 1,
+    "gap_m": 0.05479311943054199,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 0,
+    "wrist": 15,
+    "open": 0,
+    "gap_m": 0.054886579513549805,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 0,
+    "wrist": 15,
+    "open": 0.5,
+    "gap_m": 0.054886579513549805,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 0,
+    "wrist": 15,
+    "open": 1,
+    "gap_m": 0.054886579513549805,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 30,
+    "wrist": -15,
+    "open": 0,
+    "gap_m": 0.05488663911819458,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 30,
+    "wrist": -15,
+    "open": 0.5,
+    "gap_m": 0.05488663911819458,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 30,
+    "wrist": -15,
+    "open": 1,
+    "gap_m": 0.05488663911819458,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 30,
+    "wrist": 0,
+    "open": 0,
+    "gap_m": 0.055007874965667725,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 30,
+    "wrist": 0,
+    "open": 0.5,
+    "gap_m": 0.055007874965667725,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 30,
+    "wrist": 0,
+    "open": 1,
+    "gap_m": 0.055007874965667725,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 30,
+    "wrist": 15,
+    "open": 0,
+    "gap_m": 0.05483180284500122,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 30,
+    "wrist": 15,
+    "open": 0.5,
+    "gap_m": 0.05483180284500122,
+    "samples": 149
+  },
+  {
+    "shoulder": 30,
+    "elbow": 30,
+    "wrist": 15,
+    "open": 1,
+    "gap_m": 0.05483180284500122,
+    "samples": 149
+  }
+]

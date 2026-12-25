@@ -1,0 +1,50 @@
+{
+  "poses": [
+    {
+      "weight": 0.0,
+      "mirror_error_m": 0.0
+    },
+    {
+      "weight": 0.1,
+      "mirror_error_m": 2.9802322387695312e-08
+    },
+    {
+      "weight": 0.2,
+      "mirror_error_m": 3.332000986233652e-08
+    },
+    {
+      "weight": 0.3,
+      "mirror_error_m": 3.332000986233652e-08
+    },
+    {
+      "weight": 0.4,
+      "mirror_error_m": 4.214684778958144e-08
+    },
+    {
+      "weight": 0.5,
+      "mirror_error_m": 4.214684778958144e-08
+    },
+    {
+      "weight": 0.6,
+      "mirror_error_m": 2.9802322387695312e-08
+    },
+    {
+      "weight": 0.7,
+      "mirror_error_m": 3.332000986233652e-08
+    },
+    {
+      "weight": 0.8,
+      "mirror_error_m": 2.9802322387695312e-08
+    },
+    {
+      "weight": 0.9,
+      "mirror_error_m": 3.332000986233652e-08
+    },
+    {
+      "weight": 1.0,
+      "mirror_error_m": 0.0
+    }
+  ],
+  "vertex_color_max_error": 0.0,
+  "left_independent": true
+}
