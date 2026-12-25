@@ -1,0 +1,99 @@
+{
+  "cheek-l-front.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      1196,
+      604,
+      1308,
+      658
+    ],
+    "max_alpha": 148,
+    "visible_alpha_levels": 141,
+    "white_pixels": 0
+  },
+  "cheek-r-front.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      741,
+      604,
+      852,
+      658
+    ],
+    "max_alpha": 148,
+    "visible_alpha_levels": 141,
+    "white_pixels": 0
+  },
+  "cheeks-front.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      741,
+      604,
+      1308,
+      658
+    ],
+    "max_alpha": 148,
+    "visible_alpha_levels": 141,
+    "white_pixels": 0
+  },
+  "cheeks-yaw--15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "bbox": [
+      259,
+      226,
+      464,
+      248
+    ],
+    "max_alpha": 147,
+    "visible_alpha_levels": 139,
+    "white_pixels": 0
+  },
+  "cheeks-yaw-15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "bbox": [
+      304,
+      226,
+      510,
+      247
+    ],
+    "max_alpha": 147,
+    "visible_alpha_levels": 140,
+    "white_pixels": 0
+  },
+  "qa": {
+    "left": {
+      "left_cheek_green_drop": 20.810650887573964,
+      "right_cheek_green_drop": 0.0,
+      "head_alpha_mae": 0.0
+    },
+    "right": {
+      "left_cheek_green_drop": 0.0,
+      "right_cheek_green_drop": 21.40828402366864,
+      "head_alpha_mae": 0.0
+    },
+    "half": {
+      "left_cheek_green_drop": 10.242603550295858,
+      "right_cheek_green_drop": 10.414201183431953,
+      "head_alpha_mae": 0.0
+    },
+    "both": {
+      "left_cheek_green_drop": 20.810650887573964,
+      "right_cheek_green_drop": 21.40828402366864,
+      "head_alpha_mae": 0.0
+    }
+  }
+}
