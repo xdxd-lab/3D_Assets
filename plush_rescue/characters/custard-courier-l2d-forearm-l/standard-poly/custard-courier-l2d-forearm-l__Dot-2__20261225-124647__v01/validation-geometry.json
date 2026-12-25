@@ -1,0 +1,164 @@
+{
+  "triangles": 720,
+  "vertices": 362,
+  "faces": 380,
+  "material_count": 1,
+  "dimensions_m": [
+    0.09109245240688324,
+    0.07788234949111938,
+    0.19059793651103973
+  ],
+  "elbow_m": [
+    -0.22499999403953552,
+    0.0,
+    0.4000000059604645
+  ],
+  "wrist_m": [
+    -0.23999999463558197,
+    0.0,
+    0.27000001072883606
+  ],
+  "joint_distance_m": 0.13086252038604104,
+  "elbow_px": [
+    1392.6400146484375,
+    1187.84033203125
+  ],
+  "wrist_px": [
+    1417.216064453125,
+    1400.8323364257812
+  ],
+  "manifold_edges": 740,
+  "pose_overlap": [
+    {
+      "angle_y_deg": -30,
+      "upper_arm_overlap_vertices": 76,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.17299038171768188,
+        0.0,
+        0.2799167037010193
+      ]
+    },
+    {
+      "angle_y_deg": -25,
+      "upper_arm_overlap_vertices": 79,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.18365423381328583,
+        0.0,
+        0.27584072947502136
+      ]
+    },
+    {
+      "angle_y_deg": -20,
+      "upper_arm_overlap_vertices": 77,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.19463276863098145,
+        0.0,
+        0.2727096676826477
+      ]
+    },
+    {
+      "angle_y_deg": -15,
+      "upper_arm_overlap_vertices": 79,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.20584240555763245,
+        0.0,
+        0.27054736018180847
+      ]
+    },
+    {
+      "angle_y_deg": -10,
+      "upper_arm_overlap_vertices": 74,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.21719785034656525,
+        0.0,
+        0.26937028765678406
+      ]
+    },
+    {
+      "angle_y_deg": -5,
+      "upper_arm_overlap_vertices": 74,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.22861267626285553,
+        0.0,
+        0.2691873610019684
+      ]
+    },
+    {
+      "angle_y_deg": 0,
+      "upper_arm_overlap_vertices": 80,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.23999999463558197,
+        0.0,
+        0.27000001072883606
+      ]
+    },
+    {
+      "angle_y_deg": 5,
+      "upper_arm_overlap_vertices": 81,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.25127315521240234,
+        0.0,
+        0.27180203795433044
+      ]
+    },
+    {
+      "angle_y_deg": 10,
+      "upper_arm_overlap_vertices": 81,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.26234638690948486,
+        0.0,
+        0.2745797336101532
+      ]
+    },
+    {
+      "angle_y_deg": 15,
+      "upper_arm_overlap_vertices": 81,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.27313536405563354,
+        0.0,
+        0.27831193804740906
+      ]
+    },
+    {
+      "angle_y_deg": 20,
+      "upper_arm_overlap_vertices": 76,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.2835580110549927,
+        0.0,
+        0.28297027945518494
+      ]
+    },
+    {
+      "angle_y_deg": 25,
+      "upper_arm_overlap_vertices": 74,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.2935349941253662,
+        0.0,
+        0.2885192632675171
+      ]
+    },
+    {
+      "angle_y_deg": 30,
+      "upper_arm_overlap_vertices": 77,
+      "wrist_proxy_overlap_vertices": 81,
+      "wrist_world": [
+        -0.3029903769493103,
+        0.0,
+        0.29491671919822693
+      ]
+    }
+  ],
+  "upper_arm_copy_max_vertex_error_m": 0.0
+}
