@@ -1,0 +1,320 @@
+{
+  "triangles": 720,
+  "vertices": 362,
+  "faces": 380,
+  "material_count": 1,
+  "dimensions_m": [
+    0.08964706212282181,
+    0.08176470547914505,
+    0.16699999570846558
+  ],
+  "knee_m": [
+    -0.10000000149011612,
+    0.0,
+    0.1599999964237213
+  ],
+  "ankle_m": [
+    -0.10000000149011612,
+    0.0,
+    0.05000000074505806
+  ],
+  "joint_distance_m": 0.10999999970197677,
+  "knee_px": [
+    1187.840087890625,
+    1581.0563354492188
+  ],
+  "ankle_px": [
+    1187.840087890625,
+    1761.2803649902344
+  ],
+  "manifold_edges": 740,
+  "pose_overlap": [
+    {
+      "axis": "X",
+      "angle_deg": -30,
+      "thigh_overlap_vertices": 77,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        -0.054999999701976776,
+        0.06473720073699951
+      ]
+    },
+    {
+      "axis": "X",
+      "angle_deg": -25,
+      "thigh_overlap_vertices": 74,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        -0.04648800939321518,
+        0.06030614674091339
+      ]
+    },
+    {
+      "axis": "X",
+      "angle_deg": -20,
+      "thigh_overlap_vertices": 74,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        -0.03762221336364746,
+        0.056633807718753815
+      ]
+    },
+    {
+      "axis": "X",
+      "angle_deg": -15,
+      "thigh_overlap_vertices": 74,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        -0.028470095247030258,
+        0.05374816060066223
+      ]
+    },
+    {
+      "axis": "X",
+      "angle_deg": -10,
+      "thigh_overlap_vertices": 76,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        -0.019101299345493317,
+        0.05167114734649658
+      ]
+    },
+    {
+      "axis": "X",
+      "angle_deg": -5,
+      "thigh_overlap_vertices": 76,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        -0.009587131440639496,
+        0.05041857808828354
+      ]
+    },
+    {
+      "axis": "X",
+      "angle_deg": 0,
+      "thigh_overlap_vertices": 81,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        0.0,
+        0.04999999701976776
+      ]
+    },
+    {
+      "axis": "X",
+      "angle_deg": 5,
+      "thigh_overlap_vertices": 76,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        0.009587131440639496,
+        0.05041857808828354
+      ]
+    },
+    {
+      "axis": "X",
+      "angle_deg": 10,
+      "thigh_overlap_vertices": 76,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        0.019101299345493317,
+        0.05167114734649658
+      ]
+    },
+    {
+      "axis": "X",
+      "angle_deg": 15,
+      "thigh_overlap_vertices": 74,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        0.028470095247030258,
+        0.05374816060066223
+      ]
+    },
+    {
+      "axis": "X",
+      "angle_deg": 20,
+      "thigh_overlap_vertices": 74,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        0.03762221336364746,
+        0.056633807718753815
+      ]
+    },
+    {
+      "axis": "X",
+      "angle_deg": 25,
+      "thigh_overlap_vertices": 74,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        0.04648800939321518,
+        0.06030614674091339
+      ]
+    },
+    {
+      "axis": "X",
+      "angle_deg": 30,
+      "thigh_overlap_vertices": 77,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        0.054999999701976776,
+        0.06473720073699951
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -30,
+      "thigh_overlap_vertices": 75,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.04500000178813934,
+        0.0,
+        0.06473720073699951
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -25,
+      "thigh_overlap_vertices": 73,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.05351199209690094,
+        0.0,
+        0.06030614674091339
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -20,
+      "thigh_overlap_vertices": 72,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.06237778812646866,
+        0.0,
+        0.056633807718753815
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -15,
+      "thigh_overlap_vertices": 72,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.07152990996837616,
+        0.0,
+        0.05374816060066223
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -10,
+      "thigh_overlap_vertices": 75,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.0808987021446228,
+        0.0,
+        0.05167114734649658
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -5,
+      "thigh_overlap_vertices": 81,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.09041287004947662,
+        0.0,
+        0.05041857808828354
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 0,
+      "thigh_overlap_vertices": 81,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10000000149011612,
+        0.0,
+        0.04999999701976776
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 5,
+      "thigh_overlap_vertices": 81,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.10958713293075562,
+        0.0,
+        0.05041857808828354
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 10,
+      "thigh_overlap_vertices": 75,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.11910130083560944,
+        0.0,
+        0.05167114734649658
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 15,
+      "thigh_overlap_vertices": 72,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.12847009301185608,
+        0.0,
+        0.05374816060066223
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 20,
+      "thigh_overlap_vertices": 72,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.13762220740318298,
+        0.0,
+        0.056633807718753815
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 25,
+      "thigh_overlap_vertices": 73,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.1464880108833313,
+        0.0,
+        0.06030614674091339
+      ]
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 30,
+      "thigh_overlap_vertices": 75,
+      "foot_proxy_overlap_vertices": 106,
+      "ankle_world": [
+        -0.1550000011920929,
+        0.0,
+        0.06473720073699951
+      ]
+    }
+  ],
+  "thigh_copy_max_vertex_error_m": 0.0
+}

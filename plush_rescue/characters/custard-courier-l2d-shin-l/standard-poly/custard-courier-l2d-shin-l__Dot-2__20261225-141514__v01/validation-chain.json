@@ -1,0 +1,236 @@
+[
+  {
+    "hip_deg_y": -30,
+    "knee_axis": "X",
+    "knee_deg": -30,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 77,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      0.007631395012140274,
+      -0.054999999701976776,
+      0.09357695281505585
+    ]
+  },
+  {
+    "hip_deg_y": -30,
+    "knee_axis": "Y",
+    "knee_deg": -30,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 75,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      0.055262792855501175,
+      0.0,
+      0.12107694894075394
+    ]
+  },
+  {
+    "hip_deg_y": -30,
+    "knee_axis": "X",
+    "knee_deg": 0,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 81,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      0.01499999687075615,
+      0.0,
+      0.08081415295600891
+    ]
+  },
+  {
+    "hip_deg_y": -30,
+    "knee_axis": "Y",
+    "knee_deg": 0,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 81,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      0.01499999687075615,
+      0.0,
+      0.08081415295600891
+    ]
+  },
+  {
+    "hip_deg_y": -30,
+    "knee_axis": "X",
+    "knee_deg": 30,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 77,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      0.007631395012140274,
+      0.054999999701976776,
+      0.09357695281505585
+    ]
+  },
+  {
+    "hip_deg_y": -30,
+    "knee_axis": "Y",
+    "knee_deg": 30,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 75,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.04000000283122063,
+      0.0,
+      0.06607694923877716
+    ]
+  },
+  {
+    "hip_deg_y": 0,
+    "knee_axis": "X",
+    "knee_deg": -30,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 77,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      -0.054999999701976776,
+      0.06473720073699951
+    ]
+  },
+  {
+    "hip_deg_y": 0,
+    "knee_axis": "Y",
+    "knee_deg": -30,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 75,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.04500000178813934,
+      0.0,
+      0.06473720073699951
+    ]
+  },
+  {
+    "hip_deg_y": 0,
+    "knee_axis": "X",
+    "knee_deg": 0,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 81,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      0.0,
+      0.04999999701976776
+    ]
+  },
+  {
+    "hip_deg_y": 0,
+    "knee_axis": "Y",
+    "knee_deg": 0,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 81,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      0.0,
+      0.04999999701976776
+    ]
+  },
+  {
+    "hip_deg_y": 0,
+    "knee_axis": "X",
+    "knee_deg": 30,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 77,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.10000000149011612,
+      0.054999999701976776,
+      0.06473720073699951
+    ]
+  },
+  {
+    "hip_deg_y": 0,
+    "knee_axis": "Y",
+    "knee_deg": 30,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 75,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.1550000011920929,
+      0.0,
+      0.06473720073699951
+    ]
+  },
+  {
+    "hip_deg_y": 30,
+    "knee_axis": "X",
+    "knee_deg": -30,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 77,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.20763139426708221,
+      -0.054999999701976776,
+      0.09357695281505585
+    ]
+  },
+  {
+    "hip_deg_y": 30,
+    "knee_axis": "Y",
+    "knee_deg": -30,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 75,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.1599999964237213,
+      0.0,
+      0.06607694923877716
+    ]
+  },
+  {
+    "hip_deg_y": 30,
+    "knee_axis": "X",
+    "knee_deg": 0,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 81,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.2150000035762787,
+      0.0,
+      0.08081415295600891
+    ]
+  },
+  {
+    "hip_deg_y": 30,
+    "knee_axis": "Y",
+    "knee_deg": 0,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 81,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.2150000035762787,
+      0.0,
+      0.08081415295600891
+    ]
+  },
+  {
+    "hip_deg_y": 30,
+    "knee_axis": "X",
+    "knee_deg": 30,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 77,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.20763139426708221,
+      0.054999999701976776,
+      0.09357695281505585
+    ]
+  },
+  {
+    "hip_deg_y": 30,
+    "knee_axis": "Y",
+    "knee_deg": 30,
+    "anchor_error_m": 0.0,
+    "thigh_overlap_vertices": 75,
+    "foot_proxy_overlap_vertices": 106,
+    "ankle_world_m": [
+      -0.2552627921104431,
+      0.0,
+      0.12107694894075394
+    ]
+  }
+]
