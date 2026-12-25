@@ -1,0 +1,1442 @@
+[
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_L",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_L",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_L",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_L",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_L",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_L",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_L",
+    "pose": "Half",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_L",
+    "pose": "Half",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_L",
+    "pose": "Half",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_L",
+    "pose": "Half",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_L",
+    "pose": "Half",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_L",
+    "pose": "Half",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_L",
+    "pose": "Closed",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_L",
+    "pose": "Closed",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_L",
+    "pose": "Closed",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_L",
+    "pose": "Closed",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_L",
+    "pose": "Closed",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_L",
+    "pose": "Closed",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_R",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_R",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_R",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_R",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_R",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_R",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_R",
+    "pose": "Half",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_R",
+    "pose": "Half",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_R",
+    "pose": "Half",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_R",
+    "pose": "Half",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_R",
+    "pose": "Half",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_R",
+    "pose": "Half",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_R",
+    "pose": "Closed",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_R",
+    "pose": "Closed",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_R",
+    "pose": "Closed",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_R",
+    "pose": "Closed",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Eye_R",
+    "pose": "Closed",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Eye_R",
+    "pose": "Closed",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_L",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_L",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_L",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_L",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_L",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_L",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_L",
+    "pose": "Raised",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_L",
+    "pose": "Raised",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_L",
+    "pose": "Raised",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_L",
+    "pose": "Raised",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_L",
+    "pose": "Raised",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_L",
+    "pose": "Raised",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_L",
+    "pose": "Inward",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_L",
+    "pose": "Inward",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_L",
+    "pose": "Inward",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_L",
+    "pose": "Inward",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_L",
+    "pose": "Inward",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_L",
+    "pose": "Inward",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_R",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_R",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_R",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_R",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_R",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_R",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_R",
+    "pose": "Raised",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_R",
+    "pose": "Raised",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_R",
+    "pose": "Raised",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_R",
+    "pose": "Raised",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_R",
+    "pose": "Raised",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_R",
+    "pose": "Raised",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_R",
+    "pose": "Inward",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_R",
+    "pose": "Inward",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_R",
+    "pose": "Inward",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_R",
+    "pose": "Inward",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Brow_R",
+    "pose": "Inward",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Brow_R",
+    "pose": "Inward",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "Smile",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "Smile",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "Smile",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "Smile",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "Smile",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "Smile",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "A",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "A",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "A",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "A",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "A",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "A",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "I",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "I",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "I",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "I",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "I",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "I",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "U",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "U",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "U",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "U",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "U",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "U",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "E",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "E",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "E",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "E",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "E",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "E",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "O",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "O",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "O",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "O",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Mouth_Forms",
+    "pose": "O",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Mouth_Forms",
+    "pose": "O",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Muzzle_Base",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Muzzle_Base",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Muzzle_Base",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Muzzle_Base",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Muzzle_Base",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Muzzle_Base",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "Basis",
+    "projected_overlaps": 886,
+    "face_in_front": 886,
+    "face_behind": 0,
+    "min_face_depth_delta_m": 0.1076146550476551
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "Basis",
+    "projected_overlaps": 11,
+    "face_in_front": 11,
+    "face_behind": 0,
+    "min_face_depth_delta_m": 0.09936369955539703
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "Basis",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "RootSway",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "RootSway",
+    "projected_overlaps": 2068,
+    "face_in_front": 2068,
+    "face_behind": 0,
+    "min_face_depth_delta_m": 0.12250066827982664
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "RootSway",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "RootSway",
+    "projected_overlaps": 243,
+    "face_in_front": 243,
+    "face_behind": 0,
+    "min_face_depth_delta_m": 0.10914988815784454
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "RootSway",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "RootSway",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "MidLift",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "MidLift",
+    "projected_overlaps": 1133,
+    "face_in_front": 1133,
+    "face_behind": 0,
+    "min_face_depth_delta_m": 0.11993525922298431
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "MidLift",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "MidLift",
+    "projected_overlaps": 20,
+    "face_in_front": 20,
+    "face_behind": 0,
+    "min_face_depth_delta_m": 0.10432703793048859
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "MidLift",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "MidLift",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "TipCurl",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": -15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "TipCurl",
+    "projected_overlaps": 886,
+    "face_in_front": 886,
+    "face_behind": 0,
+    "min_face_depth_delta_m": 0.1076146550476551
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "TipCurl",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 0,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "TipCurl",
+    "projected_overlaps": 11,
+    "face_in_front": 11,
+    "face_behind": 0,
+    "min_face_depth_delta_m": 0.09936369955539703
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_L",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "TipCurl",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  },
+  {
+    "angle": 15,
+    "cheek": "CE_Cheek_R",
+    "face": "CE_Trunk_ThreeZones",
+    "pose": "TipCurl",
+    "projected_overlaps": 0,
+    "face_in_front": 0,
+    "face_behind": 0,
+    "min_face_depth_delta_m": null
+  }
+]
