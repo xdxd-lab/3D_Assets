@@ -1,0 +1,50 @@
+{
+  "blend": {
+    "object": "AB_Neck_Joint",
+    "triangles": 576,
+    "dimensions_m": [
+      0.2280000001192093,
+      0.20200000703334808,
+      0.14300000667572021
+    ],
+    "pivot_m": [
+      0.0,
+      0.0,
+      0.6499999761581421
+    ],
+    "materials": 1,
+    "morphs": [
+      "Basis",
+      "TurnLeft",
+      "TurnRight",
+      "TiltLeft",
+      "TiltRight"
+    ],
+    "pivot_px_top_left": [
+      1023.9999389648438,
+      778.240478515625
+    ]
+  },
+  "glb": {
+    "object": "AB_Neck_Joint",
+    "triangles": 576,
+    "dimensions_m": [
+      0.2280000001192093,
+      0.20200000703334808,
+      0.14300000667572021
+    ],
+    "pivot_m": [
+      0.0,
+      0.0,
+      0.6499999761581421
+    ],
+    "materials": 1,
+    "morphs": [
+      "Basis",
+      "TurnLeft",
+      "TurnRight",
+      "TiltLeft",
+      "TiltRight"
+    ]
+  }
+}
