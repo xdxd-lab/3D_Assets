@@ -1,0 +1,82 @@
+{
+  "neck-front.png": {
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 58575,
+    "partial_edge": 1677,
+    "max_weighted_brightening": 6.9450980392156865,
+    "above20": 0
+  },
+  "neck-tilt-minus10.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 8000,
+    "partial_edge": 626,
+    "max_weighted_brightening": 7.392156862745098,
+    "above20": 0
+  },
+  "neck-tilt-plus10.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 8007,
+    "partial_edge": 618,
+    "max_weighted_brightening": 7.294117647058823,
+    "above20": 0
+  },
+  "neck-yaw-minus15.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 7936,
+    "partial_edge": 623,
+    "max_weighted_brightening": 8.07843137254902,
+    "above20": 0
+  },
+  "neck-yaw-plus15.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 7936,
+    "partial_edge": 622,
+    "max_weighted_brightening": 7.270588235294118,
+    "above20": 0
+  }
+}
