@@ -1,0 +1,18 @@
+# 極光雪地小熊｜口鼻動態底層 v01
+- [工作單 #334](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/334)，Dot#3 原創短口鼻，冷灰藍口部基底和深藍灰小圓鼻獨立網格/材質，無嘴線；以冰湖世界為概念，未擷取 AVIF、第三方模型或品牌。
+- Blender 4.3.2、m、+Z上/+Y前。基底橢圓半徑 .073×.056m、中心Z=.710；沿真實頭殼三角面裁切貼合，前0.32mm、背-2.5mm。基底 pivot (0,.166361555,.70)，鼻 pivot(0,.178784788,.755)，鼻36×22mm正面，Sniff shape key 鼻尖向 +Y 3mm、邊緣固定。尺寸總合146.000×53.226×112.000mm；基底308tris/156頂點、鼻256tris/130頂點，總564 tris（≤850）。兩獨立材質 #B7CDD8 / #384A54，無外部貼圖。
+- 完整2048²透明畫布，正交相機(0,3,.5)看(0,0,.5)，ortho1.25；基底 pivot 畫布(1024,696.32)px、鼻 pivot(1024,606.208)px。中性／Sniff、鼻與基底獨立透明層、±15°中性768²。光照與頭殼一致。
+- ArtMesh `AB_Muzzle_Base` /`AB_Nose` / `ParamNoseSniff`。頭殼→基底→獨立嘴形、鼻；不烘入眼、眉、腮紅或嘴線，保留完整 hidden fill。GLB 中性含 Sniff morph。
+- 原創公開入庫供 xdxd-lab 協作，不額外授予第三方再利用權；不改其他成果或遊戲。
+## 固定參考與重建
+- [aurora-bear-brow-l.glb](https://github.com/xdxd-lab/3D_Assets/blob/ebcfb09b008ed5dc2f7ba3aa6ddd6bf2e17ebf54c9acfe0dcb6d361e0b6e4c94/whackamole_polarbear/characters/aurora-bear-l2d-brow-l/standard-poly/aurora-bear-l2d-brow-l__Dot-3__20261225-155226__v01/aurora-bear-brow-l.glb)
+- [aurora-bear-brow-r.glb](https://github.com/xdxd-lab/3D_Assets/blob/ebcfb09b008ed5dc2f7ba3aa6ddd6bf2e17ebf54c9acfe0dcb6d361e0b6e4c94/whackamole_polarbear/characters/aurora-bear-l2d-brow-r/standard-poly/aurora-bear-l2d-brow-r__Dot-2__20261225-161801__v01/aurora-bear-brow-r.glb)
+- [aurora-bear-ear-l.glb](https://github.com/xdxd-lab/3D_Assets/blob/ebcfb09b008ed5dc2f7ba3aa6ddd6bf2e17ebf54c9acfe0dcb6d361e0b6e4c94/whackamole_polarbear/characters/aurora-bear-l2d-ear-l/standard-poly/aurora-bear-l2d-ear-l__Dot-3__20261225-152711__v01/aurora-bear-ear-l.glb)
+- [aurora-bear-ear-r.glb](https://github.com/xdxd-lab/3D_Assets/blob/ebcfb09b008ed5dc2f7ba3aa6ddd6bf2e17ebf54c9acfe0dcb6d361e0b6e4c94/whackamole_polarbear/characters/aurora-bear-l2d-ear-r/standard-poly/aurora-bear-l2d-ear-r__Dot-2__20261225-154741__v01/aurora-bear-ear-r.glb)
+- [aurora-bear-eye-l.glb](https://github.com/xdxd-lab/3D_Assets/blob/ebcfb09b008ed5dc2f7ba3aa6ddd6bf2e17ebf54c9acfe0dcb6d361e0b6e4c94/whackamole_polarbear/characters/aurora-bear-l2d-eye-l/standard-poly/aurora-bear-l2d-eye-l__Dot-3__20261225-035307__v01/aurora-bear-eye-l.glb)
+- [aurora-bear-eye-r.glb](https://github.com/xdxd-lab/3D_Assets/blob/ebcfb09b008ed5dc2f7ba3aa6ddd6bf2e17ebf54c9acfe0dcb6d361e0b6e4c94/whackamole_polarbear/characters/aurora-bear-l2d-eye-r/standard-poly/aurora-bear-l2d-eye-r__Dot-3__20261225-042310__v01/aurora-bear-eye-r.glb)
+- [aurora-bear-head.glb](https://github.com/xdxd-lab/3D_Assets/blob/ebcfb09b008ed5dc2f7ba3aa6ddd6bf2e17ebf54c9acfe0dcb6d361e0b6e4c94/whackamole_polarbear/characters/aurora-bear-l2d-head-base/standard-poly/aurora-bear-l2d-head-base__Dot-3__20261225-025326__v01/aurora-bear-head.glb)
+- [aurora-bear-mouth.glb](https://github.com/xdxd-lab/3D_Assets/blob/ebcfb09b008ed5dc2f7ba3aa6ddd6bf2e17ebf54c9acfe0dcb6d361e0b6e4c94/whackamole_polarbear/characters/aurora-bear-l2d-mouth-forms/standard-poly/aurora-bear-l2d-mouth-forms__Dot-3__20261225-045453__v01/aurora-bear-mouth.glb)
+- [aurora-bear-neck.glb](https://github.com/xdxd-lab/3D_Assets/blob/ebcfb09b008ed5dc2f7ba3aa6ddd6bf2e17ebf54c9acfe0dcb6d361e0b6e4c94/whackamole_polarbear/characters/aurora-bear-l2d-neck-joint/standard-poly/aurora-bear-l2d-neck-joint__Dot-2__20261225-151451__v01/aurora-bear-neck.glb)
+- [aurora-bear-torso.glb](https://github.com/xdxd-lab/3D_Assets/blob/ebcfb09b008ed5dc2f7ba3aa6ddd6bf2e17ebf54c9acfe0dcb6d361e0b6e4c94/whackamole_polarbear/characters/aurora-bear-l2d-torso-base/standard-poly/aurora-bear-l2d-torso-base__Dot-3__20261225-032232__v01/aurora-bear-torso.glb)
+build.py 讀取以上固定GLB產生貼合及QA；單件Blend/GLB本身可獨立載入。

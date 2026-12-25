@@ -1,0 +1,110 @@
+{
+  "muzzle-base-layer.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 33635,
+    "edge": 1254,
+    "before_p99": 3.306039215686278,
+    "decontaminated_pixels": 0,
+    "white_lift_p99": 3.306039215686278,
+    "white_lift_max": 5.576470588235294,
+    "bbox": [
+      903,
+      587,
+      1145,
+      773
+    ]
+  },
+  "muzzle-front.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 33635,
+    "edge": 1254,
+    "before_p99": 26.665254901960807,
+    "decontaminated_pixels": 28,
+    "white_lift_p99": 5.443450980392163,
+    "white_lift_max": 10.870588235294118,
+    "bbox": [
+      903,
+      587,
+      1145,
+      773
+    ]
+  },
+  "muzzle-sniff.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 33635,
+    "edge": 1254,
+    "before_p99": 24.838588235294125,
+    "decontaminated_pixels": 28,
+    "white_lift_p99": 5.146745098039225,
+    "white_lift_max": 11.811764705882354,
+    "bbox": [
+      903,
+      587,
+      1145,
+      773
+    ]
+  },
+  "muzzle-yaw--15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "opaque": 4434,
+    "edge": 464,
+    "before_p99": 43.065647058823544,
+    "decontaminated_pixels": 20,
+    "white_lift_p99": 8.505411764705883,
+    "white_lift_max": 11.0,
+    "bbox": [
+      314,
+      219,
+      403,
+      291
+    ]
+  },
+  "muzzle-yaw-15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "opaque": 4433,
+    "edge": 467,
+    "before_p99": 40.02015686274487,
+    "decontaminated_pixels": 24,
+    "white_lift_p99": 7.691607843137235,
+    "white_lift_max": 11.941176470588236,
+    "bbox": [
+      365,
+      219,
+      455,
+      291
+    ]
+  },
+  "nose-layer.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque": 1504,
+    "edge": 281,
+    "before_p99": 3.8839215686274504,
+    "decontaminated_pixels": 0,
+    "white_lift_p99": 3.8839215686274504,
+    "white_lift_max": 6.066666666666666,
+    "bbox": [
+      993,
+      587,
+      1054,
+      625
+    ]
+  }
+}
