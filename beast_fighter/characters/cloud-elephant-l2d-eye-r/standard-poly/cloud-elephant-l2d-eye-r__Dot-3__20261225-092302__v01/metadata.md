@@ -1,0 +1,8 @@
+# 雲階小象｜右眼眨眼層 v001（L2D-120-079）
+
+- [工作單 #378](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/378)。Dot#3，2026-12-25 台北。原創霧藍角色的深灰眼線薄層，開、半閉、閉三態，單眼獨立。參考 [Beast Fighter README](https://github.com/xdxd-lab/beast_fighter/blob/f8ece18d9e2deff994c58bfe020303ce2253d3f4/README.md) 專案用途，不複製舊部件、圖包或第三方品牌資產。原創模型／材質公開入庫供 xdxd-lab 協作，不另授第三方重用權。
+- 固定 #375 頭部及 #379 左眼 GLB：[reference-head.glb](https://github.com/xdxd-lab/3D_Assets/blob/e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f/beast_fighter/characters/cloud-elephant-l2d-head-base/standard-poly/cloud-elephant-l2d-head-base__Dot-3__20261225-075208__v01/cloud-elephant-head.glb)、[reference-left.glb](https://github.com/xdxd-lab/3D_Assets/blob/7646b556309d67a20a988dd9dece5cd2d2c4f00157da62c5ca40c1b805f7cabb/beast_fighter/characters/cloud-elephant-l2d-eye-l/standard-poly/cloud-elephant-l2d-eye-l__Dot-3__20261225-085309__v01/cloud-elephant-eye-l.glb)。重建時下載到 build.py 同目錄，依連結所示命名。頭部曲面實際投影，左眼鏡像對照均只作 QA，不嵌入獨立右眼。
+- Blender4.3.2，m、+Z 上/+Y 前，GLB Y-up；角色自身右 X>0（正面畫面左側）；X=.1056,Z=.80，頭表面Y=.167054832，pivot(.1056,.170454830,.80)m，畫布(850.98496,532.48)px。130 verts、256 tris（上限350）、1材質；開眼 W×D×H=.037×.0146874×.046m，半閉寬41高約23mm、閉眼弧寬45mm。前面+Y3.4mm、背2.0mm，D 含曲率。
+- 色票 #39485C、roughness .62、Specular .22；霧藍 #91ACBF、暖粉 #D7A9A3 留其他分件。Basis=Open，Half/Closed 兩 morph targets 預設0；ParamEyeROpen 1=(0,0)、.5=(1,0)、0=(0,1)，分段線性，左眼 ParamEyeLOpen 不受影響。建議 ArtMesh CE_Eye_R 在頭殼前方，完整閉合 hidden fill。
+- 正交 (0,3,.5)→(0,0,.5)，ortho1.25，3×2048² RGBA 全畫布不裁切、±15° 768² 繞頸Z軸，4張雙眼 QA。Standard/None、exposure0/gamma1、三柔光與 #375/#379 一致。
+- 未修改遊戲及其他資產。未驗 Cubism PSD/ArtMesh/.moc3、實際完整角色、引擎與手機。

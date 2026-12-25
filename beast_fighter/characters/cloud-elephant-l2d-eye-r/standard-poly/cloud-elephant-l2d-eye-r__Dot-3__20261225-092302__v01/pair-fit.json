@@ -1,0 +1,38 @@
+{
+  "left_reference_sha": "7646b556309d67a20a988dd9dece5cd2d2c4f00157da62c5ca40c1b805f7cabb",
+  "head_reference_sha": "e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f",
+  "symmetry": [
+    {
+      "state": "open",
+      "points": 130,
+      "max_mirror_difference_m": 6.961822509765625e-05
+    },
+    {
+      "state": "half",
+      "points": 130,
+      "max_mirror_difference_m": 7.212162017822266e-05
+    },
+    {
+      "state": "closed",
+      "points": 130,
+      "max_mirror_difference_m": 7.289648056030273e-05
+    }
+  ],
+  "independent_right_wink": [
+    {
+      "state": "qa-both-open.png",
+      "left_drift_m": 0.0,
+      "left_points": 130
+    },
+    {
+      "state": "qa-right-half-left-open.png",
+      "left_drift_m": 0.0,
+      "left_points": 130
+    },
+    {
+      "state": "qa-right-closed-left-open.png",
+      "left_drift_m": 0.0,
+      "left_points": 130
+    }
+  ]
+}

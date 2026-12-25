@@ -1,0 +1,77 @@
+{
+  "eye-open.png": {
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 3349,
+    "partial_edge": 391,
+    "near_white_edge": 0
+  },
+  "eye-half.png": {
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 1801,
+    "partial_edge": 313,
+    "near_white_edge": 0
+  },
+  "eye-closed.png": {
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 446,
+    "partial_edge": 289,
+    "near_white_edge": 0
+  },
+  "eye-yaw-minus15.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 366,
+    "partial_edge": 139,
+    "near_white_edge": 0
+  },
+  "eye-yaw-plus15.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 453,
+    "partial_edge": 155,
+    "near_white_edge": 0
+  }
+}
