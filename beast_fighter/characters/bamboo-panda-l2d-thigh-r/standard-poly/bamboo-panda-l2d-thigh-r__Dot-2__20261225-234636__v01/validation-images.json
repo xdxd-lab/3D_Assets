@@ -1,0 +1,130 @@
+{
+  "qa-thigh-minus30.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      249,
+      110,
+      775,
+      846
+    ],
+    "nonzero_alpha": 287728,
+    "partial_alpha": 5699,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-thigh-neutral.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      249,
+      110,
+      775,
+      866
+    ],
+    "nonzero_alpha": 287685,
+    "partial_alpha": 5726,
+    "transparent_border": true,
+    "components": 1
+  },
+  "qa-thigh-plus30.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bbox": [
+      249,
+      110,
+      775,
+      846
+    ],
+    "nonzero_alpha": 287256,
+    "partial_alpha": 5668,
+    "transparent_border": true,
+    "components": 1
+  },
+  "thigh-minus30.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      694,
+      1281,
+      973,
+      1612
+    ],
+    "nonzero_alpha": 63251,
+    "partial_alpha": 1791,
+    "transparent_border": true,
+    "components": 1
+  },
+  "thigh-neutral.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      742,
+      1280,
+      978,
+      1636
+    ],
+    "nonzero_alpha": 63256,
+    "partial_alpha": 1785,
+    "transparent_border": true,
+    "components": 1
+  },
+  "thigh-plus30.png": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bbox": [
+      747,
+      1280,
+      1026,
+      1612
+    ],
+    "nonzero_alpha": 63252,
+    "partial_alpha": 1788,
+    "transparent_border": true,
+    "components": 1
+  },
+  "thigh-yaw--15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      280,
+      479,
+      369,
+      614
+    ],
+    "nonzero_alpha": 8984,
+    "partial_alpha": 583,
+    "transparent_border": true,
+    "components": 1
+  },
+  "thigh-yaw-15.png": {
+    "size": [
+      768,
+      768
+    ],
+    "bbox": [
+      280,
+      479,
+      369,
+      614
+    ],
+    "nonzero_alpha": 8984,
+    "partial_alpha": 583,
+    "transparent_border": true,
+    "components": 1
+  }
+}
