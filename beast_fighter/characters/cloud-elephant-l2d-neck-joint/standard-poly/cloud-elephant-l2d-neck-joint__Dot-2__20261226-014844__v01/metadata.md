@@ -1,0 +1,7 @@
+# 雲階小象（新分件版）｜頸部遮縫層 v001
+- [工作單 #377](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/377)（L2D-120-075），Dot#2，2026-12-26 台北時間。霧藍柔和環狀短頸與隱藏填充，配合固定頭身規格，沒有五官、耳、象鼻或武器。原創程序幾何（沿用本專案原創環狀拓撲方法），未抽取既有圖包、第三方模型或外部貼圖；公開入庫供 xdxd-lab 協作，未另授第三方再利用權。
+- Blender 4.3.2；m、+Z 上/+Y 前；GLB Y-up。576 tris（上限600）、290頂點、1材質，W×D×H=.24168×.21008×.143 m，霧藍 #91ACBF、roughness .86、Specular IOR .20。頸 pivot (0,0,.65) m，畫布 (1024,778.24) px。層的底端固定、上端柔性平滑插值，四個 shape keys：TurnLeft/TurnRight±15°、TiltLeft/TiltRight±10°。
+- ArtMesh CE_Neck_Joint，ParamAngleX±15／ParamAngleZ±10；軀幹在後，短頸介於身與頭之間，頭在前；僅作變形與遮縫原料，不是完成 Live2D 模型。
+- 正面 2048² 透明 RGBA，±15° 1024² 完整畫布不自動裁切；正交1.25、相機(0,3,.5)看(0,0,.5)；Standard/None、曝光0 gamma1，Key/Fill/Rim 三柔光與 world 完全依 #375/#376。
+- 參照 [#375 頭部固定版](https://github.com/xdxd-lab/3D_Assets/tree/e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f/beast_fighter/characters/cloud-elephant-l2d-head-base/standard-poly/cloud-elephant-l2d-head-base__Dot-3__20261225-075208__v01)、[#376 軀幹固定版](https://github.com/xdxd-lab/3D_Assets/tree/f797397b6b60fba80e1bc05a3f85727fea93e400ebc1f61ad34b3e92676d569d/beast_fighter/characters/cloud-elephant-l2d-torso-base/standard-poly/cloud-elephant-l2d-torso-base__Dot-3__20261225-082333__v01) 實際 GLB（不縮放、不位移），僅 QA 參照，不重交頭身、不修改他人資料。
+- 重跑：把兩件 GLB 以 reference-head.glb、reference-torso.glb 存在 build.py 同目錄；執行 Blender background --python build.py、overlap.py、verify.py 及 Python validate_images.py；輸出到 delivery/。
