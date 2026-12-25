@@ -1,0 +1,315 @@
+{
+  "neutral_bidirectional_max_m": 0.0,
+  "poses": [
+    {
+      "angle_y_deg": -30,
+      "mirror_err_m": 4.214684778958144e-08,
+      "elbow_world": [
+        0.323971152305603,
+        0.0,
+        0.4452756941318512
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -28,
+      "mirror_err_m": 6.664001972467304e-08,
+      "elbow_world": [
+        0.3195428252220154,
+        0.0,
+        0.44102513790130615
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -26,
+      "mirror_err_m": 6.664001972467304e-08,
+      "elbow_world": [
+        0.3149688243865967,
+        0.0,
+        0.4369317293167114
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -24,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.3102547824382782,
+        0.0,
+        0.43300044536590576
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -22,
+      "mirror_err_m": 6.664001972467304e-08,
+      "elbow_world": [
+        0.305406391620636,
+        0.0,
+        0.4292360246181488
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -20,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.3004295825958252,
+        0.0,
+        0.4256431460380554
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -18,
+      "mirror_err_m": 6.143906006172983e-08,
+      "elbow_world": [
+        0.2953304052352905,
+        0.0,
+        0.4222261309623718
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -16,
+      "mirror_err_m": 6.143906006172983e-08,
+      "elbow_world": [
+        0.2901151478290558,
+        0.0,
+        0.4189891815185547
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -14,
+      "mirror_err_m": 6.143906006172983e-08,
+      "elbow_world": [
+        0.2847900390625,
+        0.0,
+        0.4159362018108368
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -12,
+      "mirror_err_m": 6.664001972467304e-08,
+      "elbow_world": [
+        0.27936163544654846,
+        0.0,
+        0.4130709171295166
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -10,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.27383655309677124,
+        0.0,
+        0.41039684414863586
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -8,
+      "mirror_err_m": 6.143906006172983e-08,
+      "elbow_world": [
+        0.26822149753570557,
+        0.0,
+        0.40791720151901245
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -6,
+      "mirror_err_m": 6.143906006172983e-08,
+      "elbow_world": [
+        0.262523353099823,
+        0.0,
+        0.4056350588798523
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -4,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.2567490041255951,
+        0.0,
+        0.40355315804481506
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": -2,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.25090551376342773,
+        0.0,
+        0.4016740322113037
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 0,
+      "mirror_err_m": 0.0,
+      "elbow_world": [
+        0.24500000476837158,
+        0.0,
+        0.3999999761581421
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 2,
+      "mirror_err_m": 6.664001972467304e-08,
+      "elbow_world": [
+        0.23903967440128326,
+        0.0,
+        0.39853307604789734
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 4,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.23303177952766418,
+        0.0,
+        0.39727506041526794
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 6,
+      "mirror_err_m": 6.143906006172983e-08,
+      "elbow_world": [
+        0.22698362171649933,
+        0.0,
+        0.39622747898101807
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 8,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.22090265154838562,
+        0.0,
+        0.39539164304733276
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 10,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.21479617059230804,
+        0.0,
+        0.39476850628852844
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 12,
+      "mirror_err_m": 6.664001972467304e-08,
+      "elbow_world": [
+        0.2086716592311859,
+        0.0,
+        0.39435887336730957
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 14,
+      "mirror_err_m": 6.664001972467304e-08,
+      "elbow_world": [
+        0.20253658294677734,
+        0.0,
+        0.39416322112083435
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 16,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.19639840722084045,
+        0.0,
+        0.3941818177700043
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 18,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.19026467204093933,
+        0.0,
+        0.39441460371017456
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 20,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.18414276838302612,
+        0.0,
+        0.3948613405227661
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 22,
+      "mirror_err_m": 6.664001972467304e-08,
+      "elbow_world": [
+        0.17804016172885895,
+        0.0,
+        0.3955214321613312
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 24,
+      "mirror_err_m": 6.143906006172983e-08,
+      "elbow_world": [
+        0.17196431756019592,
+        0.0,
+        0.39639413356781006
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 26,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.1659226417541504,
+        0.0,
+        0.39747828245162964
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 28,
+      "mirror_err_m": 6.664001972467304e-08,
+      "elbow_world": [
+        0.15992246568202972,
+        0.0,
+        0.3987726867198944
+      ],
+      "left_unchanged": true
+    },
+    {
+      "angle_y_deg": 30,
+      "mirror_err_m": 5.960464477539063e-08,
+      "elbow_world": [
+        0.1539711207151413,
+        0.0,
+        0.40027567744255066
+      ],
+      "left_unchanged": true
+    }
+  ]
+}
