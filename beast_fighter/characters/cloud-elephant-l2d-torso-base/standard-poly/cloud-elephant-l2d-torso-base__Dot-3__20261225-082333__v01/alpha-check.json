@@ -1,0 +1,65 @@
+{
+  "torso-front.png": {
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque_pixels": 390753,
+    "edge_pixels_alpha_8_to_254": 4060,
+    "max_weighted_neutral_brightening_255": 5.623529411764705,
+    "edge_samples_above_20": 0,
+    "median_opaque_rgb": [
+      121.0,
+      146.0,
+      162.0
+    ]
+  },
+  "torso-yaw-minus15.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque_pixels": 53828,
+    "edge_pixels_alpha_8_to_254": 1514,
+    "max_weighted_neutral_brightening_255": 7.9411764705882355,
+    "edge_samples_above_20": 0,
+    "median_opaque_rgb": [
+      121.0,
+      145.0,
+      162.0
+    ]
+  },
+  "torso-yaw-plus15.png": {
+    "dimensions": [
+      768,
+      768
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque_pixels": 53828,
+    "edge_pixels_alpha_8_to_254": 1513,
+    "max_weighted_neutral_brightening_255": 6.666666666666667,
+    "edge_samples_above_20": 0,
+    "median_opaque_rgb": [
+      121.0,
+      145.0,
+      161.0
+    ]
+  }
+}
