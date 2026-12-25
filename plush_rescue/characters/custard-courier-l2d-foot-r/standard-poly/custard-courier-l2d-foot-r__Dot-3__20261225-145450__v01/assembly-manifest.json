@@ -1,0 +1,98 @@
+{
+  "custard-courier-brow-l.glb": {
+    "triangles": 128,
+    "mesh_count": 1
+  },
+  "custard-courier-brow-r.glb": {
+    "triangles": 128,
+    "mesh_count": 1
+  },
+  "custard-courier-cheeks.glb": {
+    "triangles": 280,
+    "mesh_count": 2
+  },
+  "custard-courier-ear-l.glb": {
+    "triangles": 720,
+    "mesh_count": 1
+  },
+  "custard-courier-ear-r.glb": {
+    "triangles": 720,
+    "mesh_count": 1
+  },
+  "custard-courier-eye-l.glb": {
+    "triangles": 256,
+    "mesh_count": 1
+  },
+  "custard-courier-eye-r.glb": {
+    "triangles": 256,
+    "mesh_count": 1
+  },
+  "custard-courier-foot-l.glb": {
+    "triangles": 648,
+    "mesh_count": 1
+  },
+  "custard-courier-foot-r.glb": {
+    "triangles": 648,
+    "mesh_count": 1
+  },
+  "custard-courier-forearm-l.glb": {
+    "triangles": 720,
+    "mesh_count": 1
+  },
+  "custard-courier-forearm-r.glb": {
+    "triangles": 720,
+    "mesh_count": 1
+  },
+  "custard-courier-head.glb": {
+    "triangles": 1216,
+    "mesh_count": 1
+  },
+  "custard-courier-mouth.glb": {
+    "triangles": 384,
+    "mesh_count": 1
+  },
+  "custard-courier-muzzle.glb": {
+    "triangles": 572,
+    "mesh_count": 2
+  },
+  "custard-courier-neck.glb": {
+    "triangles": 480,
+    "mesh_count": 1
+  },
+  "custard-courier-paw-l.glb": {
+    "triangles": 720,
+    "mesh_count": 1
+  },
+  "custard-courier-paw-r.glb": {
+    "triangles": 720,
+    "mesh_count": 1
+  },
+  "custard-courier-shin-l.glb": {
+    "triangles": 720,
+    "mesh_count": 1
+  },
+  "custard-courier-shin-r.glb": {
+    "triangles": 720,
+    "mesh_count": 1
+  },
+  "custard-courier-thigh-l.glb": {
+    "triangles": 720,
+    "mesh_count": 1
+  },
+  "custard-courier-thigh-r.glb": {
+    "triangles": 720,
+    "mesh_count": 1
+  },
+  "custard-courier-torso.glb": {
+    "triangles": 1472,
+    "mesh_count": 1
+  },
+  "custard-courier-upper-arm-l.glb": {
+    "triangles": 720,
+    "mesh_count": 1
+  },
+  "custard-courier-upper-arm-r.glb": {
+    "triangles": 720,
+    "mesh_count": 1
+  }
+}
