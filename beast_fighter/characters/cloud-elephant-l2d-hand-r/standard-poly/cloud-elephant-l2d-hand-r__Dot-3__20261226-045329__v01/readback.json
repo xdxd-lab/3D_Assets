@@ -1,0 +1,3500 @@
+{
+  "blend": {
+    "pivot": [
+      0.25999999046325684,
+      0.0,
+      0.27000001072883606
+    ],
+    "shapes": [
+      {
+        "weight": 0.0,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.11211764812469482,
+          0.07464705780148506,
+          0.12400001287460327
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.1,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.1146453320980072,
+          0.074138592928648,
+          0.12490001320838928
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.2,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.11717301607131958,
+          0.07363012433052063,
+          0.1258000135421753
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.3,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.11970070004463196,
+          0.07312165945768356,
+          0.1267000138759613
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.4,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.12222838401794434,
+          0.0726131945848465,
+          0.12760001420974731
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.5,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.12475606799125671,
+          0.07210472598671913,
+          0.12850001454353333
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.6,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.12743210792541504,
+          0.07159626111388206,
+          0.12940001487731934
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.7,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.13018059730529785,
+          0.07111601158976555,
+          0.13030001521110535
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.8,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.13292908668518066,
+          0.07064519077539444,
+          0.13120001554489136
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.9,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.13567757606506348,
+          0.07017436623573303,
+          0.13210001587867737
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 1.0,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.1384260654449463,
+          0.0701083317399025,
+          0.13300001621246338
+        ],
+        "mirror_max_m": 0.0
+      }
+    ],
+    "joint_checks": [
+      {
+        "open": 0.0,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      }
+    ]
+  },
+  "glb": {
+    "pivot": [
+      0.25999999046325684,
+      0.0,
+      0.27000001072883606
+    ],
+    "shapes": [
+      {
+        "weight": 0.0,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.11211764812469482,
+          0.07464705780148506,
+          0.12400001287460327
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.1,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.1146453320980072,
+          0.074138592928648,
+          0.12490001320838928
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.2,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.11717301607131958,
+          0.07363012433052063,
+          0.1258000135421753
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.3,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.11970070004463196,
+          0.07312165945768356,
+          0.1267000138759613
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.4,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.12222838401794434,
+          0.0726131945848465,
+          0.12760001420974731
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.5,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.12475606799125671,
+          0.07210472598671913,
+          0.12850001454353333
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.6,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.12743210792541504,
+          0.07159626111388206,
+          0.12940001487731934
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.7,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.13018059730529785,
+          0.07111601158976555,
+          0.13030001521110535
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.8,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.13292908668518066,
+          0.07064519077539444,
+          0.13120001554489136
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 0.9,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.13567757606506348,
+          0.07017436623573303,
+          0.13210001587867737
+        ],
+        "mirror_max_m": 0.0
+      },
+      {
+        "weight": 1.0,
+        "triangles": 720,
+        "verts": 362,
+        "dims": [
+          0.1384260654449463,
+          0.0701083317399025,
+          0.13300001621246338
+        ],
+        "mirror_max_m": 0.0
+      }
+    ],
+    "joint_checks": [
+      {
+        "open": 0.0,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.0,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.1,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.2,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.3,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.4,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.5,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.6,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.7,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.8,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 0.9,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -30,
+        "wrist": -15,
+        "overlap_m": 0.0532262921333313,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -30,
+        "wrist": 0,
+        "overlap_m": 0.0533902645111084,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -30,
+        "wrist": 15,
+        "overlap_m": 0.0530247688293457,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -20,
+        "wrist": -15,
+        "overlap_m": 0.05326735973358154,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -20,
+        "wrist": 0,
+        "overlap_m": 0.05304253101348877,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -20,
+        "wrist": 15,
+        "overlap_m": 0.053255438804626465,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -10,
+        "wrist": -15,
+        "overlap_m": 0.053164660930633545,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -10,
+        "wrist": 0,
+        "overlap_m": 0.0531153678894043,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": -10,
+        "wrist": 15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 0,
+        "wrist": -15,
+        "overlap_m": 0.05302464962005615,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 0,
+        "wrist": 0,
+        "overlap_m": 0.053298890590667725,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 0,
+        "wrist": 15,
+        "overlap_m": 0.05269354581832886,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 10,
+        "wrist": -15,
+        "overlap_m": 0.05325549840927124,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 10,
+        "wrist": 0,
+        "overlap_m": 0.052794039249420166,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 10,
+        "wrist": 15,
+        "overlap_m": 0.052790939807891846,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 20,
+        "wrist": -15,
+        "overlap_m": 0.05299782752990723,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 20,
+        "wrist": 0,
+        "overlap_m": 0.052692711353302,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 20,
+        "wrist": 15,
+        "overlap_m": 0.05326282978057861,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 30,
+        "wrist": -15,
+        "overlap_m": 0.052693724632263184,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 30,
+        "wrist": 0,
+        "overlap_m": 0.05298781394958496,
+        "samples": 149
+      },
+      {
+        "open": 1.0,
+        "elbow": 30,
+        "wrist": 15,
+        "overlap_m": 0.05322617292404175,
+        "samples": 149
+      }
+    ]
+  }
+}
