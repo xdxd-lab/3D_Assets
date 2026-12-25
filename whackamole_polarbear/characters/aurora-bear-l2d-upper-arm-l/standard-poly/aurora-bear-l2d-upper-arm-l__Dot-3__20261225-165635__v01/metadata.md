@@ -1,0 +1,21 @@
+# 極光雪地小熊｜左上臂 v01
+- [工作單 #342](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/342)，Dot#3 原創雪白毛絨分件，局部圓肩與收窄肘端，參考冰湖角色用途，未擷取第三方素材或品牌。
+- Blender 4.3.2、米、+Z上/+Y前，角色左X<0；肩 pivot(-.19,0,.57)、肘(-.235,0,.40)，肩肘距175.855mm，局部肘(-.045,0,-.17)。軸向肩端隱藏59mm、肘端33mm；肩球寬156mm、深118mm，整體167.032×118.000×262.008mm。362頂點、336四角面/48三角面，720tris（≤900），單材質 #EEECE5，無外部貼圖。
+- 中性及肩Y軸±30°，F1/10/20/30=0/+30/-30/0；GLB僅中性無動畫。右側可對稱 X 加反轉面序與 pivot(.19,0,.57)，肘(.235,0,.40)。後續前臂依實際肘根搭接。
+- 同畫布2048² RGBA、正交(0,3,.5)看(0,0,.5)，ortho1.25，肩投影(1335.296,909.312)px、肘(1409.024,1187.84)px；±15°768²。共用小熊暖冷柔光。
+- ArtMesh `AB_UpperArm_L` / `ParamUpperArmLAngle`；肩藏於軀幹內、肘端由前臂重疊；手臂順序依姿態，前臂跟隨肘。完整 hidden fill，僅驗證用灰模不入正式PNG/GLB。
+- 原創公開入庫供 xdxd-lab 協作，不額外授予第三方重用權；未改遊戲及既有成果。
+## QA 固定參考
+- [aurora-bear-brow-l.glb](https://github.com/xdxd-lab/3D_Assets/blob/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-brow-l/standard-poly/aurora-bear-l2d-brow-l__Dot-3__20261225-155226__v01/aurora-bear-brow-l.glb)
+- [aurora-bear-brow-r.glb](https://github.com/xdxd-lab/3D_Assets/blob/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-brow-r/standard-poly/aurora-bear-l2d-brow-r__Dot-2__20261225-161801__v01/aurora-bear-brow-r.glb)
+- [aurora-bear-cheeks.glb](https://github.com/xdxd-lab/3D_Assets/blob/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01/aurora-bear-cheeks.glb)
+- [aurora-bear-ear-l.glb](https://github.com/xdxd-lab/3D_Assets/blob/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-ear-l/standard-poly/aurora-bear-l2d-ear-l__Dot-3__20261225-152711__v01/aurora-bear-ear-l.glb)
+- [aurora-bear-ear-r.glb](https://github.com/xdxd-lab/3D_Assets/blob/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-ear-r/standard-poly/aurora-bear-l2d-ear-r__Dot-2__20261225-154741__v01/aurora-bear-ear-r.glb)
+- [aurora-bear-eye-l.glb](https://github.com/xdxd-lab/3D_Assets/blob/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-eye-l/standard-poly/aurora-bear-l2d-eye-l__Dot-3__20261225-035307__v01/aurora-bear-eye-l.glb)
+- [aurora-bear-eye-r.glb](https://github.com/xdxd-lab/3D_Assets/blob/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-eye-r/standard-poly/aurora-bear-l2d-eye-r__Dot-3__20261225-042310__v01/aurora-bear-eye-r.glb)
+- [aurora-bear-head.glb](https://github.com/xdxd-lab/3D_Assets/blob/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-head-base/standard-poly/aurora-bear-l2d-head-base__Dot-3__20261225-025326__v01/aurora-bear-head.glb)
+- [aurora-bear-mouth.glb](https://github.com/xdxd-lab/3D_Assets/blob/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-mouth-forms/standard-poly/aurora-bear-l2d-mouth-forms__Dot-3__20261225-045453__v01/aurora-bear-mouth.glb)
+- [aurora-bear-muzzle.glb](https://github.com/xdxd-lab/3D_Assets/blob/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-muzzle/standard-poly/aurora-bear-l2d-muzzle__Dot-3__20261225-162438__v01/aurora-bear-muzzle.glb)
+- [aurora-bear-neck.glb](https://github.com/xdxd-lab/3D_Assets/blob/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-neck-joint/standard-poly/aurora-bear-l2d-neck-joint__Dot-2__20261225-151451__v01/aurora-bear-neck.glb)
+- [aurora-bear-torso.glb](https://github.com/xdxd-lab/3D_Assets/blob/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-torso-base/standard-poly/aurora-bear-l2d-torso-base__Dot-3__20261225-032232__v01/aurora-bear-torso.glb)
+build.py 需以上已交付GLB作角色組裝QA；成品獨立載入不依賴它們。
