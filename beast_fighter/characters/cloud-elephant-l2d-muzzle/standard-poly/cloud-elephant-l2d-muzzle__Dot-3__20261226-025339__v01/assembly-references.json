@@ -1,0 +1,46 @@
+{
+  "repo": "xdxd-lab/3D_Assets",
+  "ref": "f73ea0ec6e421847e1732ae8c94fee7339bef3f898c9bccf03187fc881047465",
+  "references": [
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-brow-l/standard-poly/cloud-elephant-l2d-brow-l__Dot-3__20261226-022305__v01/cloud-elephant-brow-l.glb",
+      "sha": "0a538258bf827cf25bbbbbeceac6b914f677cf2ce2b440931520a0e3df9cc3cd",
+      "size": 25448
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-brow-r/standard-poly/cloud-elephant-l2d-brow-r__Dot-2__20261226-024423__v01/cloud-elephant-brow-r.glb",
+      "sha": "d4926472dbf8f4152d70298065d58c4aed20519520f3efb9300bdb54b6db6c3a",
+      "size": 25600
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-ear-l/standard-poly/cloud-elephant-l2d-ear-l__Dot-3__20261226-015233__v01/cloud-elephant-ear-l.glb",
+      "sha": "c5a8f82a09cf9a9463a631427ab50d86f250751670531394171ac2e65175ae1a",
+      "size": 15668
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-ear-r/standard-poly/cloud-elephant-l2d-ear-r__Dot-2__20261226-022019__v01/cloud-elephant-ear-r.glb",
+      "sha": "776c7655ee6d612b6c1a2a47c4950e01dc302e3e762fdf86b5926994b1a7a685",
+      "size": 15668
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-eye-l/standard-poly/cloud-elephant-l2d-eye-l__Dot-3__20261225-085309__v01/cloud-elephant-eye-l.glb",
+      "sha": "1616e487bba0946d5b7d8f38d365938b80f83dbf52d44332b970249735c5bcc3",
+      "size": 13160
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-eye-r/standard-poly/cloud-elephant-l2d-eye-r__Dot-3__20261225-092302__v01/cloud-elephant-eye-r.glb",
+      "sha": "ad3fca38137f716a2e079cee64945fe8e844c0bf912e17ba4ef2d68c93c5c60a",
+      "size": 13164
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-head-base/standard-poly/cloud-elephant-l2d-head-base__Dot-3__20261225-075208__v01/cloud-elephant-head.glb",
+      "sha": "17a86785b89b31e87373a94c9241cee04586e2c6fee48cab63f867ffa787bb78",
+      "size": 23224
+    },
+    {
+      "path": "beast_fighter/characters/cloud-elephant-l2d-mouth-forms/standard-poly/cloud-elephant-l2d-mouth-forms__Dot-3__20261225-095551__v01/cloud-elephant-mouth.glb",
+      "sha": "c588d19411afdc6c45f76464cf6e8811e896e96624ffd95c2266998b9968cc6d",
+      "size": 47768
+    }
+  ]
+}

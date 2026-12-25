@@ -1,0 +1,960 @@
+{
+  "blend": {
+    "patch_triangles": 276,
+    "trunk_triangles": 480,
+    "patch_vertices": 140,
+    "trunk_vertices": 242,
+    "patch_pivot": [
+      0.0,
+      0.16921739280223846,
+      0.699999988079071
+    ],
+    "trunk_pivot": [
+      0.0,
+      0.18324565887451172,
+      0.7620000243186951
+    ],
+    "min_mouth_patch_clearance_m": 0.0009559839963912964,
+    "mouth_samples": 258048,
+    "poses": [
+      {
+        "weights": [
+          0,
+          0,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16789883002638817,
+          0.18975338339805603,
+          0.16347116231918335
+        ]
+      },
+      {
+        "weights": [
+          0,
+          0,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16813121363520622,
+          0.1871902048587799,
+          0.15231406688690186
+        ]
+      },
+      {
+        "weights": [
+          0,
+          0,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16840189322829247,
+          0.1846269965171814,
+          0.14848333597183228
+        ]
+      },
+      {
+        "weights": [
+          0,
+          0.5,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16786180064082146,
+          0.19425338506698608,
+          0.15597116947174072
+        ]
+      },
+      {
+        "weights": [
+          0,
+          0.5,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.1681324951350689,
+          0.19169017672538757,
+          0.14481407403945923
+        ]
+      },
+      {
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16840317472815514,
+          0.18912699818611145,
+          0.14098334312438965
+        ]
+      },
+      {
+        "weights": [
+          0,
+          1,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16786309704184532,
+          0.19875338673591614,
+          0.1484711766242981
+        ]
+      },
+      {
+        "weights": [
+          0,
+          1,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16813377663493156,
+          0.19619020819664001,
+          0.1373140811920166
+        ]
+      },
+      {
+        "weights": [
+          0,
+          1,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.168404471129179,
+          0.1936269998550415,
+          0.13348335027694702
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          0,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17589883133769035,
+          0.19325336813926697,
+          0.16347122192382812
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          0,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.1761312000453472,
+          0.19069018959999084,
+          0.15231412649154663
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          0,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17640187963843346,
+          0.18812701106071472,
+          0.14848339557647705
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          0.5,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17586178705096245,
+          0.1977533996105194,
+          0.1559712290763855
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17613248154520988,
+          0.1951901912689209,
+          0.144814133644104
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          0.5,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17640316113829613,
+          0.1926269829273224,
+          0.14098340272903442
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          1,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.1758630834519863,
+          0.20225337147712708,
+          0.14847123622894287
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          1,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17613376304507256,
+          0.19969019293785095,
+          0.13731414079666138
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          1,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 187,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17640445753932,
+          0.19712701439857483,
+          0.1334834098815918
+        ]
+      },
+      {
+        "weights": [
+          1,
+          0,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 189,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.18389881774783134,
+          0.1967533826828003,
+          0.1634712815284729
+        ]
+      },
+      {
+        "weights": [
+          1,
+          0,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 189,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.1841311864554882,
+          0.19419017434120178,
+          0.1523141860961914
+        ]
+      },
+      {
+        "weights": [
+          1,
+          0,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 189,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.18440188094973564,
+          0.19162699580192566,
+          0.14848345518112183
+        ]
+      },
+      {
+        "weights": [
+          1,
+          0.5,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 189,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.18386180326342583,
+          0.20125338435173035,
+          0.15597128868103027
+        ]
+      },
+      {
+        "weights": [
+          1,
+          0.5,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 189,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.18413249775767326,
+          0.19869020581245422,
+          0.14481419324874878
+        ]
+      },
+      {
+        "weights": [
+          1,
+          0.5,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 189,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.1844031773507595,
+          0.1961269974708557,
+          0.1409834623336792
+        ]
+      },
+      {
+        "weights": [
+          1,
+          1,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 189,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.1838630847632885,
+          0.2057533860206604,
+          0.14847129583358765
+        ]
+      },
+      {
+        "weights": [
+          1,
+          1,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 189,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.18413377925753593,
+          0.2031901776790619,
+          0.13731420040130615
+        ]
+      },
+      {
+        "weights": [
+          1,
+          1,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 189,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.18440445885062218,
+          0.20062699913978577,
+          0.13348346948623657
+        ]
+      }
+    ]
+  },
+  "glb": {
+    "patch_triangles": 276,
+    "trunk_triangles": 480,
+    "patch_vertices": 461,
+    "trunk_vertices": 274,
+    "patch_pivot": [
+      0.0,
+      0.16921739280223846,
+      0.699999988079071
+    ],
+    "trunk_pivot": [
+      0.0,
+      0.18324565887451172,
+      0.7620000243186951
+    ],
+    "min_mouth_patch_clearance_m": 0.0009559839963912964,
+    "mouth_samples": 258048,
+    "poses": [
+      {
+        "weights": [
+          0,
+          0,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16789883002638817,
+          0.18975338339805603,
+          0.16347116231918335
+        ]
+      },
+      {
+        "weights": [
+          0,
+          0,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16813121363520622,
+          0.1871902048587799,
+          0.15231406688690186
+        ]
+      },
+      {
+        "weights": [
+          0,
+          0,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16840189322829247,
+          0.1846269965171814,
+          0.14848333597183228
+        ]
+      },
+      {
+        "weights": [
+          0,
+          0.5,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16786180064082146,
+          0.19425338506698608,
+          0.15597116947174072
+        ]
+      },
+      {
+        "weights": [
+          0,
+          0.5,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.1681324951350689,
+          0.19169017672538757,
+          0.14481407403945923
+        ]
+      },
+      {
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16840317472815514,
+          0.18912699818611145,
+          0.14098334312438965
+        ]
+      },
+      {
+        "weights": [
+          0,
+          1,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16786309704184532,
+          0.19875338673591614,
+          0.1484711766242981
+        ]
+      },
+      {
+        "weights": [
+          0,
+          1,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.16813377663493156,
+          0.19619020819664001,
+          0.1373140811920166
+        ]
+      },
+      {
+        "weights": [
+          0,
+          1,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03225944936275482,
+        "dims_m": [
+          0.168404471129179,
+          0.1936269998550415,
+          0.13348335027694702
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          0,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17589883133769035,
+          0.19325336813926697,
+          0.16347122192382812
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          0,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.1761312000453472,
+          0.19069018959999084,
+          0.15231412649154663
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          0,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17640187963843346,
+          0.18812701106071472,
+          0.14848339557647705
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          0.5,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17586178705096245,
+          0.1977533996105194,
+          0.1559712290763855
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17613248154520988,
+          0.1951901912689209,
+          0.144814133644104
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          0.5,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17640316113829613,
+          0.1926269829273224,
+          0.14098340272903442
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          1,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.1758630834519863,
+          0.20225337147712708,
+          0.14847123622894287
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          1,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17613376304507256,
+          0.19969019293785095,
+          0.13731414079666138
+        ]
+      },
+      {
+        "weights": [
+          0.5,
+          1,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 219,
+        "min_forward_clearance_m": 0.03312647342681885,
+        "dims_m": [
+          0.17640445753932,
+          0.19712701439857483,
+          0.1334834098815918
+        ]
+      },
+      {
+        "weights": [
+          1,
+          0,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 221,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.18389881774783134,
+          0.1967533826828003,
+          0.1634712815284729
+        ]
+      },
+      {
+        "weights": [
+          1,
+          0,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 221,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.1841311864554882,
+          0.19419017434120178,
+          0.1523141860961914
+        ]
+      },
+      {
+        "weights": [
+          1,
+          0,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 221,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.18440188094973564,
+          0.19162699580192566,
+          0.14848345518112183
+        ]
+      },
+      {
+        "weights": [
+          1,
+          0.5,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 221,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.18386180326342583,
+          0.20125338435173035,
+          0.15597128868103027
+        ]
+      },
+      {
+        "weights": [
+          1,
+          0.5,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 221,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.18413249775767326,
+          0.19869020581245422,
+          0.14481419324874878
+        ]
+      },
+      {
+        "weights": [
+          1,
+          0.5,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 221,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.1844031773507595,
+          0.1961269974708557,
+          0.1409834623336792
+        ]
+      },
+      {
+        "weights": [
+          1,
+          1,
+          0
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 221,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.1838630847632885,
+          0.2057533860206604,
+          0.14847129583358765
+        ]
+      },
+      {
+        "weights": [
+          1,
+          1,
+          0.5
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 221,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.18413377925753593,
+          0.2031901776790619,
+          0.13731420040130615
+        ]
+      },
+      {
+        "weights": [
+          1,
+          1,
+          1
+        ],
+        "mouth_occluded": 0,
+        "root_sample_count": 25,
+        "buried_samples": 25,
+        "forward_samples": 221,
+        "min_forward_clearance_m": 0.03399345278739929,
+        "dims_m": [
+          0.18440445885062218,
+          0.20062699913978577,
+          0.13348346948623657
+        ]
+      }
+    ]
+  }
+}

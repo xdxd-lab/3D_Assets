@@ -1,0 +1,122 @@
+{
+  "muzzle-base-layer.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque_pixels": 23501,
+    "partial_alpha_pixels": 1104,
+    "white_edge_pixels": 0,
+    "bbox": [
+      908,
+      630,
+      1140,
+      766
+    ]
+  },
+  "muzzle-front.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque_pixels": 56029,
+    "partial_alpha_pixels": 2506,
+    "white_edge_pixels": 0,
+    "bbox": [
+      797,
+      540,
+      1140,
+      810
+    ]
+  },
+  "muzzle-yaw--15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "opaque_pixels": 7816,
+    "partial_alpha_pixels": 972,
+    "white_edge_pixels": 0,
+    "bbox": [
+      256,
+      201,
+      402,
+      304
+    ]
+  },
+  "muzzle-yaw-15.png": {
+    "resolution": [
+      768,
+      768
+    ],
+    "opaque_pixels": 6889,
+    "partial_alpha_pixels": 762,
+    "white_edge_pixels": 0,
+    "bbox": [
+      343,
+      201,
+      452,
+      304
+    ]
+  },
+  "trunk-basis.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque_pixels": 33193,
+    "partial_alpha_pixels": 1753,
+    "white_edge_pixels": 0,
+    "bbox": [
+      797,
+      540,
+      1075,
+      810
+    ]
+  },
+  "trunk-midlift.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque_pixels": 31518,
+    "partial_alpha_pixels": 1677,
+    "white_edge_pixels": 0,
+    "bbox": [
+      797,
+      540,
+      1075,
+      785
+    ]
+  },
+  "trunk-rootsway.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque_pixels": 35564,
+    "partial_alpha_pixels": 1831,
+    "white_edge_pixels": 0,
+    "bbox": [
+      771,
+      540,
+      1075,
+      810
+    ]
+  },
+  "trunk-tipcurl.png": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "opaque_pixels": 31280,
+    "partial_alpha_pixels": 1634,
+    "white_edge_pixels": 0,
+    "bbox": [
+      796,
+      540,
+      1075,
+      785
+    ]
+  }
+}
