@@ -1,0 +1,330 @@
+[
+  {
+    "label": "blend_visual",
+    "meshes": 1,
+    "triangles": 410,
+    "materials": [
+      "Aurora lilac ice",
+      "Deep blue fracture",
+      "Frosted blue ice",
+      "Glacial aqua",
+      "Powder snow pearl"
+    ],
+    "bounds_m": [
+      [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      [
+        0.5,
+        0.0,
+        0.25
+      ]
+    ],
+    "invalid_triangles": 0,
+    "opening_violation_vertices": 0,
+    "seam_profile_points": 21,
+    "seam_profile_yz_m": [
+      [
+        -0.5,
+        0.0
+      ],
+      [
+        -0.5,
+        0.092
+      ],
+      [
+        -0.5,
+        0.19
+      ],
+      [
+        -0.42,
+        0.0
+      ],
+      [
+        -0.42,
+        0.092
+      ],
+      [
+        -0.42,
+        0.22
+      ],
+      [
+        -0.33,
+        0.0
+      ],
+      [
+        -0.33,
+        0.092
+      ],
+      [
+        -0.33,
+        0.23
+      ],
+      [
+        -0.24,
+        0.0
+      ],
+      [
+        -0.24,
+        0.092
+      ],
+      [
+        -0.24,
+        0.2
+      ],
+      [
+        -0.15,
+        0.0
+      ],
+      [
+        -0.15,
+        0.092
+      ],
+      [
+        -0.15,
+        0.19
+      ],
+      [
+        -0.075,
+        0.0
+      ],
+      [
+        -0.075,
+        0.092
+      ],
+      [
+        -0.075,
+        0.158
+      ],
+      [
+        -0.045,
+        0.0
+      ],
+      [
+        -0.025,
+        0.055
+      ],
+      [
+        0.0,
+        0.105
+      ]
+    ],
+    "seam_no_overlap_volume": true,
+    "welded_geometric_edges": 615,
+    "welded_edge_incidence": {
+      "2": 615
+    }
+  },
+  {
+    "label": "blend_collision",
+    "meshes": 1,
+    "triangles": 12,
+    "materials": [
+      "Collision proxy"
+    ],
+    "bounds_m": [
+      [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      [
+        0.5,
+        0.0,
+        0.25
+      ]
+    ],
+    "invalid_triangles": 0,
+    "opening_violation_vertices": 0,
+    "seam_profile_points": 4,
+    "seam_profile_yz_m": [
+      [
+        -0.5,
+        0.0
+      ],
+      [
+        -0.5,
+        0.25
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.25
+      ]
+    ],
+    "seam_no_overlap_volume": true,
+    "welded_geometric_edges": 18,
+    "welded_edge_incidence": {
+      "2": 18
+    }
+  },
+  {
+    "label": "glb_visual",
+    "meshes": 1,
+    "triangles": 410,
+    "materials": [
+      "Aurora lilac ice",
+      "Deep blue fracture",
+      "Frosted blue ice",
+      "Glacial aqua",
+      "Powder snow pearl"
+    ],
+    "bounds_m": [
+      [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      [
+        0.5,
+        0.0,
+        0.25
+      ]
+    ],
+    "invalid_triangles": 0,
+    "opening_violation_vertices": 0,
+    "seam_profile_points": 21,
+    "seam_profile_yz_m": [
+      [
+        -0.5,
+        0.0
+      ],
+      [
+        -0.5,
+        0.092
+      ],
+      [
+        -0.5,
+        0.19
+      ],
+      [
+        -0.42,
+        0.0
+      ],
+      [
+        -0.42,
+        0.092
+      ],
+      [
+        -0.42,
+        0.22
+      ],
+      [
+        -0.33,
+        0.0
+      ],
+      [
+        -0.33,
+        0.092
+      ],
+      [
+        -0.33,
+        0.23
+      ],
+      [
+        -0.24,
+        0.0
+      ],
+      [
+        -0.24,
+        0.092
+      ],
+      [
+        -0.24,
+        0.2
+      ],
+      [
+        -0.15,
+        0.0
+      ],
+      [
+        -0.15,
+        0.092
+      ],
+      [
+        -0.15,
+        0.19
+      ],
+      [
+        -0.075,
+        0.0
+      ],
+      [
+        -0.075,
+        0.092
+      ],
+      [
+        -0.075,
+        0.158
+      ],
+      [
+        -0.045,
+        0.0
+      ],
+      [
+        -0.025,
+        0.055
+      ],
+      [
+        0.0,
+        0.105
+      ]
+    ],
+    "seam_no_overlap_volume": true,
+    "welded_geometric_edges": 615,
+    "welded_edge_incidence": {
+      "2": 615
+    }
+  },
+  {
+    "label": "glb_collision",
+    "meshes": 1,
+    "triangles": 12,
+    "materials": [
+      "Collision proxy"
+    ],
+    "bounds_m": [
+      [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      [
+        0.5,
+        0.0,
+        0.25
+      ]
+    ],
+    "invalid_triangles": 0,
+    "opening_violation_vertices": 0,
+    "seam_profile_points": 4,
+    "seam_profile_yz_m": [
+      [
+        -0.5,
+        0.0
+      ],
+      [
+        -0.5,
+        0.25
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.25
+      ]
+    ],
+    "seam_no_overlap_volume": true,
+    "welded_geometric_edges": 18,
+    "welded_edge_incidence": {
+      "2": 18
+    }
+  }
+]

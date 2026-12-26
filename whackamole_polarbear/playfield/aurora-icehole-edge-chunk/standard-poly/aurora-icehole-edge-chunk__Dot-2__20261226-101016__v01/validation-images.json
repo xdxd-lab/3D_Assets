@@ -1,0 +1,62 @@
+{
+  "front.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      109,
+      369,
+      851,
+      578
+    ],
+    "opaque": 139834,
+    "partial": 3470,
+    "transparent_border": true
+  },
+  "qa-edge-join.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      103,
+      214,
+      890,
+      757
+    ],
+    "opaque": 181637,
+    "partial": 5834,
+    "transparent_border": true
+  },
+  "side.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      159,
+      271,
+      801,
+      673
+    ],
+    "opaque": 217314,
+    "partial": 3300,
+    "transparent_border": true
+  },
+  "three-quarter.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      66,
+      274,
+      894,
+      691
+    ],
+    "opaque": 213223,
+    "partial": 3680,
+    "transparent_border": true
+  }
+}
