@@ -1,0 +1,62 @@
+{
+  "curtains-only.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      195,
+      373,
+      765,
+      695
+    ],
+    "opaque": 58764,
+    "partial": 3155,
+    "transparent_border": true
+  },
+  "front.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      129,
+      229,
+      831,
+      731
+    ],
+    "opaque": 200040,
+    "partial": 5078,
+    "transparent_border": true
+  },
+  "side.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      232,
+      171,
+      727,
+      789
+    ],
+    "opaque": 283312,
+    "partial": 5443,
+    "transparent_border": true
+  },
+  "three-quarter.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      75,
+      187,
+      867,
+      811
+    ],
+    "opaque": 341123,
+    "partial": 5212,
+    "transparent_border": true
+  }
+}
