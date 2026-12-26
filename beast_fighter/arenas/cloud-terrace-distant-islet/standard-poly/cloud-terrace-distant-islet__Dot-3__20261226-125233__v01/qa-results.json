@@ -1,0 +1,54 @@
+[
+  {
+    "format": "blend",
+    "dimensions_m": [
+      4.0,
+      3.0,
+      2.5
+    ],
+    "triangles": 720,
+    "materials": 5,
+    "root_xyz_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "top_z": 0.0,
+    "bottom_z": -2.5,
+    "flat_top_area_m2": 7.010253930464387,
+    "flat_core_test_rectangle_m": [
+      2.2,
+      1.4
+    ],
+    "top_ray_count": 4941,
+    "top_max_error_m": 5.960464477539063e-08,
+    "closed_welded_edges": true,
+    "collision_mesh_count": 0
+  },
+  {
+    "format": "glb",
+    "dimensions_m": [
+      4.0,
+      3.0,
+      2.5
+    ],
+    "triangles": 720,
+    "materials": 5,
+    "root_xyz_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "top_z": 0.0,
+    "bottom_z": -2.5,
+    "flat_top_area_m2": 7.010253930464387,
+    "flat_core_test_rectangle_m": [
+      2.2,
+      1.4
+    ],
+    "top_ray_count": 4941,
+    "top_max_error_m": 5.960464477539063e-08,
+    "closed_welded_edges": true,
+    "collision_mesh_count": 0
+  }
+]
