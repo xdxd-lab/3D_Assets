@@ -1,0 +1,86 @@
+{
+  "blend": {
+    "meshes": 3,
+    "triangles": 140,
+    "vertices": 76,
+    "materials": 4,
+    "bounds": [
+      [
+        -0.6000000238418579,
+        0.6000000238418579
+      ],
+      [
+        0.0,
+        0.6000000238418579
+      ],
+      [
+        0.0,
+        0.5
+      ]
+    ],
+    "floor_samples": 3969,
+    "floor_max_error_m": 1.10864639274455e-07,
+    "side_samples": 252,
+    "neutral_post_clearance_m": 0.019999960064887995,
+    "offset_min_guaranteed_clearance_m": 0.009999960064887995,
+    "seam_samples": 1032,
+    "max_seam_error_m": 8.344650270775134e-08,
+    "road_margin_m": 0.049999976158142
+  },
+  "glb": {
+    "meshes": 3,
+    "triangles": 140,
+    "vertices": 264,
+    "materials": 4,
+    "bounds": [
+      [
+        -0.6000000238418579,
+        0.6000000238418579
+      ],
+      [
+        0.0,
+        0.6000000238418579
+      ],
+      [
+        0.0,
+        0.5
+      ]
+    ],
+    "floor_samples": 3969,
+    "floor_max_error_m": 1.10864639274455e-07,
+    "side_samples": 252,
+    "neutral_post_clearance_m": 0.019999960064887995,
+    "offset_min_guaranteed_clearance_m": 0.009999960064887995,
+    "seam_samples": 1032,
+    "max_seam_error_m": 8.344650270775134e-08,
+    "road_margin_m": 0.049999976158142
+  },
+  "collision": {
+    "meshes": 5,
+    "triangles": 60,
+    "vertices": 120,
+    "materials": 0,
+    "bounds": [
+      [
+        -0.6000000238418579,
+        0.6000000238418579
+      ],
+      [
+        0.0,
+        0.6000000238418579
+      ],
+      [
+        0.0,
+        0.5
+      ]
+    ],
+    "floor_samples": 3969,
+    "floor_max_error_m": 8.106231688675969e-08,
+    "side_samples": 252,
+    "neutral_post_clearance_m": 0.019999960064887995,
+    "offset_min_guaranteed_clearance_m": 0.009999960064887995,
+    "seam_samples": 1032,
+    "max_seam_error_m": 2.384185793236071e-08,
+    "road_margin_m": 0.049999976158142
+  }
+}
