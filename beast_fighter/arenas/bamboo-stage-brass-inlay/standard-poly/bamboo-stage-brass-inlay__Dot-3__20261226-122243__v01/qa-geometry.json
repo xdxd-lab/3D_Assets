@@ -1,0 +1,58 @@
+[
+  {
+    "format": "blend",
+    "dimensions_m": [
+      1.0,
+      1.0,
+      0.03999999910593033
+    ],
+    "triangles": 236,
+    "material_count": 4,
+    "top_samples": 15625,
+    "top_max_error_m": 1.2069940567849269e-08,
+    "closed": true,
+    "seam_vertices_match": true
+  },
+  {
+    "format": "blend_proxy",
+    "dimensions_m": [
+      1.0,
+      1.0,
+      0.03999999910593033
+    ],
+    "triangles": 12,
+    "material_count": 0,
+    "top_samples": 15625,
+    "top_max_error_m": 1.2069940567849269e-08,
+    "closed": true,
+    "seam_vertices_match": true
+  },
+  {
+    "format": "glb_visual",
+    "dimensions_m": [
+      1.0,
+      1.0,
+      0.03999999910593033
+    ],
+    "triangles": 236,
+    "material_count": 4,
+    "top_samples": 15625,
+    "top_max_error_m": 1.2069940567849269e-08,
+    "closed": true,
+    "seam_vertices_match": true
+  },
+  {
+    "format": "glb_proxy",
+    "dimensions_m": [
+      1.0,
+      1.0,
+      0.03999999910593033
+    ],
+    "triangles": 12,
+    "material_count": 0,
+    "top_samples": 15625,
+    "top_max_error_m": 1.2069940567849269e-08,
+    "closed": true,
+    "seam_vertices_match": true
+  }
+]

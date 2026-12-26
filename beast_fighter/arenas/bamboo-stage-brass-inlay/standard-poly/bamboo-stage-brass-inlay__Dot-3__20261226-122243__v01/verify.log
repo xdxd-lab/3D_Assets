@@ -1,0 +1,69 @@
+12:22:26 | INFO: Data are loaded, start creating Blender stuff
+12:22:26 | INFO: Blender create Mesh node StageTile__flush_brass
+12:22:26 | INFO: glTF import finished in 0.01s
+12:22:26 | INFO: Data are loaded, start creating Blender stuff
+12:22:26 | INFO: Blender create Mesh node Cube.001
+12:22:26 | INFO: glTF import finished in 0.00s
+[
+  {
+    "format": "blend",
+    "dimensions_m": [
+      1.0,
+      1.0,
+      0.03999999910593033
+    ],
+    "triangles": 236,
+    "material_count": 4,
+    "top_samples": 15625,
+    "top_max_error_m": 1.2069940567849269e-08,
+    "closed": true,
+    "seam_vertices_match": true
+  },
+  {
+    "format": "blend_proxy",
+    "dimensions_m": [
+      1.0,
+      1.0,
+      0.03999999910593033
+    ],
+    "triangles": 12,
+    "material_count": 0,
+    "top_samples": 15625,
+    "top_max_error_m": 1.2069940567849269e-08,
+    "closed": true,
+    "seam_vertices_match": true
+  },
+  {
+    "format": "glb_visual",
+    "dimensions_m": [
+      1.0,
+      1.0,
+      0.03999999910593033
+    ],
+    "triangles": 236,
+    "material_count": 4,
+    "top_samples": 15625,
+    "top_max_error_m": 1.2069940567849269e-08,
+    "closed": true,
+    "seam_vertices_match": true
+  },
+  {
+    "format": "glb_proxy",
+    "dimensions_m": [
+      1.0,
+      1.0,
+      0.03999999910593033
+    ],
+    "triangles": 12,
+    "material_count": 0,
+    "top_samples": 15625,
+    "top_max_error_m": 1.2069940567849269e-08,
+    "closed": true,
+    "seam_vertices_match": true
+  }
+]
+VERIFY_OK
+Blender 4.3.2
+Read blend: "/tmp/l2d419/bamboo-stage-brass-inlay.blend"
+
+Blender quit

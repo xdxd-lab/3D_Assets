@@ -1,0 +1,60 @@
+{
+  "texture": [
+    768,
+    768,
+    3
+  ],
+  "embedded_max_pixel_difference": 0,
+  "XY_edge_pixel_difference": 0,
+  "materials": [
+    [
+      "Walnut | subtle longitudinal grain",
+      {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8199999928474426
+      }
+    ],
+    [
+      "Brass | satin inlaid",
+      {
+        "baseColorFactor": [
+          0.36000001430511475,
+          0.20999999344348907,
+          0.06700000166893005,
+          1
+        ],
+        "metallicFactor": 0.7200000286102295,
+        "roughnessFactor": 0.4300000071525574
+      }
+    ],
+    [
+      "Walnut | dark flush join",
+      {
+        "baseColorFactor": [
+          0.03700000047683716,
+          0.02500000037252903,
+          0.017999999225139618,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7699999809265137
+      }
+    ],
+    [
+      "Stage | dark wood substrate",
+      {
+        "baseColorFactor": [
+          0.054999999701976776,
+          0.03400000184774399,
+          0.020999999716877937,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7799999713897705
+      }
+    ]
+  ]
+}
