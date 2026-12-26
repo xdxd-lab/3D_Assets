@@ -1,0 +1,140 @@
+[
+  {
+    "label": "Blend reopened",
+    "mesh_count": 1,
+    "triangles": 828,
+    "component_shells": 17,
+    "closed_manifold_shells": true,
+    "bounds": [
+      [
+        -0.5,
+        -0.550000011920929,
+        0.0
+      ],
+      [
+        0.5,
+        0.0,
+        0.5
+      ]
+    ],
+    "reserved_positive_y_rays": 1230,
+    "all_clear": true,
+    "no_collider": true,
+    "materials": [
+      {
+        "name": "Reef slate",
+        "sRGB": [
+          0.37647058515272863,
+          0.4588235381021685,
+          0.48235294068931595
+        ],
+        "HSV_saturation": 0.2195122007243784
+      },
+      {
+        "name": "Sediment grey aqua",
+        "sRGB": [
+          0.5098039274035245,
+          0.5764705767086006,
+          0.5803921443377865
+        ],
+        "HSV_saturation": 0.12162159261270057
+      },
+      {
+        "name": "Dusty rose coral",
+        "sRGB": [
+          0.6901960856231945,
+          0.6078431397075864,
+          0.6117646941864742
+        ],
+        "HSV_saturation": 0.1193181874412539
+      },
+      {
+        "name": "Muted lilac coral",
+        "sRGB": [
+          0.5882352917391014,
+          0.5960784331303468,
+          0.6784313683298966
+        ],
+        "HSV_saturation": 0.13294797499241828
+      },
+      {
+        "name": "Sage coral",
+        "sRGB": [
+          0.5294117662438377,
+          0.6156862845381498,
+          0.5999999947550138
+        ],
+        "HSV_saturation": 0.14012740004275062
+      }
+    ]
+  },
+  {
+    "label": "GLB reimported",
+    "mesh_count": 1,
+    "triangles": 828,
+    "component_shells": 17,
+    "closed_manifold_shells": true,
+    "bounds": [
+      [
+        -0.5,
+        -0.550000011920929,
+        0.0
+      ],
+      [
+        0.5,
+        0.0,
+        0.5
+      ]
+    ],
+    "reserved_positive_y_rays": 1230,
+    "all_clear": true,
+    "no_collider": true,
+    "materials": [
+      {
+        "name": "Reef slate",
+        "sRGB": [
+          0.37647058515272863,
+          0.4588235381021685,
+          0.48235294068931595
+        ],
+        "HSV_saturation": 0.2195122007243784
+      },
+      {
+        "name": "Sediment grey aqua",
+        "sRGB": [
+          0.5098039274035245,
+          0.5764705767086006,
+          0.5803921443377865
+        ],
+        "HSV_saturation": 0.12162159261270057
+      },
+      {
+        "name": "Dusty rose coral",
+        "sRGB": [
+          0.6901960856231945,
+          0.6078431397075864,
+          0.6117646941864742
+        ],
+        "HSV_saturation": 0.1193181874412539
+      },
+      {
+        "name": "Muted lilac coral",
+        "sRGB": [
+          0.5882352917391014,
+          0.5960784331303468,
+          0.6784313683298966
+        ],
+        "HSV_saturation": 0.13294797499241828
+      },
+      {
+        "name": "Sage coral",
+        "sRGB": [
+          0.5294117662438377,
+          0.6156862845381498,
+          0.5999999947550138
+        ],
+        "HSV_saturation": 0.14012740004275062
+      }
+    ]
+  }
+]
