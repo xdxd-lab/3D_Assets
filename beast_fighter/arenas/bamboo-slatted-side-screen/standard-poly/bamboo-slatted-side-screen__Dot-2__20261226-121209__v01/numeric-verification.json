@@ -1,0 +1,1042 @@
+[
+  {
+    "label": "Blend reopened",
+    "triangles": 1264,
+    "mesh_count": 1,
+    "materials": [
+      "Muted aged bamboo frame",
+      "Woven bamboo warm straw",
+      "Woven bamboo soft olive",
+      "Bamboo edge shadow"
+    ],
+    "bounds": [
+      [
+        -1.0,
+        -0.05999999865889549,
+        0.0
+      ],
+      [
+        1.0,
+        0.05999999865889549,
+        1.5
+      ]
+    ],
+    "repeat_pitch_m": 2,
+    "seam_yz_points": [
+      [
+        -0.06,
+        0.0
+      ],
+      [
+        -0.06,
+        0.075
+      ],
+      [
+        -0.06,
+        1.425
+      ],
+      [
+        -0.06,
+        1.5
+      ],
+      [
+        0.06,
+        0.0
+      ],
+      [
+        0.06,
+        0.075
+      ],
+      [
+        0.06,
+        1.425
+      ],
+      [
+        0.06,
+        1.5
+      ]
+    ],
+    "seam_equal": true,
+    "source_closed_shells": 20,
+    "weave_crossings": [
+      {
+        "row": 0,
+        "col": 0,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "front": 0.021000012755393982,
+        "back": -0.009000018239021301,
+        "horizontal_front": true
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 0,
+        "col": 4,
+        "front": 0.020999997854232788,
+        "back": -0.009000018239021301,
+        "horizontal_front": true
+      },
+      {
+        "row": 0,
+        "col": 5,
+        "front": 0.009000003337860107,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 0,
+        "col": 6,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 0,
+        "col": 7,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "front": 0.008999988436698914,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 1,
+        "col": 4,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 1,
+        "col": 5,
+        "front": 0.021000012755393982,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 1,
+        "col": 6,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 1,
+        "col": 7,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "front": 0.009000003337860107,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "front": 0.009000003337860107,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 3,
+        "col": 5,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "front": 0.009000003337860107,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "front": 0.020999982953071594,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "front": 0.009000003337860107,
+        "back": -0.020999982953071594,
+        "horizontal_front": false
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 5,
+        "col": 6,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "front": 0.021000012755393982,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "front": 0.009000018239021301,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 6,
+        "col": 4,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "front": 0.009000018239021301,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 6,
+        "col": 6,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "front": 0.009000003337860107,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "front": 0.008999988436698914,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "front": 0.008999988436698914,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "front": 0.021000027656555176,
+        "back": -0.009000018239021301,
+        "horizontal_front": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "front": 0.009000003337860107,
+        "back": -0.021000027656555176,
+        "horizontal_front": false
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "front": 0.021000012755393982,
+        "back": -0.009000018239021301,
+        "horizontal_front": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      }
+    ],
+    "all_64_weave_points_both_sides": true,
+    "gap_rays": 98,
+    "base_color_relative_luminance": [
+      0.18794843060374258,
+      0.2841161445438862,
+      0.24689597516953943,
+      0.20516843972504137
+    ],
+    "base_color_contrast_ratio": 1.4041535962062823,
+    "no_collider": true
+  },
+  {
+    "label": "GLB reimported",
+    "triangles": 1264,
+    "mesh_count": 1,
+    "materials": [
+      "Muted aged bamboo frame",
+      "Woven bamboo warm straw",
+      "Woven bamboo soft olive",
+      "Bamboo edge shadow"
+    ],
+    "bounds": [
+      [
+        -1.0,
+        -0.05999999865889549,
+        0.0
+      ],
+      [
+        1.0,
+        0.05999999865889549,
+        1.5
+      ]
+    ],
+    "repeat_pitch_m": 2,
+    "seam_yz_points": [
+      [
+        -0.06,
+        0.0
+      ],
+      [
+        -0.06,
+        0.075
+      ],
+      [
+        -0.06,
+        1.425
+      ],
+      [
+        -0.06,
+        1.5
+      ],
+      [
+        0.06,
+        0.0
+      ],
+      [
+        0.06,
+        0.075
+      ],
+      [
+        0.06,
+        1.425
+      ],
+      [
+        0.06,
+        1.5
+      ]
+    ],
+    "seam_equal": true,
+    "source_closed_shells": null,
+    "weave_crossings": [
+      {
+        "row": 0,
+        "col": 0,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "front": 0.009000003337860107,
+        "back": -0.020999982953071594,
+        "horizontal_front": false
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "front": 0.009000018239021301,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 0,
+        "col": 4,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 0,
+        "col": 5,
+        "front": 0.009000018239021301,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 0,
+        "col": 6,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 0,
+        "col": 7,
+        "front": 0.009000003337860107,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 1,
+        "col": 4,
+        "front": 0.009000003337860107,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 1,
+        "col": 5,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 1,
+        "col": 6,
+        "front": 0.008999988436698914,
+        "back": -0.021000027656555176,
+        "horizontal_front": false
+      },
+      {
+        "row": 1,
+        "col": 7,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "front": 0.009000003337860107,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "front": 0.009000003337860107,
+        "back": -0.021000027656555176,
+        "horizontal_front": false
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "front": 0.009000003337860107,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 3,
+        "col": 5,
+        "front": 0.021000027656555176,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "front": 0.009000003337860107,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "front": 0.009000003337860107,
+        "back": -0.021000027656555176,
+        "horizontal_front": false
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "front": 0.009000003337860107,
+        "back": -0.020999982953071594,
+        "horizontal_front": false
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "front": 0.009000003337860107,
+        "back": -0.020999982953071594,
+        "horizontal_front": false
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 5,
+        "col": 6,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "front": 0.009000003337860107,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 6,
+        "col": 4,
+        "front": 0.021000027656555176,
+        "back": -0.009000018239021301,
+        "horizontal_front": true
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "front": 0.008999988436698914,
+        "back": -0.021000027656555176,
+        "horizontal_front": false
+      },
+      {
+        "row": 6,
+        "col": 6,
+        "front": 0.020999997854232788,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "front": 0.009000003337860107,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "front": 0.009000003337860107,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "front": 0.020999997854232788,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "front": 0.009000018239021301,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "front": 0.009000018239021301,
+        "back": -0.021000012755393982,
+        "horizontal_front": false
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "front": 0.021000012755393982,
+        "back": -0.008999988436698914,
+        "horizontal_front": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "front": 0.008999988436698914,
+        "back": -0.020999997854232788,
+        "horizontal_front": false
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "front": 0.021000012755393982,
+        "back": -0.009000003337860107,
+        "horizontal_front": true
+      }
+    ],
+    "all_64_weave_points_both_sides": true,
+    "gap_rays": 98,
+    "base_color_relative_luminance": [
+      0.18794843060374258,
+      0.2841161445438862,
+      0.24689597516953943,
+      0.20516843972504137
+    ],
+    "base_color_contrast_ratio": 1.4041535962062823,
+    "no_collider": true
+  }
+]

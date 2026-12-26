@@ -1,0 +1,62 @@
+{
+  "front.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      79,
+      179,
+      881,
+      781
+    ],
+    "opaque": 386865,
+    "partial": 26420,
+    "transparent_border": true
+  },
+  "qa-side-repeat.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      52,
+      319,
+      908,
+      641
+    ],
+    "opaque": 214955,
+    "partial": 25274,
+    "transparent_border": true
+  },
+  "side.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      446,
+      67,
+      514,
+      893
+    ],
+    "opaque": 52552,
+    "partial": 3494,
+    "transparent_border": true
+  },
+  "three-quarter.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      108,
+      133,
+      852,
+      827
+    ],
+    "opaque": 372196,
+    "partial": 21319,
+    "transparent_border": true
+  }
+}
