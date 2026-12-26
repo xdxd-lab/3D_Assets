@@ -1,0 +1,5 @@
+# Verification
+build.py, merge_clip.py, verify.py, readback.json and preview-check.json included. BUILD_OK / CLIP_OK / VERIFY_OK.
+- Independent Blender reopen and GLB import: 9 meshes, 876 tris, 2 materials, dimensions width .6 height .9 meters within 10 µm, 488/514 vertices. All finite/nondegenerate. Each cloth intentionally manifold open surface (46 boundary edges); rod/hangers closed meshes. No fixture mesh. Vertex colors in both formats; GLB cloth doubleSided true.
+- 49 poses per format returning closed → 0.3 m gap → closed. Both shape channels and all six hanger translation channels verified together after merging into a single clip; max top-cloth to hanger target error 0.000030 mm. Theoretical rod radial clearance from inner octagonal ring 3.086 mm. No simulated cloth forces.
+- Actual closed, half-open and fixture renders visually inspected. RGBA dimensions and alpha bounds verified; pixels with alpha=0 have RGB cleared. Game fit, runtime animation loading and physical tests not performed.
