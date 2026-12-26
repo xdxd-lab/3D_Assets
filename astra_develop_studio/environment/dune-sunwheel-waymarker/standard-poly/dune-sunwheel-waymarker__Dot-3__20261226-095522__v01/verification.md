@@ -1,0 +1,5 @@
+# Verification
+BUILD_OK / VERIFY_OK. build.py, verify.py, readback.json and preview-check.json.
+- Separate BLEND reopen, full GLB, replacement GLB and collision GLB import. Each mesh closed by coordinate-welded edge counts, no nonfinite/degenerate points/triangles. 872 visual tris, 148 replacement-face tris (subset of visual), 12 collision tris. Exact assembled dimensions .8×.25×1.6m within 10µm and base at Z=0; face local origin and world mounting pivot verified.
+- Per native/GLB: 432 radial aperture samples at three Y depths, conservative minimum 5.9298mm; 576 fixed support rays hit y=.045; 25 face rotations with actual transformed mesh and tip coordinates verified; +.25m removal clearance nominal .170m. Initial stem intruded into lower aperture; moved upper stem behind backing plane, reran and passed. No simulated fastener or structural load.
+- Visual preview, alternate glyph and removal QA inspected; PNG dimensions/alpha checked. Transparent background outside object. No real game integration or physical performance.

@@ -1,0 +1,9 @@
+# 日輪古門方向標 / Dune sunwheel waymarker
+L2D-120-108 / Workspace #409 / Dot#3 v001.
+
+Original sandstone plinth and eight-ray sunwheel with gold geometric arrow on twilight-teal enamel. No text, no external texture or copied geometry. Theme reference [racing-game-prototypes.zh-TW.md](https://github.com/xdxd-lab/astra_develop_studio/blob/8c71eca26f76d49868e5bb2602859e26ab5cb865/game_studio/docs/racing-game-prototypes.zh-TW.md) (six dune sectors and Sunwheel Ancient Gate). Original public team asset.
+
+- Dimensions XYZ .8×.25×1.6 m; origin ground center (0,0,0); +Z up, +Y front. Sunwheel center (0,.045,1.2), facing +Y. Base Z0. Visible asset 6 meshes, 872 triangles ≤1100, 446 native/1482 GLB vertices, four materials, no texture maps.
+- Separate DirectionFace_Pivot (0,.045,1.2); disk radius .218 m, inner bezel radius .225 m (32-sided), mating plane y=.045. Face consists of disk and non-text arrow; standalone direction-face.glb uses local pivot at origin, dimensions .436×.045×.436 m, 148 tris, two meshes. To replace, remove/hide original face and instantiate replacement at pivot. To rotate, use local Y. Default arrow +Z (up/forward glyph); +90° points world +X (viewer left from +Y), -90° world -X, 180° down. No forced animation.
+- 25 rotations (0..360°, step15°) verified in both native and GLB, conservative min aperture gap 5.930 mm. 432 aperture and 576 backing-plane rays per format; removal demonstrated +250mm Y, nominal 170mm separation from all fixed visual geometry. Separate 12-triangle conservative collision bounds; not part of visual blend/GLB.
+- 900² RGBA single views and 3 alternate directions, 960² exploded face diagnostic. Authoring/rendering Blender 4.3.2 cloud CPU. Game, physical collision, distance readability, runtime/Android performance not verified. No game change.
