@@ -1,0 +1,9 @@
+# 星宮壁柱與柱座 / Starlane marble pilaster
+L2D-120-104 / Workspace #407 / Dot#3 v001.
+
+Original flat-backed, fluted star-palace pilaster with stepped plinth/cornice, lavender accents and champagne gold eight-point seal. Theme [racing-game-prototypes.zh-TW.md](https://github.com/xdxd-lab/astra_develop_studio/blob/8c71eca26f76d49868e5bb2602859e26ab5cb865/game_studio/docs/racing-game-prototypes.zh-TW.md). Matching 4 material factors intentionally read from team #405 arch bay GLB at [asset snapshot](https://github.com/xdxd-lab/3D_Assets/tree/441e5929a234802fa901ee35eb3812f832c50e1fb6229b50c8a12601629d6ca5/astra_develop_studio/environment/starlane-arch-bay/standard-poly/starlane-arch-bay__Dot-2__20261226-084103__v01); no existing mesh/texture copied. Original geometry, authorized same-project palette, public team asset.
+
+- XYZ dimensions .8×.8×4 m, root (0,0,0) bottom center, +Z up/+Y front. Back plane Y=-.4; closed base/cap seam planes Z=0/4, matching .8m footprint with 25 mm corner chamfer. 4m bay repeat along local X (or rotate to align track); horizontal gap 3.2m. When placed outside an existing roadway, preserve its independent vehicle/camera clearance envelope; not a drop-in arch support.
+- 5 editable meshes, 864 visual triangles (≤950), 442 native / 1424 GLB vertices (material and normal splits), four materials, no image maps. Three shaft/base/cap pieces independently editable. Separate conservative 12-triangle collision bounds GLB, not included in visual source/export.
+- Verification samples 1,521 matched top/bottom seam positions per format, zero observed height error; flat-backed wall proxy repeated at 4m centers in 960² QA PNG. 900² RGBA single asset front, side and 3/4.
+- Cloud Blender 4.3.2 CPU. No game changes, no actual #405 structural joint/vehicle sweep, collision engine, Unity or mobile performance test.

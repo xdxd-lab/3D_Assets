@@ -1,0 +1,71 @@
+{
+  "blend": {
+    "meshes": 5,
+    "triangles": 864,
+    "vertices": 442,
+    "materials": 4,
+    "bounds": [
+      [
+        -0.4000000059604645,
+        0.4000000059604645
+      ],
+      [
+        -0.4000000059604645,
+        0.4000000059604645
+      ],
+      [
+        0.0,
+        4.0
+      ]
+    ],
+    "seam_samples": 1521,
+    "max_seam_error_m": 0.0,
+    "4m_bay_horizontal_gap_m": 3.199999988079071
+  },
+  "glb": {
+    "meshes": 5,
+    "triangles": 864,
+    "vertices": 1424,
+    "materials": 4,
+    "bounds": [
+      [
+        -0.4000000059604645,
+        0.4000000059604645
+      ],
+      [
+        -0.4000000059604645,
+        0.4000000059604645
+      ],
+      [
+        0.0,
+        4.0
+      ]
+    ],
+    "seam_samples": 1521,
+    "max_seam_error_m": 0.0,
+    "4m_bay_horizontal_gap_m": 3.199999988079071
+  },
+  "collision": {
+    "meshes": 1,
+    "triangles": 12,
+    "vertices": 24,
+    "materials": 0,
+    "bounds": [
+      [
+        -0.4000000059604645,
+        0.4000000059604645
+      ],
+      [
+        -0.4000000059604645,
+        0.4000000059604645
+      ],
+      [
+        0.0,
+        4.0
+      ]
+    ],
+    "seam_samples": 1521,
+    "max_seam_error_m": 0.0,
+    "4m_bay_horizontal_gap_m": 3.199999988079071
+  }
+}
