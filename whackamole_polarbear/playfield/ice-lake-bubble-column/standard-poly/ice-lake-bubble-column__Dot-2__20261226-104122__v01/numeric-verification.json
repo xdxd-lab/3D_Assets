@@ -1,0 +1,175 @@
+{
+  "blend": {
+    "label": "blend_reopened",
+    "layers": [
+      {
+        "name": "Bubble_Lower",
+        "triangles": 192,
+        "alpha": 0.4000000059604645,
+        "components": 4,
+        "closed_manifold": true,
+        "z_bounds": [
+          0.0,
+          0.4950000047683716
+        ]
+      },
+      {
+        "name": "Bubble_Middle",
+        "triangles": 192,
+        "alpha": 0.550000011920929,
+        "components": 4,
+        "closed_manifold": true,
+        "z_bounds": [
+          0.5070000290870667,
+          0.9800000190734863
+        ]
+      },
+      {
+        "name": "Bubble_Upper",
+        "triangles": 192,
+        "alpha": 0.6800000071525574,
+        "components": 4,
+        "closed_manifold": true,
+        "z_bounds": [
+          1.00600004196167,
+          1.5
+        ]
+      }
+    ],
+    "triangle_total": 576,
+    "bounds": [
+      [
+        -0.17499999701976776,
+        -0.17499999701976776,
+        0.0
+      ],
+      [
+        0.17499999701976776,
+        0.17499999701976776,
+        1.5
+      ]
+    ],
+    "independent_opacity": true,
+    "collision_objects": 0
+  },
+  "glb": {
+    "label": "glb_reimport",
+    "layers": [
+      {
+        "name": "Bubble_Lower",
+        "triangles": 192,
+        "alpha": 0.4000000059604645,
+        "components": 4,
+        "closed_manifold": true,
+        "z_bounds": [
+          0.0,
+          0.4950000047683716
+        ]
+      },
+      {
+        "name": "Bubble_Middle",
+        "triangles": 192,
+        "alpha": 0.550000011920929,
+        "components": 4,
+        "closed_manifold": true,
+        "z_bounds": [
+          0.5070000290870667,
+          0.9800000190734863
+        ]
+      },
+      {
+        "name": "Bubble_Upper",
+        "triangles": 192,
+        "alpha": 0.6800000071525574,
+        "components": 4,
+        "closed_manifold": true,
+        "z_bounds": [
+          1.00600004196167,
+          1.5
+        ]
+      }
+    ],
+    "triangle_total": 576,
+    "bounds": [
+      [
+        -0.17499999701976776,
+        -0.17499999701976776,
+        0.0
+      ],
+      [
+        0.17499999701976776,
+        0.17499999701976776,
+        1.5
+      ]
+    ],
+    "independent_opacity": true,
+    "collision_objects": 0
+  },
+  "gltf_materials": [
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0.23999999463558197
+        }
+      },
+      "name": "Bubble_Lower_Alpha",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.18000000715255737,
+          0.6200000047683716,
+          0.8500000238418579,
+          0.4000000059604645
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.23000000417232513
+      }
+    },
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0.23999999463558197
+        }
+      },
+      "name": "Bubble_Middle_Alpha",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2800000011920929,
+          0.7599999904632568,
+          0.9399999976158142,
+          0.550000011920929
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.23000000417232513
+      }
+    },
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0.23999999463558197
+        }
+      },
+      "name": "Bubble_Upper_Alpha",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.550000011920929,
+          0.8799999952316284,
+          0.9800000190734863,
+          0.6800000071525574
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.23000000417232513
+      }
+    }
+  ],
+  "nodes": [
+    "Bubble_Lower",
+    "Bubble_Middle",
+    "Bubble_Upper"
+  ]
+}
