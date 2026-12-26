@@ -1,0 +1,151 @@
+[
+  {
+    "label": "blend_visual",
+    "meshes": 12,
+    "triangles": 672,
+    "vertices": 352,
+    "materials": [
+      "Champagne gold",
+      "Ivory porcelain",
+      "Pale lavender stone",
+      "Twilight inset",
+      "Warm ivory emissive glass"
+    ],
+    "bounds_m": [
+      [
+        -0.2750000059604645,
+        0.0,
+        0.0
+      ],
+      [
+        0.2750000059604645,
+        0.25,
+        0.8999999761581421
+      ]
+    ],
+    "invalid_triangles": 0,
+    "emissive": [
+      {
+        "object": "EMISSIVE_WarmGlass",
+        "strength": 2.5,
+        "color": [
+          1.0,
+          0.6104955673217773,
+          0.2345505803823471,
+          1.0
+        ]
+      }
+    ]
+  },
+  {
+    "label": "blend_collision",
+    "meshes": 1,
+    "triangles": 12,
+    "vertices": 8,
+    "materials": [
+      "Collision proxy not visible"
+    ],
+    "bounds_m": [
+      [
+        -0.2750000059604645,
+        0.0,
+        0.0
+      ],
+      [
+        0.2750000059604645,
+        0.25,
+        0.8999999761581421
+      ]
+    ],
+    "invalid_triangles": 0,
+    "emissive": []
+  },
+  {
+    "label": "glb_visual",
+    "meshes": 2,
+    "triangles": 672,
+    "vertices": 1056,
+    "materials": [
+      "Champagne gold",
+      "Ivory porcelain",
+      "Pale lavender stone",
+      "Twilight inset",
+      "Warm ivory emissive glass"
+    ],
+    "bounds_m": [
+      [
+        -0.2750000059604645,
+        0.0,
+        0.0
+      ],
+      [
+        0.2750000059604645,
+        0.25,
+        0.8999999761581421
+      ]
+    ],
+    "invalid_triangles": 0,
+    "emissive": [
+      {
+        "object": "EMISSIVE_WarmGlass",
+        "strength": 2.5,
+        "color": [
+          1.0,
+          0.6104955673217773,
+          0.2345505803823471,
+          1.0
+        ]
+      }
+    ]
+  },
+  {
+    "label": "glb_collision",
+    "meshes": 1,
+    "triangles": 12,
+    "vertices": 24,
+    "materials": [
+      "Collision proxy not visible"
+    ],
+    "bounds_m": [
+      [
+        -0.2750000059604645,
+        0.0,
+        0.0
+      ],
+      [
+        0.2750000059604645,
+        0.25,
+        0.8999999761581421
+      ]
+    ],
+    "invalid_triangles": 0,
+    "emissive": []
+  },
+  {
+    "glb_emissive_material": {
+      "doubleSided": true,
+      "emissiveFactor": [
+        1,
+        0.6104955673217773,
+        0.2345505803823471
+      ],
+      "extensions": {
+        "KHR_materials_emissive_strength": {
+          "emissiveStrength": 2.5
+        }
+      },
+      "name": "Warm ivory emissive glass",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.6104955673217773,
+          0.2345505803823471,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.3499999940395355
+      }
+    },
+    "glb_light_count": 0
+  }
+]

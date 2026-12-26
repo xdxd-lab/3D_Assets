@@ -1,0 +1,66 @@
+{
+  "emission-only.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      247,
+      100,
+      713,
+      860
+    ],
+    "opaque": 325257,
+    "partial": 3771,
+    "transparent_border": true
+  },
+  "front.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      247,
+      100,
+      713,
+      860
+    ],
+    "opaque": 325257,
+    "partial": 3771,
+    "transparent_border": true
+  },
+  "side.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      376,
+      100,
+      592,
+      860
+    ],
+    "opaque": 127392,
+    "partial": 4056,
+    "transparent_border": true
+  },
+  "three-quarter.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      229,
+      90,
+      713,
+      902
+    ],
+    "opaque": 335135,
+    "partial": 4306,
+    "transparent_border": true
+  },
+  "emission_test": {
+    "bright_pixels_no_scene_lights": 153144,
+    "test_condition": "all area lights hidden, world strength zero"
+  }
+}
