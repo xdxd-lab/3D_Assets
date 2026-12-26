@@ -1,0 +1,374 @@
+[
+  {
+    "label": "Blend reopened",
+    "type": "visual",
+    "triangles": 836,
+    "bounds": [
+      [
+        -0.17499999701976776,
+        -0.10000000149011612,
+        0.0
+      ],
+      [
+        0.17499999701976776,
+        0.10000000149011612,
+        0.25
+      ]
+    ],
+    "objects": [
+      {
+        "name": "Curtain_L",
+        "triangles": 240,
+        "materials": [
+          "Woven petrol-blue curtain",
+          "Woven pale teal folds",
+          "Warm oat tie and seam"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "Curtain_R",
+        "triangles": 240,
+        "materials": [
+          "Woven petrol-blue curtain",
+          "Woven pale teal folds",
+          "Warm oat tie and seam"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "Snowbank_Arch_Mouth",
+        "triangles": 356,
+        "materials": [
+          "Soft pearl snow",
+          "Cool compacted snow",
+          "Blue ice lining"
+        ],
+        "closed_manifold": true
+      }
+    ],
+    "clear_opening_width_m": 0.16,
+    "clear_rays": 278,
+    "jamb_inside_outside_pairs": 6
+  },
+  {
+    "label": "Blend reopened",
+    "type": "collision",
+    "triangles": 168,
+    "bounds": [
+      [
+        -0.17499999701976776,
+        -0.10000000149011612,
+        0.0
+      ],
+      [
+        0.17499999701976776,
+        0.0949999988079071,
+        0.25
+      ]
+    ],
+    "objects": [
+      {
+        "name": "COL_NestSegment_00",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_01",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_02",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_03",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_04",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_05",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_06",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_07",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_08",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_09",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_10",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_11",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_12",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_13",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      }
+    ],
+    "clear_opening_width_m": 0.16,
+    "clear_rays": 278,
+    "jamb_inside_outside_pairs": 6
+  },
+  {
+    "label": "snowbank-shelter-nest.glb",
+    "type": "visual",
+    "triangles": 836,
+    "bounds": [
+      [
+        -0.17499999701976776,
+        -0.10000000149011612,
+        0.0
+      ],
+      [
+        0.17499999701976776,
+        0.10000000149011612,
+        0.25
+      ]
+    ],
+    "objects": [
+      {
+        "name": "Curtain_L",
+        "triangles": 240,
+        "materials": [
+          "Woven petrol-blue curtain",
+          "Woven pale teal folds",
+          "Warm oat tie and seam"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "Curtain_R",
+        "triangles": 240,
+        "materials": [
+          "Woven petrol-blue curtain",
+          "Woven pale teal folds",
+          "Warm oat tie and seam"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "Snowbank_Arch_Mouth",
+        "triangles": 356,
+        "materials": [
+          "Soft pearl snow",
+          "Cool compacted snow",
+          "Blue ice lining"
+        ],
+        "closed_manifold": true
+      }
+    ],
+    "clear_opening_width_m": 0.16,
+    "clear_rays": 278,
+    "jamb_inside_outside_pairs": 6
+  },
+  {
+    "label": "snowbank-shelter-nest-collision.glb",
+    "type": "collision",
+    "triangles": 168,
+    "bounds": [
+      [
+        -0.17499999701976776,
+        -0.10000000149011612,
+        0.0
+      ],
+      [
+        0.17499999701976776,
+        0.0949999988079071,
+        0.25
+      ]
+    ],
+    "objects": [
+      {
+        "name": "COL_NestSegment_00",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_01",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_02",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_03",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_04",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_05",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_06",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_07",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_08",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_09",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_10",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_11",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_12",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      },
+      {
+        "name": "COL_NestSegment_13",
+        "triangles": 12,
+        "materials": [
+          "QA collider"
+        ],
+        "closed_manifold": true
+      }
+    ],
+    "clear_opening_width_m": 0.16,
+    "clear_rays": 278,
+    "jamb_inside_outside_pairs": 6
+  }
+]
