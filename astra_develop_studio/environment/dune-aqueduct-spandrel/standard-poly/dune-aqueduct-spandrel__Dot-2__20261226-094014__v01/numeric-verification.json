@@ -1,0 +1,176 @@
+[
+  {
+    "label": "blend_visual",
+    "meshes": 29,
+    "triangles": 1076,
+    "vertices": 596,
+    "materials": [
+      "Champagne gold",
+      "Glazed aqua channel",
+      "Honey sandstone",
+      "Limestone arch ivory"
+    ],
+    "bounds_m": [
+      [
+        -2.450000047683716,
+        -0.44999998807907104,
+        0.0
+      ],
+      [
+        2.450000047683716,
+        0.44999998807907104,
+        1.9800000190734863
+      ]
+    ],
+    "invalid_triangles": 0,
+    "clearance_violations": 0,
+    "triangle_piecewise_profile_checks": 9402,
+    "min_profile_margin_m": -3.696829154908876e-06,
+    "column_cap_flat_contact_area_m2": [
+      0.40500003094555503,
+      0.40500003094555503
+    ]
+  },
+  {
+    "label": "blend_collision",
+    "meshes": 16,
+    "triangles": 192,
+    "vertices": 128,
+    "materials": [
+      "Collision proxies"
+    ],
+    "bounds_m": [
+      [
+        -2.450000047683716,
+        -0.44999998807907104,
+        0.0
+      ],
+      [
+        2.450000047683716,
+        0.44999998807907104,
+        1.9800000190734863
+      ]
+    ],
+    "invalid_triangles": 0,
+    "clearance_violations": 0,
+    "triangle_piecewise_profile_checks": 1456,
+    "min_profile_margin_m": -2.4211705657029015e-07,
+    "column_cap_flat_contact_area_m2": [
+      0.4050000291106131,
+      0.4050000291106131
+    ]
+  },
+  {
+    "label": "blend_positive_clearance",
+    "meshes": 1,
+    "triangles": 64,
+    "vertices": 34,
+    "materials": [
+      "Passage witness only"
+    ],
+    "bounds_m": [
+      [
+        -2.0,
+        -0.44999998807907104,
+        -4.0
+      ],
+      [
+        2.0,
+        0.44999998807907104,
+        1.25
+      ]
+    ],
+    "invalid_triangles": 0,
+    "clearance_violations": 0,
+    "triangle_piecewise_profile_checks": 0,
+    "min_profile_margin_m": null,
+    "column_cap_flat_contact_area_m2": null
+  },
+  {
+    "label": "glb_visual",
+    "meshes": 1,
+    "triangles": 1076,
+    "vertices": 1788,
+    "materials": [
+      "Champagne gold",
+      "Glazed aqua channel",
+      "Honey sandstone",
+      "Limestone arch ivory"
+    ],
+    "bounds_m": [
+      [
+        -2.450000047683716,
+        -0.44999998807907104,
+        0.0
+      ],
+      [
+        2.450000047683716,
+        0.44999998807907104,
+        1.9800000190734863
+      ]
+    ],
+    "invalid_triangles": 0,
+    "clearance_violations": 0,
+    "triangle_piecewise_profile_checks": 9402,
+    "min_profile_margin_m": -3.696829154908876e-06,
+    "column_cap_flat_contact_area_m2": [
+      0.40500003094555503,
+      0.40500003094555503
+    ]
+  },
+  {
+    "label": "glb_collision",
+    "meshes": 16,
+    "triangles": 192,
+    "vertices": 384,
+    "materials": [
+      "Collision proxies"
+    ],
+    "bounds_m": [
+      [
+        -2.450000047683716,
+        -0.44999998807907104,
+        0.0
+      ],
+      [
+        2.450000047683716,
+        0.44999998807907104,
+        1.9800000190734863
+      ]
+    ],
+    "invalid_triangles": 0,
+    "clearance_violations": 0,
+    "triangle_piecewise_profile_checks": 1456,
+    "min_profile_margin_m": -2.4211705657029015e-07,
+    "column_cap_flat_contact_area_m2": [
+      0.4050000291106131,
+      0.4050000291106131
+    ]
+  },
+  {
+    "label": "glb_positive_clearance",
+    "meshes": 1,
+    "triangles": 64,
+    "vertices": 102,
+    "materials": [
+      "Passage witness only"
+    ],
+    "bounds_m": [
+      [
+        -2.0,
+        -0.44999998807907104,
+        -4.0
+      ],
+      [
+        2.0,
+        0.44999998807907104,
+        1.25
+      ]
+    ],
+    "invalid_triangles": 0,
+    "clearance_violations": 0,
+    "triangle_piecewise_profile_checks": 0,
+    "min_profile_margin_m": null,
+    "column_cap_flat_contact_area_m2": null
+  }
+]

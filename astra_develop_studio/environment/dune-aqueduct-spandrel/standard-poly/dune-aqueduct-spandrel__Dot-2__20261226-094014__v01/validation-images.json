@@ -1,0 +1,62 @@
+{
+  "front.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      87,
+      322,
+      873,
+      641
+    ],
+    "opaque": 146564,
+    "partial": 4410,
+    "transparent_border": true
+  },
+  "qa-column-join.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      189,
+      40,
+      771,
+      922
+    ],
+    "opaque": 221769,
+    "partial": 6599,
+    "transparent_border": true
+  },
+  "side.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      344,
+      185,
+      616,
+      781
+    ],
+    "opaque": 152913,
+    "partial": 3457,
+    "transparent_border": true
+  },
+  "three-quarter.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      125,
+      233,
+      835,
+      730
+    ],
+    "opaque": 178613,
+    "partial": 3639,
+    "transparent_border": true
+  }
+}
