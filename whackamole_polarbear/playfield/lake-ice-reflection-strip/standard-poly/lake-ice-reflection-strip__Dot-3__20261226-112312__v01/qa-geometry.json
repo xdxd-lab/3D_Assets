@@ -1,0 +1,48 @@
+[
+  {
+    "format": "blend",
+    "dimensions_m": [
+      2.0,
+      0.3499999940395355,
+      0.0
+    ],
+    "tris": 2,
+    "materials": 1,
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "elevation": 0.003000000026077032,
+    "seam_samples": 1001,
+    "max_seam_error_m": 0.0,
+    "texture_size": [
+      1024,
+      256
+    ],
+    "open_plane_intentional": true
+  },
+  {
+    "format": "glb",
+    "dimensions_m": [
+      2.0,
+      0.3499999940395355,
+      0.0
+    ],
+    "tris": 2,
+    "materials": 1,
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "elevation": 0.003000000026077032,
+    "seam_samples": 1001,
+    "max_seam_error_m": 0.0,
+    "texture_size": [
+      1024,
+      256
+    ],
+    "open_plane_intentional": true
+  }
+]

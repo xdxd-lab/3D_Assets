@@ -1,0 +1,56 @@
+11:22:39 | INFO: Data are loaded, start creating Blender stuff
+11:22:39 | INFO: Blender create Mesh node ThinIceStrip
+11:22:40 | INFO: glTF import finished in 0.00s
+[
+  {
+    "format": "blend",
+    "dimensions_m": [
+      2.0,
+      0.3499999940395355,
+      0.0
+    ],
+    "tris": 2,
+    "materials": 1,
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "elevation": 0.003000000026077032,
+    "seam_samples": 1001,
+    "max_seam_error_m": 0.0,
+    "texture_size": [
+      1024,
+      256
+    ],
+    "open_plane_intentional": true
+  },
+  {
+    "format": "glb",
+    "dimensions_m": [
+      2.0,
+      0.3499999940395355,
+      0.0
+    ],
+    "tris": 2,
+    "materials": 1,
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "elevation": 0.003000000026077032,
+    "seam_samples": 1001,
+    "max_seam_error_m": 0.0,
+    "texture_size": [
+      1024,
+      256
+    ],
+    "open_plane_intentional": true
+  }
+]
+VERIFY_OK
+Blender 4.3.2
+Read blend: "/tmp/l2d415/lake-ice-reflection-strip.blend"
+
+Blender quit

@@ -1,0 +1,62 @@
+{
+  "texture_shape": [
+    256,
+    1024,
+    4
+  ],
+  "embedded_pixel_max_error": 0,
+  "seam_max_rgba_error": 0,
+  "derivative_neighbor_max_rgba_delta": 3,
+  "alpha_min": 0,
+  "alpha_max": 51,
+  "alpha_mean": 11.145034790039062,
+  "alpha_mode": "BLEND",
+  "preview.png": {
+    "size": [
+      840,
+      840
+    ],
+    "bounding_box": [
+      46,
+      360,
+      795,
+      480
+    ],
+    "alpha_range": [
+      0,
+      56
+    ]
+  },
+  "qa-two-tiles-top.png": {
+    "size": [
+      840,
+      840
+    ],
+    "bounding_box": [
+      8,
+      316,
+      832,
+      524
+    ],
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  "qa-two-tiles-angle.png": {
+    "size": [
+      840,
+      840
+    ],
+    "bounding_box": [
+      8,
+      345,
+      832,
+      495
+    ],
+    "alpha_range": [
+      0,
+      255
+    ]
+  }
+}
