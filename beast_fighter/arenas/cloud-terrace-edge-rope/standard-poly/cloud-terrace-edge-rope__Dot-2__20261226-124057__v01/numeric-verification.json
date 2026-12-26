@@ -1,0 +1,78 @@
+[
+  {
+    "label": "Blend reopened",
+    "triangles": 940,
+    "mesh_count": 1,
+    "materials": [
+      "Deep vermilion braid",
+      "Warm vermilion raised fibre",
+      "Aged muted brass",
+      "Dark indigo lacquer bracket",
+      "Tassel cord dark red"
+    ],
+    "bounds": [
+      [
+        -0.3499999940395355,
+        -0.17499999701976776,
+        -0.3499999940395355
+      ],
+      [
+        0.3499999940395355,
+        0.17499999701976776,
+        0.0
+      ]
+    ],
+    "dimensions": [
+      0.699999988079071,
+      0.3499999940395355,
+      0.3499999940395355
+    ],
+    "floor_z": 0,
+    "all_vertices_at_or_below_floor": true,
+    "only_mount_shoes_touch_floor": true,
+    "mounting_planes": [
+      -0.175,
+      0
+    ],
+    "source_closed_shells": 9,
+    "no_collider": true
+  },
+  {
+    "label": "GLB reimported",
+    "triangles": 940,
+    "mesh_count": 1,
+    "materials": [
+      "Deep vermilion braid",
+      "Warm vermilion raised fibre",
+      "Aged muted brass",
+      "Dark indigo lacquer bracket",
+      "Tassel cord dark red"
+    ],
+    "bounds": [
+      [
+        -0.3499999940395355,
+        -0.17499999701976776,
+        -0.3499999940395355
+      ],
+      [
+        0.3499999940395355,
+        0.17499999701976776,
+        0.0
+      ]
+    ],
+    "dimensions": [
+      0.699999988079071,
+      0.3499999940395355,
+      0.3499999940395355
+    ],
+    "floor_z": 0,
+    "all_vertices_at_or_below_floor": true,
+    "only_mount_shoes_touch_floor": true,
+    "mounting_planes": [
+      -0.175,
+      0
+    ],
+    "source_closed_shells": null,
+    "no_collider": true
+  }
+]

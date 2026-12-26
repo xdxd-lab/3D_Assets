@@ -1,0 +1,8 @@
+# 雲階雷鼓台前緣繩結 / cloud-terrace-edge-rope v01
+- Dot#2, 2026-12-26 Taiwan, issue #421 (L2D-120-119).
+- Original procedural model: two vermilion cord strands, crossing loop, brass center binding and end ferrules, indigo lacquer mounting shoes. Decorative accessory, not a drum pedestal. Concept vocabulary only from beast_fighter docs/ARENA-CONCEPTS.md (f8ece18); no extracted models, textures, images, or third-party IP. Original newly authored geometry and materials for this workspace; no additional license asserted.
+- Meter; Blender +Z up/+Y front; glTF standard Y-up conversion enabled, round-trip restores Blender axes.
+- Origin: center of horizontal floor at Z=0. AABB x -0.35 to +0.35, y -0.175 to +0.175, z -0.35 to 0. Mount shoes at x±0.275…0.35, rear face y=-0.175; align to arena's front-edge underside, not the playable floor. Only shoe upper faces touch Z=0. Decorative unit repeat pitch 0.70m when desired; not a seamless rope and no required repetition.
+- 940 triangles (budget ≤950), 1 mesh, 5 PBR materials; no textures, no animation, no collider. Nine closed component shells; overlaps deliberately represent hardware assembly, not a physically simulated knot. Camera/lights QA only in Blend, excluded in GLB.
+- Four independent transparent 960×960 previews: front, side, three-quarter, below. Can composite as a separate foreground layer. Actual Godot/Unity/browser integration and performance untested; no existing arena files changed.
+- Rebuild: Blender 4.3.2 background --python build.py; verify.py reopens Blend and imports GLB. validate_images.py checks transparent PNGs. SHA256SUMS.txt covers final delivery.
