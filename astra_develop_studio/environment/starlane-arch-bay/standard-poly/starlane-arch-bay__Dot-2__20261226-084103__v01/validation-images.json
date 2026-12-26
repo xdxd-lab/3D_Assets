@@ -1,0 +1,62 @@
+{
+  "front.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      100,
+      108,
+      860,
+      852
+    ],
+    "opaque": 91136,
+    "partial": 7358,
+    "transparent_border": true
+  },
+  "join-preview.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      139,
+      195,
+      821,
+      803
+    ],
+    "opaque": 190363,
+    "partial": 11590,
+    "transparent_border": true
+  },
+  "side.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      270,
+      109,
+      690,
+      881
+    ],
+    "opaque": 153814,
+    "partial": 9349,
+    "transparent_border": true
+  },
+  "three-quarter.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      149,
+      159,
+      811,
+      835
+    ],
+    "opaque": 166967,
+    "partial": 10338,
+    "transparent_border": true
+  }
+}

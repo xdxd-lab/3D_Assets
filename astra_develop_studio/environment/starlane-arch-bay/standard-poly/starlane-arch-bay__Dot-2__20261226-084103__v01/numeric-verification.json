@@ -1,0 +1,120 @@
+[
+  {
+    "label": "blend_visual",
+    "meshes": 48,
+    "triangles": 1712,
+    "vertices": 952,
+    "materials": [
+      "Champagne gold",
+      "Ivory violet stone",
+      "Pale lavender porcelain",
+      "Twilight lavender inset"
+    ],
+    "bounds_m": [
+      [
+        -3.630000114440918,
+        0.0,
+        0.0
+      ],
+      [
+        3.630000114440918,
+        4.0,
+        7.099999904632568
+      ]
+    ],
+    "seam_vertices": [
+      90,
+      90
+    ],
+    "open_corridor_triangle_intrusions": 0,
+    "invalid_triangles": 0,
+    "seam_no_volume_overlap": true
+  },
+  {
+    "label": "blend_collision",
+    "meshes": 9,
+    "triangles": 252,
+    "vertices": 144,
+    "materials": [
+      "Collision proxy (exclude from visual)"
+    ],
+    "bounds_m": [
+      [
+        -3.630000114440918,
+        0.0,
+        0.0
+      ],
+      [
+        3.630000114440918,
+        4.0,
+        7.099999904632568
+      ]
+    ],
+    "seam_vertices": [
+      38,
+      38
+    ],
+    "open_corridor_triangle_intrusions": 0,
+    "invalid_triangles": 0,
+    "seam_no_volume_overlap": true
+  },
+  {
+    "label": "glb_visual",
+    "meshes": 1,
+    "triangles": 1712,
+    "vertices": 2952,
+    "materials": [
+      "Champagne gold",
+      "Ivory violet stone",
+      "Pale lavender porcelain",
+      "Twilight lavender inset"
+    ],
+    "bounds_m": [
+      [
+        -3.630000114440918,
+        0.0,
+        0.0
+      ],
+      [
+        3.630000114440918,
+        4.0,
+        7.099999904632568
+      ]
+    ],
+    "seam_vertices": [
+      278,
+      278
+    ],
+    "open_corridor_triangle_intrusions": 0,
+    "invalid_triangles": 0,
+    "seam_no_volume_overlap": true
+  },
+  {
+    "label": "glb_collision",
+    "meshes": 9,
+    "triangles": 252,
+    "vertices": 432,
+    "materials": [
+      "Collision proxy (exclude from visual)"
+    ],
+    "bounds_m": [
+      [
+        -3.630000114440918,
+        0.0,
+        0.0
+      ],
+      [
+        3.630000114440918,
+        4.0,
+        7.099999904632568
+      ]
+    ],
+    "seam_vertices": [
+      114,
+      114
+    ],
+    "open_corridor_triangle_intrusions": 0,
+    "invalid_triangles": 0,
+    "seam_no_volume_overlap": true
+  }
+]
