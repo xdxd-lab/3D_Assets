@@ -1,0 +1,119 @@
+11:53:25 | INFO: Data are loaded, start creating Blender stuff
+11:53:25 | INFO: Blender create Mesh node Hemp__loose_frayed_tail
+11:53:25 | INFO: Blender create Mesh node Hemp__three_turn_lashing
+11:53:25 | INFO: Blender create Mesh node Marine_patina_00
+11:53:25 | INFO: Blender create Mesh node Marine_patina_01
+11:53:25 | INFO: Blender create Mesh node Marine_patina_02
+11:53:25 | INFO: Blender create Mesh node Marine_patina_03
+11:53:25 | INFO: Blender create Mesh node Marine_patina_04
+11:53:25 | INFO: Blender create Mesh node Mast__jagged_fracture
+11:53:25 | INFO: Blender create Mesh node Mast__lower_stump
+11:53:25 | INFO: Blender create Mesh node Yardarm__broken_ends
+11:53:25 | INFO: glTF import finished in 0.02s
+[
+  {
+    "format": "blend",
+    "dimensions_m": [
+      0.4999999850988388,
+      0.6000000238418579,
+      2.5
+    ],
+    "bounds_m": [
+      [
+        -0.21769754588603973,
+        0.2823024392127991
+      ],
+      [
+        -0.28445979952812195,
+        0.31554022431373596
+      ],
+      [
+        0.0,
+        2.5
+      ]
+    ],
+    "triangles": 1022,
+    "mesh_count": 10,
+    "materials": [
+      "Marine patina | moss teal",
+      "Sodden wood | dark grain",
+      "Sodden wood | slate brown",
+      "Waterlogged hemp | teal gray",
+      "Weathered fracture | muted umber"
+    ],
+    "root_xyz_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coordinate_welded_closed_shells": true,
+    "shaft_contact_triangle_pairs": {
+      "Yardarm__broken_ends": 48,
+      "Hemp__three_turn_lashing": 228,
+      "Hemp__loose_frayed_tail": 6,
+      "Mast__lower_stump": 24,
+      "Marine_patina_00": 26,
+      "Marine_patina_01": 20,
+      "Marine_patina_02": 30,
+      "Marine_patina_03": 20,
+      "Marine_patina_04": 26
+    },
+    "tail_contact_triangle_pairs": 46,
+    "collision_mesh_count": 0
+  },
+  {
+    "format": "glb",
+    "dimensions_m": [
+      0.4999999850988388,
+      0.6000000238418579,
+      2.5
+    ],
+    "bounds_m": [
+      [
+        -0.21769754588603973,
+        0.2823024392127991
+      ],
+      [
+        -0.28445979952812195,
+        0.31554022431373596
+      ],
+      [
+        0.0,
+        2.5
+      ]
+    ],
+    "triangles": 1022,
+    "mesh_count": 10,
+    "materials": [
+      "Marine patina | moss teal.001",
+      "Sodden wood | dark grain.001",
+      "Sodden wood | slate brown.001",
+      "Waterlogged hemp | teal gray.001",
+      "Weathered fracture | muted umber.001"
+    ],
+    "root_xyz_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coordinate_welded_closed_shells": true,
+    "shaft_contact_triangle_pairs": {
+      "Hemp__loose_frayed_tail": 6,
+      "Hemp__three_turn_lashing": 228,
+      "Marine_patina_00": 26,
+      "Marine_patina_01": 20,
+      "Marine_patina_02": 30,
+      "Marine_patina_03": 20,
+      "Marine_patina_04": 26,
+      "Mast__lower_stump": 24,
+      "Yardarm__broken_ends": 48
+    },
+    "tail_contact_triangle_pairs": 46,
+    "collision_mesh_count": 0
+  }
+]
+VERIFY_OK
+Blender 4.3.2
+Read blend: "/tmp/l2d413/harbor-submerged-mast.blend"
+
+Blender quit
