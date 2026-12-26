@@ -1,0 +1,70 @@
+[
+  {
+    "format": "blend",
+    "dimensions_m": [
+      0.8999999761581421,
+      0.5499999821186066,
+      0.3999999947845936
+    ],
+    "triangles": 900,
+    "objects": 15,
+    "materials": [
+      "Bark | warm spruce",
+      "Snow | soft ivory",
+      "Spruce | deep teal",
+      "Spruce | fresh teal"
+    ],
+    "snow_objects": 7,
+    "snow_needle_triangle_intersection_pairs": [
+      27,
+      26,
+      25,
+      25,
+      24,
+      26,
+      25
+    ],
+    "root_xyz_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "root_min_x_m": 0.0,
+    "closed_welded_edges": true,
+    "zero_area_triangles": 0
+  },
+  {
+    "format": "glb",
+    "dimensions_m": [
+      0.8999999761581421,
+      0.5499999821186066,
+      0.3999999947845936
+    ],
+    "triangles": 900,
+    "objects": 15,
+    "materials": [
+      "Bark | warm spruce.001",
+      "Snow | soft ivory.001",
+      "Spruce | deep teal.001",
+      "Spruce | fresh teal.001"
+    ],
+    "snow_objects": 7,
+    "snow_needle_triangle_intersection_pairs": [
+      27,
+      26,
+      25,
+      25,
+      24,
+      26,
+      25
+    ],
+    "root_xyz_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "root_min_x_m": 0.0,
+    "closed_welded_edges": true,
+    "zero_area_triangles": 0
+  }
+]

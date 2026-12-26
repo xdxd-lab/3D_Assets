@@ -1,0 +1,92 @@
+10:53:37 | INFO: Data are loaded, start creating Blender stuff
+10:53:37 | INFO: Blender create Mesh node Branch_Root__pivot
+10:53:37 | INFO: Blender create Mesh node Needles_01
+10:53:37 | INFO: Blender create Mesh node Needles_02
+10:53:37 | INFO: Blender create Mesh node Needles_03
+10:53:37 | INFO: Blender create Mesh node Needles_04
+10:53:37 | INFO: Blender create Mesh node Needles_05
+10:53:37 | INFO: Blender create Mesh node Needles_06
+10:53:37 | INFO: Blender create Mesh node Needles_07
+10:53:37 | INFO: Blender create Mesh node Snow_Cap_01
+10:53:37 | INFO: Blender create Mesh node Snow_Cap_02
+10:53:37 | INFO: Blender create Mesh node Snow_Cap_03
+10:53:37 | INFO: Blender create Mesh node Snow_Cap_04
+10:53:37 | INFO: Blender create Mesh node Snow_Cap_05
+10:53:37 | INFO: Blender create Mesh node Snow_Cap_06
+10:53:37 | INFO: Blender create Mesh node Snow_Cap_07
+10:53:37 | INFO: glTF import finished in 0.01s
+[
+  {
+    "format": "blend",
+    "dimensions_m": [
+      0.8999999761581421,
+      0.5499999821186066,
+      0.3999999947845936
+    ],
+    "triangles": 900,
+    "objects": 15,
+    "materials": [
+      "Bark | warm spruce",
+      "Snow | soft ivory",
+      "Spruce | deep teal",
+      "Spruce | fresh teal"
+    ],
+    "snow_objects": 7,
+    "snow_needle_triangle_intersection_pairs": [
+      27,
+      26,
+      25,
+      25,
+      24,
+      26,
+      25
+    ],
+    "root_xyz_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "root_min_x_m": 0.0,
+    "closed_welded_edges": true,
+    "zero_area_triangles": 0
+  },
+  {
+    "format": "glb",
+    "dimensions_m": [
+      0.8999999761581421,
+      0.5499999821186066,
+      0.3999999947845936
+    ],
+    "triangles": 900,
+    "objects": 15,
+    "materials": [
+      "Bark | warm spruce.001",
+      "Snow | soft ivory.001",
+      "Spruce | deep teal.001",
+      "Spruce | fresh teal.001"
+    ],
+    "snow_objects": 7,
+    "snow_needle_triangle_intersection_pairs": [
+      27,
+      26,
+      25,
+      25,
+      24,
+      26,
+      25
+    ],
+    "root_xyz_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "root_min_x_m": 0.0,
+    "closed_welded_edges": true,
+    "zero_area_triangles": 0
+  }
+]
+VERIFY_OK
+Blender 4.3.2
+Read blend: "/tmp/l2d417/snowy-fir-branch-clump.blend"
+
+Blender quit
