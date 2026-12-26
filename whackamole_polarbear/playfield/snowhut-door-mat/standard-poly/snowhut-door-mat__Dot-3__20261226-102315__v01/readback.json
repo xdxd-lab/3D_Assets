@@ -1,0 +1,58 @@
+{
+  "embedded_images": 2,
+  "basecolor_normal_maps": true,
+  "blend": {
+    "vertices": 120,
+    "triangles": 236,
+    "materials": 2,
+    "bounds": [
+      [
+        -0.375,
+        0.375
+      ],
+      [
+        -0.22499999403953552,
+        0.22499999403953552
+      ],
+      [
+        0.0,
+        0.03999999910593033
+      ]
+    ],
+    "texture_size": [
+      1024,
+      614
+    ],
+    "textured_triangles": 70,
+    "min_uv_double_area": 0.00010979123570831195,
+    "ground_samples": 527,
+    "max_height_error_m": 1.4901161193847656e-08
+  },
+  "glb": {
+    "vertices": 180,
+    "triangles": 236,
+    "materials": 2,
+    "bounds": [
+      [
+        -0.375,
+        0.375
+      ],
+      [
+        -0.22499999403953552,
+        0.22499999403953552
+      ],
+      [
+        0.0,
+        0.03999999910593033
+      ]
+    ],
+    "texture_size": [
+      1024,
+      614
+    ],
+    "textured_triangles": 70,
+    "min_uv_double_area": 0.00010979119209286736,
+    "ground_samples": 527,
+    "max_height_error_m": 1.4901161193847656e-08
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "embedded_pixel_checks": {
+    "woven-normal.png": {
+      "size": [
+        1024,
+        614
+      ],
+      "max_pixel_error": 0
+    },
+    "woven-basecolor.png": {
+      "size": [
+        1024,
+        614
+      ],
+      "max_pixel_error": 0
+    }
+  },
+  "preview.png": {
+    "size": [
+      900,
+      900
+    ],
+    "bbox": [
+      71,
+      244,
+      829,
+      656
+    ]
+  },
+  "top.png": {
+    "size": [
+      900,
+      900
+    ],
+    "bbox": [
+      65,
+      218,
+      835,
+      682
+    ]
+  },
+  "side.png": {
+    "size": [
+      900,
+      900
+    ],
+    "bbox": [
+      51,
+      403,
+      849,
+      497
+    ]
+  },
+  "weave-detail.png": {
+    "size": [
+      900,
+      900
+    ],
+    "bbox": [
+      0,
+      0,
+      900,
+      900
+    ]
+  },
+  "qa-door-fit.png": {
+    "size": [
+      960,
+      960
+    ],
+    "bbox": [
+      73,
+      0,
+      937,
+      842
+    ]
+  }
+}
